@@ -45,6 +45,7 @@ export default async function ProjectPage({ params }: PageProps<"/[lang]/portfol
 
   const facts: { label: string; value: string }[] = [
     ...(project.location ? [{ label: t.location, value: project.location[lang] }] : []),
+    ...(project.kind ? [{ label: t.type, value: project.kind[lang] }] : []),
     ...(project.areaM2 ? [{ label: t.area, value: `${project.areaM2} m²` }] : []),
     ...(project.year ? [{ label: t.year, value: String(project.year) }] : []),
     { label: t.category, value: dict.portfolio.categories[project.category] },

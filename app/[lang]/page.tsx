@@ -8,13 +8,18 @@ import { pageMetadata } from "@/lib/seo";
 import { imageProps } from "@/lib/images";
 import { toCard } from "@/lib/project-cards";
 import { featuredProjects } from "@/data/projects";
-import { site } from "@/data/site";
+import { site, instagramUrl } from "@/data/site";
 import { services } from "@/data/services";
 import { testimonials } from "@/data/testimonials";
 import { SectionHeading } from "@/components/SectionHeading";
 import { ProjectCard } from "@/components/ProjectCard";
-import { ArrowRight } from "@/components/Icons";
+import { ArrowRight, InstagramIcon } from "@/components/Icons";
 import { ContactCta } from "@/components/ContactCta";
+
+// Square tiles for the Instagram block. Swap for your latest posts' photos.
+const instagramTiles = ["03", "06", "13", "15", "18", "19"].map(
+  (n) => `/images/projects/landau-library/${n}.jpg`,
+);
 
 export async function generateMetadata({ params }: PageProps<"/[lang]">): Promise<Metadata> {
   const { lang } = await params;
@@ -186,6 +191,38 @@ export default async function HomePage({ params }: PageProps<"/[lang]">) {
                     <span className="text-muted"> · {item.project[lang]}</span>
                   </figcaption>
                 </figure>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      {/* Instagram */}
+      <section className="pb-20 lg:pb-32">
+        <div className="container-page">
+          <div className="flex flex-wrap items-end justify-between gap-6">
+            <SectionHeading eyebrow={t.instagramEyebrow} title={t.instagramTitle} />
+            <a href={instagramUrl} target="_blank" rel="noopener noreferrer" className="btn-outline" data-reveal>
+              <InstagramIcon className="size-4" />@{site.instagram}
+            </a>
+          </div>
+          <ul className="mt-12 grid grid-cols-2 gap-1 sm:grid-cols-3 lg:mt-16">
+            {instagramTiles.map((src) => (
+              <li key={src} data-reveal>
+                <a
+                  href={instagramUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="group relative block overflow-hidden bg-sand"
+                >
+                  <Image
+                    {...imageProps(src)}
+                    alt=""
+                    sizes="(min-width: 1440px) 450px, (min-width: 640px) 33vw, 50vw"
+                    className="aspect-square w-full object-cover transition-transform duration-[1.2s] ease-[var(--ease-soft)] group-hover:scale-[1.04]"
+                  />
+                  <span className="sr-only">{t.instagramCta}</span>
+                </a>
               </li>
             ))}
           </ul>

@@ -32,6 +32,8 @@ export type Project = {
   year?: number;
   areaM2?: number;
   location?: Localized;
+  /** Optional building type, e.g. "fərdi yaşayış evi". Shown next to the location. */
+  kind?: Localized;
   title: Localized;
   summary: Localized;
   description: Localized;
@@ -71,6 +73,7 @@ export const projects: Project[] = [
     slug: "landau-library",
     category: "commercial",
     featured: true,
+    kind: { az: "kitabxana", en: "library", ru: "библиотека" },
     title: { az: "Landau Library", en: "Landau Library", ru: "Landau Library" },
     summary: {
       az: "Gənclər üçün rəngli, işıqlı və rahat kitabxana-oxu məkanı.",

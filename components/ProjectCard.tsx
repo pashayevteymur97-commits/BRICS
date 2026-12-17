@@ -8,6 +8,8 @@ export type ProjectCardData = {
   title: string;
   summary: string;
   categoryLabel: string;
+  /** "Location, building type" line shown above the title when known. */
+  caption?: string;
   category: string;
   year?: number;
   image: {
@@ -53,6 +55,7 @@ export function ProjectCard({
             {project.categoryLabel}
             {project.year ? ` · ${project.year}` : null}
           </p>
+          {project.caption ? <p className="mt-2 text-sm text-ink/80 first-letter:uppercase">{project.caption}</p> : null}
           <Heading className="mt-2 text-2xl sm:text-3xl">
             <Link href={project.href} className="after:absolute after:inset-0">
               {project.title}
