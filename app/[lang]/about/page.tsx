@@ -53,27 +53,30 @@ export default async function AboutPage({ params }: PageProps<"/[lang]/about">) 
         </ul>
       </section>
 
-      <section className="bg-sand py-20 lg:py-28">
-        <div className="container-page">
-          <h2 className="text-4xl sm:text-5xl" data-reveal>
-            {t.teamTitle}
-          </h2>
-          <ul className="mt-12 grid gap-10 sm:grid-cols-2 lg:grid-cols-3">
-            {team.map((m) => (
-              <li key={m.name} data-reveal>
-                <Image
-                  {...imageProps(m.photo)}
-                  alt={m.name}
-                  sizes="(min-width: 1024px) 30vw, (min-width: 640px) 50vw, 100vw"
-                  className="aspect-[4/5] w-full object-cover"
-                />
-                <h3 className="mt-5 text-2xl">{m.name}</h3>
-                <p className="mt-1 text-sm text-muted">{m.role[lang]}</p>
-              </li>
-            ))}
-          </ul>
-        </div>
-      </section>
+      {/* Team: shown once data/team.ts lists real people. */}
+      {team.length ? (
+        <section className="bg-sand py-20 lg:py-28">
+          <div className="container-page">
+            <h2 className="text-4xl sm:text-5xl" data-reveal>
+              {t.teamTitle}
+            </h2>
+            <ul className="mt-12 grid gap-10 sm:grid-cols-2 lg:grid-cols-3">
+              {team.map((m) => (
+                <li key={m.name} data-reveal>
+                  <Image
+                    {...imageProps(m.photo)}
+                    alt={m.name}
+                    sizes="(min-width: 1024px) 30vw, (min-width: 640px) 50vw, 100vw"
+                    className="aspect-[4/5] w-full object-cover"
+                  />
+                  <h3 className="mt-5 text-2xl">{m.name}</h3>
+                  <p className="mt-1 text-sm text-muted">{m.role[lang]}</p>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+      ) : null}
 
       <div className="mt-20 lg:mt-28">
         <ContactCta locale={lang} dict={dict} />

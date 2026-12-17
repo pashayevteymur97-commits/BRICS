@@ -2,7 +2,8 @@
  * Studio details used across the whole site (header, footer, contact page,
  * WhatsApp button, map and search-engine data).
  *
- * TODO: replace every value marked "PLACEHOLDER" with your real details.
+ * Fill in the empty values when you have them. An empty value is simply not
+ * shown on the site (no fake addresses or e-mails on a live site).
  */
 export const site = {
   name: "BRICS Interior", // PLACEHOLDER: studio name as it should appear on the site
@@ -15,28 +16,25 @@ export const site = {
   phoneDisplay: "+994 55 265 20 00",
   // WhatsApp number: digits only, with country code, no "+" (e.g. 994501234567).
   whatsapp: "994552652000",
-  email: "hello@example.com", // PLACEHOLDER
+  email: "" as string, // e.g. "info@bricsgr.com"
   instagram: "brics_group", // Instagram handle without "@"
 
   address: {
-    street: "Nizami küçəsi 00", // PLACEHOLDER
+    street: "" as string, // e.g. "Nizami küçəsi 10"
     city: "Bakı",
     cityEn: "Baku",
-    postalCode: "AZ1000", // PLACEHOLDER
+    postalCode: "" as string, // e.g. "AZ1000"
     country: "AZ",
   },
-  // Coordinates of the studio (used in search-engine data). PLACEHOLDER: centre of Baku.
-  geo: { latitude: 40.3777, longitude: 49.892 },
+  // Coordinates of the studio for search engines. Leave null until the office address is known.
+  geo: null as { latitude: number; longitude: number } | null,
   // What the Google Map shows. Use the full address once it is known.
-  mapQuery: "Baku, Azerbaijan", // PLACEHOLDER
+  mapQuery: "Baku, Azerbaijan", // replace with the full address
 
-  // Opening hours in schema.org format and for display.
-  openingHours: ["Mo-Fr 10:00-19:00", "Sa 11:00-16:00"],
-  openingHoursDisplay: {
-    az: "B.e.–C. 10:00–19:00, Ş. 11:00–16:00",
-    en: "Mon–Fri 10:00–19:00, Sat 11:00–16:00",
-    ru: "Пн–Пт 10:00–19:00, Сб 11:00–16:00",
-  },
+  // Opening hours in schema.org format and for display. Empty = not shown.
+  // Example: ["Mo-Fr 10:00-19:00"] and { az: "B.e.–C. 10:00–19:00", en: "Mon–Fri 10:00–19:00", ru: "Пн–Пт 10:00–19:00" }
+  openingHours: [] as string[],
+  openingHoursDisplay: null as { az: string; en: string; ru: string } | null,
   priceRange: "$$$",
 } as const;
 

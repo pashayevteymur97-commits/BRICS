@@ -32,19 +32,22 @@ export function Footer({ locale, dict }: { locale: Locale; dict: Dictionary }) {
           <h2 className="font-sans text-xs font-medium tracking-[0.2em] text-ink uppercase">{dict.footer.contact}</h2>
           <address className="mt-5 space-y-3 text-sm not-italic">
             <p>
-              {site.address.street}, {locale === "az" ? site.address.city : site.address.cityEn}
+              {site.address.street ? `${site.address.street}, ` : ""}
+              {locale === "az" ? site.address.city : site.address.cityEn}
             </p>
             <p>
               <a href={`tel:${site.phone}`} className="transition-colors hover:text-ink">
                 {site.phoneDisplay}
               </a>
             </p>
-            <p>
-              <a href={`mailto:${site.email}`} className="transition-colors hover:text-ink">
-                {site.email}
-              </a>
-            </p>
-            <p>{site.openingHoursDisplay[locale]}</p>
+            {site.email ? (
+              <p>
+                <a href={`mailto:${site.email}`} className="transition-colors hover:text-ink">
+                  {site.email}
+                </a>
+              </p>
+            ) : null}
+            {site.openingHoursDisplay ? <p>{site.openingHoursDisplay[locale]}</p> : null}
           </address>
           <div className="mt-6 flex gap-2" aria-label={dict.footer.follow}>
             <a

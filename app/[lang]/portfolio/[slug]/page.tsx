@@ -73,7 +73,9 @@ export default async function ProjectPage({ params }: PageProps<"/[lang]/portfol
           <div className="mt-6 grid gap-10 lg:grid-cols-12 lg:items-end">
             <div className="lg:col-span-7">
               <p className="eyebrow">{dict.portfolio.categories[project.category]}</p>
-              <h1 className="mt-4 text-5xl leading-[1.1] sm:text-6xl lg:text-7xl">{project.title[lang]}</h1>
+              <h1 className="mt-4 text-5xl leading-[1.1] sm:text-6xl lg:text-7xl" lang={project.title.az === project.title.en ? "en" : undefined}>
+                {project.title[lang]}
+              </h1>
             </div>
             <p className="text-lg leading-relaxed text-muted lg:col-span-5">{project.summary[lang]}</p>
           </div>

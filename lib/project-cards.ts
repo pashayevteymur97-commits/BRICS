@@ -13,6 +13,8 @@ export function toCard(project: Project, locale: Locale, dict: Dictionary): Proj
     slug: project.slug,
     href: `/${locale}/portfolio/${project.slug}`,
     title: project.title[locale],
+    // Brand names (same in every language) are capitalised as English, so "Library" never becomes "LİBRARY".
+    titleLang: project.title.az === project.title.en ? "en" : undefined,
     summary: project.summary[locale],
     category: project.category,
     categoryLabel: dict.portfolio.categories[project.category],

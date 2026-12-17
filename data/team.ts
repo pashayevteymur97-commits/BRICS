@@ -6,21 +6,14 @@ export type TeamMember = {
   photo: string;
 };
 
-// PLACEHOLDER: replace names, roles and photos (portrait, ~900×1100).
-export const team: TeamMember[] = [
-  {
-    name: "Aysel Məmmədova",
-    role: { az: "Təsisçi, baş dizayner", en: "Founder, lead designer", ru: "Основатель, ведущий дизайнер" },
-    photo: "/images/team/member-1.jpg",
-  },
-  {
-    name: "Rauf Əliyev",
-    role: { az: "Memar", en: "Architect", ru: "Архитектор" },
-    photo: "/images/team/member-2.jpg",
-  },
-  {
-    name: "Leyla Hüseynova",
-    role: { az: "3D vizualizator", en: "3D visualiser", ru: "3D-визуализатор" },
-    photo: "/images/team/member-3.jpg",
-  },
-];
+/**
+ * Your team for the About page. The team block appears as soon as this list has
+ * at least one person. Put portraits (~900×1100) in public/images/team/. Example:
+ *
+ * {
+ *   name: "Teymur …",
+ *   role: { az: "Təsisçi", en: "Founder", ru: "Основатель" },
+ *   photo: "/images/team/teymur.jpg",
+ * },
+ */
+export const team: TeamMember[] = [];

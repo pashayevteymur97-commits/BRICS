@@ -23,14 +23,15 @@ export default async function ContactPage({ params }: PageProps<"/[lang]/contact
   const t = dict.contact;
   const mapSrc = `https://www.google.com/maps?q=${encodeURIComponent(site.mapQuery)}&hl=${lang}&z=15&output=embed`;
 
+  const city = lang === "az" ? site.address.city : site.address.cityEn;
   const contacts = [
-    { icon: PinIcon, label: dict.common.address, value: `${site.address.street}, ${lang === "az" ? site.address.city : site.address.cityEn}` },
+    { icon: PinIcon, label: dict.common.address, value: site.address.street ? `${site.address.street}, ${city}` : city },
     { icon: PhoneIcon, label: dict.common.phone, value: site.phoneDisplay, href: `tel:${site.phone}` },
-    { icon: MailIcon, label: dict.common.email, value: site.email, href: `mailto:${site.email}` },
+    ...(site.email ? [{ icon: MailIcon, label: dict.common.email, value: site.email, href: `mailto:${site.email}` }] : []),
     { icon: WhatsAppIcon, label: "WhatsApp", value: site.phoneDisplay, href: whatsappUrl, external: true },
     { icon: InstagramIcon, label: dict.common.instagram, value: `@${site.instagram}`, href: instagramUrl, external: true },
-    { icon: ClockIcon, label: dict.common.hours, value: site.openingHoursDisplay[lang] },
-  ];
+    ...(site.openingHoursDisplay ? [{ icon: ClockIcon, label: dict.common.hours, value: site.openingHoursDisplay[lang] }] : []),
+  ] as { icon: typeof PinIcon; label: string; value: string; href?: string; external?: boolean }[];
 
   return (
     <>

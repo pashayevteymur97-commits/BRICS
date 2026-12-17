@@ -78,19 +78,6 @@ export default async function HomePage({ params }: PageProps<"/[lang]">) {
             <SectionHeading eyebrow={t.aboutEyebrow} title={t.aboutTitle}>
               <p>{t.aboutText}</p>
             </SectionHeading>
-            <dl className="mt-12 grid grid-cols-3 gap-6 border-t border-ink/15 pt-8" data-reveal>
-              {t.stats.map((s) => (
-                <div key={s.label}>
-                  <dt className="sr-only">{s.label}</dt>
-                  <dd>
-                    <span className="block font-serif text-4xl sm:text-5xl">{s.value}</span>
-                    <span className="mt-2 block text-xs leading-snug text-muted sm:text-sm" aria-hidden>
-                      {s.label}
-                    </span>
-                  </dd>
-                </div>
-              ))}
-            </dl>
             <Link href={`/${lang}/about`} className="link-underline mt-10 inline-flex items-center gap-2 text-sm">
               {dict.common.learnMore}
               <ArrowRight className="size-4" />
@@ -208,28 +195,30 @@ export default async function HomePage({ params }: PageProps<"/[lang]">) {
         </div>
       </section>
 
-      {/* Testimonials */}
-      <section className="py-20 lg:py-32">
-        <div className="container-page">
-          <SectionHeading eyebrow={t.testimonialsEyebrow} title={t.testimonialsTitle} />
-          <ul className="mt-12 grid gap-10 lg:mt-16 lg:grid-cols-3 lg:gap-12">
-            {testimonials.map((item, i) => (
-              <li key={item.name} data-reveal style={{ "--reveal-delay": `${i * 120}ms` } as React.CSSProperties}>
-                <figure className="flex h-full flex-col border-t border-ink/15 pt-8">
-                  <blockquote className="flex-1 font-serif text-2xl leading-snug italic">“{item.quote[lang]}”</blockquote>
-                  <figcaption className="mt-6 text-sm">
-                    <span className="font-medium">{item.name}</span>
-                    <span className="text-muted"> · {item.project[lang]}</span>
-                  </figcaption>
-                </figure>
-              </li>
-            ))}
-          </ul>
-        </div>
-      </section>
+      {/* Testimonials: shown once data/testimonials.ts holds real client quotes. */}
+      {testimonials.length ? (
+        <section className="py-20 lg:py-32">
+          <div className="container-page">
+            <SectionHeading eyebrow={t.testimonialsEyebrow} title={t.testimonialsTitle} />
+            <ul className="mt-12 grid gap-10 lg:mt-16 lg:grid-cols-3 lg:gap-12">
+              {testimonials.map((item, i) => (
+                <li key={item.name} data-reveal style={{ "--reveal-delay": `${i * 120}ms` } as React.CSSProperties}>
+                  <figure className="flex h-full flex-col border-t border-ink/15 pt-8">
+                    <blockquote className="flex-1 font-serif text-2xl leading-snug italic">“{item.quote[lang]}”</blockquote>
+                    <figcaption className="mt-6 text-sm">
+                      <span className="font-medium">{item.name}</span>
+                      <span className="text-muted"> · {item.project[lang]}</span>
+                    </figcaption>
+                  </figure>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+      ) : null}
 
       {/* Instagram */}
-      <section className="pb-20 lg:pb-32">
+      <section className="py-20 lg:py-32">
         <div className="container-page">
           <div className="flex flex-wrap items-end justify-between gap-6">
             <SectionHeading eyebrow={t.instagramEyebrow} title={t.instagramTitle} />

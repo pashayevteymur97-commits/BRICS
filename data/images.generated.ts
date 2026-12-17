@@ -251,20 +251,5 @@ export const imageData: Record<string, ImageData> = {
     "width": 1600,
     "height": 1100,
     "blurDataURL": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAADQAQCdASoQAAsAA4BaJQBOgCPsaZPCgAD+66QIFSXyy3FUjJJ6/hMzuyKQ6Xi2Ct0RXhdSFUdC0AAA"
-  },
-  "/images/team/member-1.jpg": {
-    "width": 900,
-    "height": 1100,
-    "blurDataURL": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAADwAQCdASoNABAAA4BaJYwCdADhef8QHYAA/u2ekC0de8Q1RXxjeNybO9AAF4GL3qxMJbJpYjhXdiA5/MeFhHWzcFuxcalQAAA="
-  },
-  "/images/team/member-2.jpg": {
-    "width": 900,
-    "height": 1100,
-    "blurDataURL": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAAAQAgCdASoNABAAA4BaJYwCw7Dhhfo9aN5QAP7q3APjhtW+dZkr87CYrNZqS3mwEhhKyzqnqeu1uGR6+ZqUa5iQPSB8mcrluAAAAA=="
-  },
-  "/images/team/member-3.jpg": {
-    "width": 900,
-    "height": 1100,
-    "blurDataURL": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADwAQCdASoNABAAA4BaJZgCdADhe0d1bAAA/urcLiUZv1N7CrT9tGwkRYsABwHd99QhkO26ZYWkTGOANKDQ/T6N1O+gPFOMOctyiAAA"
   }
 };
