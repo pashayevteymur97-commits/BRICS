@@ -5,166 +5,166 @@ export const imageData: Record<string, ImageData> = {
   "/images/about.jpg": {
     "width": 1600,
     "height": 1100,
-    "blurDataURL": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAACwAQCdASoQAAsAA4BaJYwC7AEO0yeAAP7xzzLJ23vUix7P90WcX29lBvoWhRIx57sQAAAA"
+    "blurDataURL": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAADQAQCdASoQAAsAA4BaJQBdgB4lCGCaAAD+6E4m2+9wqo4M2bQi3TJi/Mcxml41q3UErlYzbFpG8Vs40WFMqRwAAAA="
   },
   "/images/hero.jpg": {
     "width": 2400,
     "height": 1650,
-    "blurDataURL": "data:image/webp;base64,UklGRkIAAABXRUJQVlA4IDYAAACwAQCdASoQAAsAA4BaJQBOgCG5DVTIAP7zffuen4v29l279oqosoS8aC5VeZojCKAavMgAAAA="
+    "blurDataURL": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAAAwAgCdASoQAAsAA4BaJQBOgCP/6TN7eJMQAAD+63a2JVM2oUNhbVxeTi0CrQ5jb3SXkfCZ6odDdVYd1Z18aiQAAAA="
   },
   "/images/projects/boutique-cafe/1.jpg": {
     "width": 1600,
     "height": 1100,
-    "blurDataURL": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAADwAQCdASoQAAsAA4BaJZQC7AECtvndSjQA9gtvep+Sk4YWKSFq+xFhwZplev157pRLaASk93lXc6gA"
+    "blurDataURL": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAAAwAgCdASoQAAsAA4BaJYwCdAD0uSBfWYBkAAD+wSsGbzElKMzdnE+O7Wagg+n3f2qXlJG6n45dYs3gKiBIj8sFT6X1di6ic2eXpVgAAAA="
   },
   "/images/projects/boutique-cafe/2.jpg": {
     "width": 1600,
     "height": 1100,
-    "blurDataURL": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAADQAQCdASoQAAsAA4BaJZQCsAENoPVAAAD+CS0GuVo0/EC2iYLGLPp2Kyh3j9oD4v2d38aKP3FsDTKriBN7deCxcAA="
+    "blurDataURL": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADwAQCdASoQAAsAA4BaJZQCdAEN43IAMEAA/nk+3d3oOmces7NPwQL7cQS1BsNesTGHZI8DLJESlH20ol/lmKIRc/rzrRXdO8eDGWvMCWAAAA=="
   },
   "/images/projects/boutique-cafe/3.jpg": {
     "width": 1600,
     "height": 1100,
-    "blurDataURL": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAACwAQCdASoQAAsAA4BaJZQC7ACZwtmAAP4Kh8/rXCJ13X7nlUcRu7BpWPSr0Vkz/8FF6BbuItb1CMBaDeTB56SSstWlQsjcbOSJsHAAAAA="
+    "blurDataURL": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAADwAQCdASoQAAsAA4BaJYwCdADxLe9ef4AA/sErBm8xJSlYVCOxFk/CCw8D4kskUto+Xg5bIxeQxV93Vb7o3gsSK6KHEWkw9xODJFkgO181n+lIgld3XYAA"
   },
   "/images/projects/boutique-cafe/4.jpg": {
     "width": 1600,
     "height": 1100,
-    "blurDataURL": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAADwAQCdASoQAAsAA4BaJZQC7AECtvndSjQA9gtvep+Sk4YWKSFq+xFhwZplev157pRLaASk93lXc6gA"
+    "blurDataURL": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAAAwAgCdASoQAAsAA4BaJYwCdAD0uSBfWYBkAAD+wSsGbzElKMzdnE+O7Wagg+n3f2qXlJG6n45dYs3gKiBIj8sFT6X1di6ic2eXpVgAAAA="
   },
   "/images/projects/old-city-apartment/1.jpg": {
     "width": 1600,
     "height": 1100,
-    "blurDataURL": "data:image/webp;base64,UklGRkIAAABXRUJQVlA4IDYAAAAQAgCdASoQAAsAA4BaJQBOgCHct/Lxo0WAAP7xz/3qzNPA40x9ZMR3hH7YJCJH/8Ip1BPa4AA="
+    "blurDataURL": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAAAwAgCdASoQAAsAA4BaJQBOgCP/4wtkPH45QAD+6IVKlBGktMreNEiGr7SAibDfIZvhH7qFALHTIRwMt9t854KdQT2uAAAA"
   },
   "/images/projects/old-city-apartment/2.jpg": {
     "width": 1600,
     "height": 1100,
-    "blurDataURL": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAADwAQCdASoQAAsAA4BaJYwCdAEOpPu0tAAA/vN1ahZEL0tEE+gU3uXPf7z/YiSmXWaIAAAA"
+    "blurDataURL": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAADwAQCdASoQAAsAA4BaJYwCdAEN5xwUyAAA/uuksT/oYxqYI/D1z/6eNOdxShx8WwVurSBn5geuYBSrAAA="
   },
   "/images/projects/old-city-apartment/3.jpg": {
     "width": 1600,
     "height": 1100,
-    "blurDataURL": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAACwAQCdASoQAAsAA4BaJQBOgCIi6VuAAP7x0KZ/A9u7svhW1n+wRg9isy4v3XIGJiPmRBa0JAAAAA=="
+    "blurDataURL": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAAAQAgCdASoQAAsAA4BaJQBOgCPw2pzeOPAgAP7ohUpCiLDsU2xxaYWQTJyTGQ5kjcBNeDh4LoTF8owryLlnYwuKK6+FUAAA"
   },
   "/images/projects/old-city-apartment/4.jpg": {
     "width": 1600,
     "height": 1100,
-    "blurDataURL": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAADwAQCdASoQAAsAA4BaJQBOgCHadv/e+AAA/vHXdFeGr7rrgvdzPdupMlK3bjeFWAAAAA=="
+    "blurDataURL": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADwAQCdASoQAAsAA4BaJQBOgCHguRYIvAAA/uiFTI1cGwF98AFRe3lshGUPHUaW+XA+ZhTT45bd5SxloMjzeUfwEZamvoAA"
   },
   "/images/projects/old-city-apartment/after.jpg": {
     "width": 1600,
     "height": 1100,
-    "blurDataURL": "data:image/webp;base64,UklGRkIAAABXRUJQVlA4IDYAAAAQAgCdASoQAAsAA4BaJQBOgCHct/Lxo0WAAP7xz/3qzNPA40x9ZMR3hH7YJCJH/8Ip1BPa4AA="
+    "blurDataURL": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAAAwAgCdASoQAAsAA4BaJQBOgCP/4wtkPH45QAD+6IVKlBGktMreNEiGr7SAibDfIZvhH7qFALHTIRwMt9t854KdQT2uAAAA"
   },
   "/images/projects/old-city-apartment/before.jpg": {
     "width": 1600,
     "height": 1100,
-    "blurDataURL": "data:image/webp;base64,UklGRjgAAABXRUJQVlA4ICwAAABwAQCdASoQAAsAA4BaJZwCsAFAAAD+ue3/9hWOgv3/2NXx8ZhiyuUQNVkAAA=="
+    "blurDataURL": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAADwAQCdASoQAAsAA4BaJZwCsAEN2J6kxwAA/tc7gVrczJBwqIhxaBrGJPnQEDslpff3xIRTikYPxAAA"
   },
   "/images/projects/port-baku-office/1.jpg": {
     "width": 1600,
     "height": 1100,
-    "blurDataURL": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAACwAQCdASoQAAsAA4BaJZwAAuW/Tj68AP7xz0L6orI9J9jv5aJ45g1F4z8Pzl6+LoeVIEFJlDLflgAA"
+    "blurDataURL": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAADQAQCdASoQAAsAA4BaJZQAAudcyCEAAAD+63a0UqTFhwLvTqE3QyYQHWRYVNKUJeeqCouKI+ViM6YOLEHHUY4AAAA="
   },
   "/images/projects/port-baku-office/2.jpg": {
     "width": 1600,
     "height": 1100,
-    "blurDataURL": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAAAQAgCdASoQAAsAA4BaJZQC7AEfbjvV3wgAAP7x8RPLOVIqNwplIaxfLjGCXu503GPjAAAA"
+    "blurDataURL": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAAAwAgCdASoQAAsAA4BaJZwC7AD6mpk85j9gAAD+66SoGYD7nu0tgaapYZO5UNJYS+8uHlXbDmDz0WX/NW221NslugAAAA=="
   },
   "/images/projects/port-baku-office/3.jpg": {
     "width": 1600,
     "height": 1100,
-    "blurDataURL": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAACwAQCdASoQAAsAA4BaJZwAAuW/Tj68AP7xz0L6orI9J9jv5aJ45g1F4z8Pzl6+LoeVIEFJlDLflgAA"
+    "blurDataURL": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAADQAQCdASoQAAsAA4BaJZQAAudcyCEAAAD+63a0UqTFhwLvTqE3QyYQHWRYVNKUJeeqCouKI+ViM6YOLEHHUY4AAAA="
   },
   "/images/projects/port-baku-office/4.jpg": {
     "width": 1600,
     "height": 1100,
-    "blurDataURL": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAADwAQCdASoQAAsAA4BaJZQC7AENySbqpwAA/vHQJf9Pxfxs0voLmcJ8naBQOx38DnrnxCpxogAAAA=="
+    "blurDataURL": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAABQAgCdASoQAAsAA4BaJZwC7AERHhK/N0aIxgAA/uukpGJIgfoa3k5bOBfbR0E0SbyqBb5SyLDnAp08Wz1XEE6AIr8Vr8clAAA="
   },
   "/images/projects/sea-breeze-penthouse/1.jpg": {
     "width": 1600,
     "height": 1100,
-    "blurDataURL": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAADwAQCdASoQAAsAA4BaJYwC7AEO5xa2xUAA/vHP/SBxibtqkt/Y7UEsMs+SIh1Q5KWujAAA"
+    "blurDataURL": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAAAwAgCdASoQAAsAA4BaJYwC7AEf8VsFrDLpwAD+6E4DpGxwy6Gc88iC7uUYaolSyiUrJCwrPr9oOBWTS3gTKkcAAAA="
   },
   "/images/projects/sea-breeze-penthouse/2.jpg": {
     "width": 1600,
     "height": 1100,
-    "blurDataURL": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAACwAQCdASoQAAsAA4BaJYwC7AEOXGAAAP7xzzDQjHPsSM6yeLXmalHu0G5CM0Vsg6+ReLQA"
+    "blurDataURL": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAADwAQCdASoQAAsAA4BaJQBdgCICiEflwAAA/uhOJqFn7cX2+ky5t4Kz0OpsFtmDENL9Nrr1UqF0D9KE7ddANkEY8naAAA=="
   },
   "/images/projects/sea-breeze-penthouse/3.jpg": {
     "width": 1600,
     "height": 1100,
-    "blurDataURL": "data:image/webp;base64,UklGRjYAAABXRUJQVlA4ICoAAADQAQCdASoQAAsAA4BaJYwC7AEO5Kfm0AD+8dd0VcK3TXoPP+1WsUtdGAA="
+    "blurDataURL": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAADQAQCdASoQAAsAA4BaJQBdgCBvu4osAAD+6E4m3SJjuofd3gfZYlUyUScX/Gq6kRIXXMUXyJYp0qCSAAA="
   },
   "/images/projects/sea-breeze-penthouse/4.jpg": {
     "width": 1600,
     "height": 1100,
-    "blurDataURL": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAACwAQCdASoQAAsAA4BaJYwC7AEO0yeAAP7xzzLJ23vUix7P90WcX29lBvoWhRIx57sQAAAA"
+    "blurDataURL": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAADQAQCdASoQAAsAA4BaJQBdgB4lCGCaAAD+6E4m2+9wqo4M2bQi3TJi/Mcxml41q3UErlYzbFpG8Vs40WFMqRwAAAA="
   },
   "/images/projects/villa-mardakan/1.jpg": {
     "width": 1600,
     "height": 1100,
-    "blurDataURL": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAADwAQCdASoQAAsAA4BaJYwC7AEO5xa2xUAA/vHP/SBxibtqkt/Y7UEsMs+SIh1Q5KWujAAA"
+    "blurDataURL": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAAAwAgCdASoQAAsAA4BaJYwC7AEf8VsFrDLpwAD+6E4DpGxwy6Gc88iC7uUYaolSyiUrJCwrPr9oOBWTS3gTKkcAAAA="
   },
   "/images/projects/villa-mardakan/2.jpg": {
     "width": 1600,
     "height": 1100,
-    "blurDataURL": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAACQAQCdASoQAAsAA4BaJYwC7AEMdUYA/vN1at/QWBMkGMDY7/tbfmRXXdrN7uMUQA0gAA=="
+    "blurDataURL": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAADwAQCdASoQAAsAA4BaJYwC7AEN6VZrPkAA/uuksT/oYxqYD/yiub5GrvItD9vYZvxbmVdVh5LkAA=="
   },
   "/images/projects/villa-mardakan/3.jpg": {
     "width": 1600,
     "height": 1100,
-    "blurDataURL": "data:image/webp;base64,UklGRjYAAABXRUJQVlA4ICoAAADQAQCdASoQAAsAA4BaJYwC7AEO5Kfm0AD+8dd0VcK3TXoPP+1WsUtdGAA="
+    "blurDataURL": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAADQAQCdASoQAAsAA4BaJQBdgCBvu4osAAD+6E4m3SJjuofd3gfZYlUyUScX/Gq6kRIXXMUXyJYp0qCSAAA="
   },
   "/images/projects/villa-mardakan/4.jpg": {
     "width": 1600,
     "height": 1100,
-    "blurDataURL": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAACwAQCdASoQAAsAA4BaJYwC7AEOXGAAAP7xzzDQjHPsSM6yeLXmalHu0G5CM0Vsg6+ReLQA"
+    "blurDataURL": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAADwAQCdASoQAAsAA4BaJQBdgCICiEflwAAA/uhOJqFn7cX2+ky5t4Kz0OpsFtmDENL9Nrr1UqF0D9KE7ddANkEY8naAAA=="
   },
   "/images/projects/villa-mardakan/after.jpg": {
     "width": 1600,
     "height": 1100,
-    "blurDataURL": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAADwAQCdASoQAAsAA4BaJYwC7AEO5xa2xUAA/vHP/SBxibtqkt/Y7UEsMs+SIh1Q5KWujAAA"
+    "blurDataURL": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAAAwAgCdASoQAAsAA4BaJYwC7AEf8VsFrDLpwAD+6E4DpGxwy6Gc88iC7uUYaolSyiUrJCwrPr9oOBWTS3gTKkcAAAA="
   },
   "/images/projects/villa-mardakan/before.jpg": {
     "width": 1600,
     "height": 1100,
-    "blurDataURL": "data:image/webp;base64,UklGRjgAAABXRUJQVlA4ICwAAABwAQCdASoQAAsAA4BaJZwCsAFAAAD+ue3/9hWOgv3/2NXx8ZhiyuUQNVkAAA=="
+    "blurDataURL": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAAAQAgCdASoQAAsAA4BaJZwCsAEKlEL+7bWAAP7I+ZvvEoOzuDk2C/CLVV2ASKXf3fxvtdM74i4AAA=="
   },
   "/images/projects/yasamal-residence/1.jpg": {
     "width": 1600,
     "height": 1100,
-    "blurDataURL": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAADQAQCdASoQAAsAA4BaJQBOgCG5Hy6ggAD+8337np+MA1Bocl9Jkfgtptp1ITIpmI/fMwAA"
+    "blurDataURL": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAAAwAgCdASoQAAsAA4BaJQBOgCP/6yA42D5yAAD+63a2JVM2oUNhbTaBfB5pw2+T6GduaODFIXJAxObSgocJ6wgAAAA="
   },
   "/images/projects/yasamal-residence/2.jpg": {
     "width": 1600,
     "height": 1100,
-    "blurDataURL": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAADQAQCdASoQAAsAA4BaJQBOgCHf/ih6kAD+8fETyzlRoovu9CmNjRtoA6buv58WiAAAAA=="
+    "blurDataURL": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAACwAQCdASoQAAsAA4BaJQBOgB6SO+AAAP7rdsJlbjbnXtaaG+OoK0HxBErXCBIoLX9RBQhVlDukfRZxvCrAAA=="
   },
   "/images/projects/yasamal-residence/3.jpg": {
     "width": 1600,
     "height": 1100,
-    "blurDataURL": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAACwAQCdASoQAAsAA4BaJQBOgB505lEwAP7zgs2moou+VbEDU+Lg5Y2g6rtqxeuCrC43CJq1DAAAAA=="
+    "blurDataURL": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAAAQAgCdASoQAAsAA4BaJQBOgCP/+smxMywAAP7rdr04XYMs2TksrerKKMusvP5mGQzgICo3R3KQ0MDfEX31cJ64AgAAAA=="
   },
   "/images/projects/yasamal-residence/4.jpg": {
     "width": 1600,
     "height": 1100,
-    "blurDataURL": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAADQAQCdASoQAAsAA4BaJQBOgCHwLZTOgAD+83J1fiVadSNhpYFWJDY76Px5/jrBmAAAAA=="
+    "blurDataURL": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAADQAQCdASoQAAsAA4BaJQBOgCPsaZPCgAD+66QIFSXyy3FUjJJ6/hMzuyKQ6Xi2Ct0RXhdSFUdC0AAA"
   },
   "/images/team/member-1.jpg": {
     "width": 900,
     "height": 1100,
-    "blurDataURL": "data:image/webp;base64,UklGRkIAAABXRUJQVlA4IDYAAADwAQCdASoNABAAA4BaJYwCdAEO+q/DOsAA/vN+e9GpN50LXq37KXVc/b7u35C4jOT89OikkAA="
+    "blurDataURL": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAADwAQCdASoNABAAA4BaJYwCdADhef8QHYAA/u2ekC0de8Q1RXxjeNybO9AAF4GL3qxMJbJpYjhXdiA5/MeFhHWzcFuxcalQAAA="
   },
   "/images/team/member-2.jpg": {
     "width": 900,
     "height": 1100,
-    "blurDataURL": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAADQAQCdASoNABAAA4BaJZQAAudISTyoeAD+8cfpZByWsuLuk+2Z+7DvukTz4vTe8XAAAA=="
+    "blurDataURL": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAAAQAgCdASoNABAAA4BaJYwCw7Dhhfo9aN5QAP7q3APjhtW+dZkr87CYrNZqS3mwEhhKyzqnqeu1uGR6+ZqUa5iQPSB8mcrluAAAAA=="
   },
   "/images/team/member-3.jpg": {
     "width": 900,
     "height": 1100,
-    "blurDataURL": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAAAQAgCdASoNABAAA4BaJZACdAEO+zk4eJzAAP7xyAaBM2QCRm4xD+fQ+KM8ZTEYs9wkXg+OPcgAAA=="
+    "blurDataURL": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADwAQCdASoNABAAA4BaJZgCdADhe0d1bAAA/urcLiUZv1N7CrT9tGwkRYsABwHd99QhkO26ZYWkTGOANKDQ/T6N1O+gPFOMOctyiAAA"
   }
 };
