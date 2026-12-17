@@ -3,7 +3,7 @@ import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/get-dictionary";
 import { instagramUrl, site, whatsappUrl } from "@/data/site";
 import { navItems } from "./Header";
-import { InstagramIcon, WhatsAppIcon } from "./Icons";
+import { InstagramIcon, UserIcon, WhatsAppIcon } from "./Icons";
 
 export function Footer({ locale, dict }: { locale: Locale; dict: Dictionary }) {
   const year = new Date().getFullYear();
@@ -69,9 +69,15 @@ export function Footer({ locale, dict }: { locale: Locale; dict: Dictionary }) {
         </div>
       </div>
       <div className="border-t border-ink/10">
-        <p className="container-page py-6 text-xs text-ink/60">
-          © {year} {site.name}. {dict.footer.rights}
-        </p>
+        <div className="container-page flex items-center justify-between gap-4 py-6 text-xs text-ink/60">
+          <p>
+            © {year} {site.name}. {dict.footer.rights}
+          </p>
+          <Link href="/admin" prefetch={false} className="inline-flex min-h-11 items-center gap-2 tracking-[0.16em] uppercase hover:text-ink">
+            <UserIcon className="size-4" />
+            {dict.nav.login}
+          </Link>
+        </div>
       </div>
     </footer>
   );

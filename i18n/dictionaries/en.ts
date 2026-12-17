@@ -18,6 +18,7 @@ const en = {
     notFoundTitle: "Page not found",
   },
   nav: {
+    login: "Login",
     home: "Home",
     portfolio: "Portfolio",
     services: "Services",

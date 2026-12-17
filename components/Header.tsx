@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { UserIcon } from "./Icons";
 import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/get-dictionary";
 import { site, whatsappUrl } from "@/data/site";
@@ -40,6 +41,14 @@ export function Header({ locale, dict }: { locale: Locale; dict: Dictionary }) {
 
         <div className="hidden items-center gap-6 lg:flex">
           <LanguageSwitcher current={locale} label={dict.nav.language} />
+          <Link
+            href="/admin"
+            prefetch={false}
+            className="inline-flex min-h-11 items-center gap-2 text-xs tracking-[0.16em] text-muted uppercase transition-colors hover:text-ink"
+          >
+            <UserIcon className="size-4" />
+            {dict.nav.login}
+          </Link>
           <Link href={`/${locale}/contact`} className="btn-primary min-h-11 px-5">
             {dict.common.bookConsultation}
           </Link>
@@ -55,6 +64,7 @@ export function Header({ locale, dict }: { locale: Locale; dict: Dictionary }) {
             menu: dict.nav.menu,
             language: dict.nav.language,
             whatsapp: dict.common.whatsapp,
+            login: dict.nav.login,
           }}
         />
       </div>

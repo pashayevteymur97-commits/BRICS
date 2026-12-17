@@ -20,6 +20,7 @@ const ru: Dictionary = {
     notFoundTitle: "Страница не найдена",
   },
   nav: {
+    login: "Вход",
     home: "Главная",
     portfolio: "Портфолио",
     services: "Услуги",

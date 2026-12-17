@@ -1,10 +1,11 @@
 "use client";
 
+import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { usePathname } from "next/navigation";
 import { NavLink } from "./NavLink";
 import { LanguageSwitcher } from "./LanguageSwitcher";
-import { CloseIcon, MenuIcon, WhatsAppIcon } from "./Icons";
+import { CloseIcon, MenuIcon, UserIcon, WhatsAppIcon } from "./Icons";
 import type { Locale } from "@/i18n/config";
 
 type Item = { href: string; label: string; exact?: boolean };
@@ -12,7 +13,7 @@ type Item = { href: string; label: string; exact?: boolean };
 type Props = {
   locale: Locale;
   items: Item[];
-  labels: { open: string; close: string; menu: string; language: string; whatsapp: string };
+  labels: { open: string; close: string; menu: string; language: string; whatsapp: string; login: string };
   whatsappUrl: string;
 };
 
@@ -83,7 +84,7 @@ export function MobileMenu({ locale, items, labels, whatsappUrl }: Props) {
                     href={item.href}
                     exact={item.exact}
                     onClick={() => setOpen(false)}
-                    className="block py-2 font-serif text-4xl"
+                    className="block py-2 text-3xl font-light uppercase"
                   >
                     {item.label}
                   </NavLink>
@@ -95,6 +96,10 @@ export function MobileMenu({ locale, items, labels, whatsappUrl }: Props) {
             <WhatsAppIcon className="size-5" />
             {labels.whatsapp}
           </a>
+          <Link href="/admin" prefetch={false} onClick={() => setOpen(false)} className="btn-outline mt-3 w-full">
+            <UserIcon className="size-4" />
+            {labels.login}
+          </Link>
         </div>
       </dialog>
     </div>

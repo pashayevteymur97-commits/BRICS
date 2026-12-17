@@ -20,6 +20,7 @@ const az: Dictionary = {
     notFoundTitle: "Səhifə tapılmadı",
   },
   nav: {
+    login: "Giriş",
     home: "Ana səhifə",
     portfolio: "Portfolio",
     services: "Xidmətlər",
