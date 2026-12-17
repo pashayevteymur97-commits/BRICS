@@ -11,10 +11,10 @@ export const site = {
   url: (process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000").replace(/\/$/, ""),
 
   // Phone in international format, digits only after "+". Used for tel: links.
-  phone: "+994000000000", // PLACEHOLDER
-  phoneDisplay: "+994 00 000 00 00", // PLACEHOLDER
+  phone: "+994552652000",
+  phoneDisplay: "+994 55 265 20 00",
   // WhatsApp number: digits only, with country code, no "+" (e.g. 994501234567).
-  whatsapp: "994000000000", // PLACEHOLDER
+  whatsapp: "994552652000",
   email: "hello@example.com", // PLACEHOLDER
   instagram: "brics_group", // Instagram handle without "@"
 
