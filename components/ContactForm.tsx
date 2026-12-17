@@ -93,7 +93,7 @@ export function ContactForm({ locale, labels, services }: Props) {
   if (status === "success") {
     return (
       <div role="status" className="border border-sage/40 bg-sand p-8">
-        <p className="font-serif text-3xl">✓</p>
+        <p className="font-light text-3xl">✓</p>
         <p className="mt-3 text-lg leading-relaxed">{labels.success}</p>
       </div>
     );

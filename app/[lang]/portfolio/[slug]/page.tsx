@@ -65,31 +65,48 @@ export default async function ProjectPage({ params }: PageProps<"/[lang]/portfol
   return (
     <>
       <article>
-        <header className="container-page pt-10 lg:pt-16">
-          <Link href={`/${lang}/portfolio`} className="inline-flex min-h-11 items-center gap-2 text-sm text-muted hover:text-ink">
-            <ArrowLeft className="size-4" />
-            {t.back}
-          </Link>
-          <div className="mt-6 grid gap-10 lg:grid-cols-12 lg:items-end">
-            <div className="lg:col-span-7">
-              <p className="eyebrow">{dict.portfolio.categories[project.category]}</p>
-              <h1 className="mt-4 text-5xl leading-[1.1] sm:text-6xl lg:text-7xl" lang={project.title.az === project.title.en ? "en" : undefined}>
-                {project.title[lang]}
-              </h1>
-            </div>
-            <p className="text-lg leading-relaxed text-muted lg:col-span-5">{project.summary[lang]}</p>
-          </div>
-        </header>
-
-        <div className="container-page mt-12">
+        {/* Full-screen cover with the title over it */}
+        <header className="relative -mt-16 flex min-h-[88svh] items-end overflow-hidden lg:-mt-20">
           <Image
             {...localizedImage(project.cover, lang)}
             alt={project.cover.alt[lang]}
             preload
-            sizes="(min-width: 1440px) 1340px, 100vw"
-            className="aspect-[16/10] w-full object-cover"
+            fetchPriority="high"
+            sizes="100vw"
+            className="hero-zoom absolute inset-0 h-full w-full object-cover"
           />
-        </div>
+          <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/30 to-black/50" aria-hidden />
+          <div className="container-page relative pt-36 pb-12 text-white lg:pb-16">
+            <Link
+              href={`/${lang}/portfolio`}
+              className="rise inline-flex min-h-11 items-center gap-2 text-xs tracking-[0.16em] text-white/75 uppercase hover:text-white"
+            >
+              <ArrowLeft className="size-4" />
+              {t.back}
+            </Link>
+            <div className="mt-6 grid gap-8 lg:grid-cols-12 lg:items-end">
+              <div className="lg:col-span-8">
+                <p className="rise text-xs font-medium tracking-[0.3em] text-white/75 uppercase" style={{ "--d": "150ms" } as React.CSSProperties}>
+                  {dict.portfolio.categories[project.category]}
+                  {project.kind ? ` · ${project.kind[lang]}` : ""}
+                </p>
+                <h1
+                  className="rise mt-4 text-5xl leading-[1.1] sm:text-6xl lg:text-8xl"
+                  style={{ "--d": "300ms" } as React.CSSProperties}
+                  lang={project.title.az === project.title.en ? "en" : undefined}
+                >
+                  {project.title[lang]}
+                </h1>
+              </div>
+              <p
+                className="rise text-base leading-relaxed text-white/80 sm:text-lg lg:col-span-4"
+                style={{ "--d": "500ms" } as React.CSSProperties}
+              >
+                {project.summary[lang]}
+              </p>
+            </div>
+          </div>
+        </header>
 
         <section className="container-page mt-16 grid gap-12 lg:mt-24 lg:grid-cols-12">
           <dl className="grid grid-cols-2 gap-6 self-start border-t border-ink/15 pt-6 lg:col-span-4 lg:grid-cols-1">
@@ -101,7 +118,7 @@ export default async function ProjectPage({ params }: PageProps<"/[lang]/portfol
             ))}
           </dl>
           <div className="lg:col-span-7 lg:col-start-6">
-            <p className="font-serif text-2xl leading-snug sm:text-3xl">{project.description[lang]}</p>
+            <p className="font-light text-2xl leading-snug sm:text-3xl">{project.description[lang]}</p>
           </div>
         </section>
 
@@ -143,7 +160,7 @@ export default async function ProjectPage({ params }: PageProps<"/[lang]/portfol
             <Link href={`/${lang}/portfolio/${next.slug}`} className="group flex items-center justify-between gap-6">
               <span>
                 <span className="eyebrow block">{t.nextProject}</span>
-                <span className="mt-3 block font-serif text-4xl sm:text-5xl">{next.title[lang]}</span>
+                <span className="mt-3 block font-light text-4xl sm:text-5xl">{next.title[lang]}</span>
               </span>
               <ArrowRight className="size-8 shrink-0 transition-transform duration-300 group-hover:translate-x-2" />
             </Link>

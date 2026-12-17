@@ -1,14 +1,7 @@
-import { Cormorant_Garamond, Manrope } from "next/font/google";
+import { Manrope } from "next/font/google";
 
-// Both fonts cover Latin Extended (Azerbaijani "ə", "ğ", "ş") and Cyrillic (Russian).
-export const serif = Cormorant_Garamond({
-  subsets: ["latin", "latin-ext", "cyrillic"],
-  weight: ["400", "500"],
-  style: ["normal", "italic"],
-  display: "swap",
-  variable: "--font-cormorant",
-});
-
+// One variable font for the whole site keeps the first load light.
+// It covers Latin Extended (Azerbaijani "ə", "ğ", "ş") and Cyrillic (Russian).
 export const sans = Manrope({
   subsets: ["latin", "latin-ext", "cyrillic"],
   display: "swap",

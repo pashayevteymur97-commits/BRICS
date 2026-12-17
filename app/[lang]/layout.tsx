@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import "../globals.css";
 import { hasLocale, locales } from "@/i18n/config";
 import { getDictionary } from "@/i18n/get-dictionary";
-import { serif, sans } from "@/lib/fonts";
+import { sans } from "@/lib/fonts";
 import { site, instagramUrl } from "@/data/site";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
@@ -67,7 +67,7 @@ export default async function RootLayout({ children, params }: LayoutProps<"/[la
   };
 
   return (
-    <html lang={lang} className={`${serif.variable} ${sans.variable}`} suppressHydrationWarning>
+    <html lang={lang} className={sans.variable} suppressHydrationWarning>
       <head>
         {/* Enables scroll animations only when JavaScript runs. */}
         <script dangerouslySetInnerHTML={{ __html: "document.documentElement.classList.add('js')" }} />

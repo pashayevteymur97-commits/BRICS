@@ -34,7 +34,7 @@ export default async function ServicesPage({ params }: PageProps<"/[lang]/servic
         <ol className="mt-16 border-t border-ink/15 lg:mt-20">
           {services.map((s, i) => (
             <li key={s.id} id={s.id} className="grid gap-6 border-b border-ink/15 py-10 lg:grid-cols-12 lg:gap-12 lg:py-14" data-reveal>
-              <span className="font-serif text-2xl text-sage-dark lg:col-span-1" aria-hidden>
+              <span className="font-light text-2xl text-sage-dark lg:col-span-1" aria-hidden>
                 0{i + 1}
               </span>
               <div className="lg:col-span-5">

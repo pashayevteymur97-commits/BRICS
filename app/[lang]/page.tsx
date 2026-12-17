@@ -45,6 +45,7 @@ export default async function HomePage({ params }: PageProps<"/[lang]">) {
           {...imageProps("/images/projects/landau-library/15.jpg")}
           alt=""
           preload
+          fetchPriority="high"
           sizes="100vw"
           className="hero-zoom absolute inset-0 h-full w-full object-cover object-[center_62%]"
         />
@@ -133,7 +134,7 @@ export default async function HomePage({ params }: PageProps<"/[lang]">) {
                 data-reveal
                 style={{ "--reveal-delay": `${i * 80}ms` } as React.CSSProperties}
               >
-                <span className="font-serif text-lg text-sage-dark">0{i + 1}</span>
+                <span className="font-light text-lg text-sage-dark">0{i + 1}</span>
                 <h3 className="mt-4 text-2xl">{s.title[lang]}</h3>
                 <p className="mt-3 text-sm leading-relaxed text-muted">{s.short[lang]}</p>
               </li>
@@ -184,7 +185,7 @@ export default async function HomePage({ params }: PageProps<"/[lang]">) {
                 data-reveal
                 style={{ "--reveal-delay": `${i * 100}ms` } as React.CSSProperties}
               >
-                <span className="font-serif text-5xl text-stone" aria-hidden>
+                <span className="font-light text-5xl text-stone" aria-hidden>
                   {i + 1}
                 </span>
                 <h3 className="mt-4 text-2xl">{step.title}</h3>
@@ -204,7 +205,7 @@ export default async function HomePage({ params }: PageProps<"/[lang]">) {
               {testimonials.map((item, i) => (
                 <li key={item.name} data-reveal style={{ "--reveal-delay": `${i * 120}ms` } as React.CSSProperties}>
                   <figure className="flex h-full flex-col border-t border-ink/15 pt-8">
-                    <blockquote className="flex-1 font-serif text-2xl leading-snug italic">“{item.quote[lang]}”</blockquote>
+                    <blockquote className="flex-1 font-light text-2xl leading-snug italic">“{item.quote[lang]}”</blockquote>
                     <figcaption className="mt-6 text-sm">
                       <span className="font-medium">{item.name}</span>
                       <span className="text-muted"> · {item.project[lang]}</span>

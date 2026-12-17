@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import "./globals.css";
-import { serif, sans } from "@/lib/fonts";
+import { sans } from "@/lib/fonts";
 import { site } from "@/data/site";
 
 export const metadata: Metadata = {
@@ -13,7 +13,7 @@ export const metadata: Metadata = {
 // Shown for URLs that match no route at all. Kept in all three languages.
 export default function GlobalNotFound() {
   return (
-    <html lang="az" className={`${serif.variable} ${sans.variable}`}>
+    <html lang="az" className={sans.variable}>
       <body className="flex min-h-dvh items-center">
         <main className="container-page py-24">
           <p className="eyebrow">404</p>
