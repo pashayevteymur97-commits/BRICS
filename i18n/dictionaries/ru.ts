@@ -73,6 +73,7 @@ const ru: Dictionary = {
     ],
     testimonialsEyebrow: "Отзывы",
     testimonialsTitle: "Что говорят наши клиенты",
+    directionsEyebrow: "Мы проектируем",
     instagramEyebrow: "Instagram",
     instagramTitle: "Следите за нашими новыми работами",
     instagramCta: "Подписаться в Instagram",

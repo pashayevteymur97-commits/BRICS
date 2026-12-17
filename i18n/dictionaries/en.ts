@@ -71,6 +71,7 @@ const en = {
     ],
     testimonialsEyebrow: "Kind words",
     testimonialsTitle: "What our clients say",
+    directionsEyebrow: "We design",
     instagramEyebrow: "Instagram",
     instagramTitle: "Follow our latest work",
     instagramCta: "Follow on Instagram",

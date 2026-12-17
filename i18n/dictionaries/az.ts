@@ -73,6 +73,7 @@ const az: Dictionary = {
     ],
     testimonialsEyebrow: "Xoş sözlər",
     testimonialsTitle: "Müştərilərimiz nə deyir",
+    directionsEyebrow: "Biz edirik",
     instagramEyebrow: "Instagram",
     instagramTitle: "Yeni işlərimizi izləyin",
     instagramCta: "Instagram-da izləyin",

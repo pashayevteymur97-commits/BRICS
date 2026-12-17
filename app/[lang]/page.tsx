@@ -7,7 +7,7 @@ import { getDictionary } from "@/i18n/get-dictionary";
 import { pageMetadata } from "@/lib/seo";
 import { imageProps } from "@/lib/images";
 import { toCard } from "@/lib/project-cards";
-import { featuredProjects } from "@/data/projects";
+import { categories, featuredProjects, projects } from "@/data/projects";
 import { site, instagramUrl } from "@/data/site";
 import { services } from "@/data/services";
 import { testimonials } from "@/data/testimonials";
@@ -104,6 +104,33 @@ export default async function HomePage({ params }: PageProps<"/[lang]">) {
               className="aspect-[4/5] w-full object-cover"
             />
           </div>
+        </div>
+      </section>
+
+      {/* Directions: large type list, one line per project category */}
+      <section className="pt-20 lg:pt-32">
+        <div className="container-page">
+          <p className="eyebrow" data-reveal>
+            {t.directionsEyebrow}
+          </p>
+          <ul className="mt-8 border-t border-ink/10">
+            {categories.map((c, i) => (
+              <li key={c} data-reveal style={{ "--reveal-delay": `${i * 90}ms` } as React.CSSProperties}>
+                <Link
+                  href={`/${lang}/portfolio`}
+                  className="group flex items-baseline justify-between gap-6 border-b border-ink/10 py-6 transition-colors lg:py-8"
+                >
+                  <span className="text-4xl font-light tracking-[-0.01em] text-ink/80 uppercase transition-all duration-500 group-hover:translate-x-3 group-hover:text-ink sm:text-6xl lg:text-7xl">
+                    {dict.portfolio.categories[c]}
+                  </span>
+                  <span className="flex items-center gap-4 text-sm text-muted">
+                    {String(projects.filter((p) => p.category === c).length).padStart(2, "0")}
+                    <ArrowRight className="size-5 -translate-x-2 opacity-0 transition-all duration-500 group-hover:translate-x-0 group-hover:opacity-100" />
+                  </span>
+                </Link>
+              </li>
+            ))}
+          </ul>
         </div>
       </section>
 

@@ -1,5 +1,6 @@
 import { NextResponse, type NextRequest } from "next/server";
 import { defaultLocale, locales, type Locale } from "@/i18n/config";
+import { SESSION_COOKIE, verifySession } from "@/lib/admin-auth";
 
 /** Picks the visitor's best language from the Accept-Language header. */
 function preferredLocale(request: NextRequest): Locale {
@@ -17,9 +18,19 @@ function preferredLocale(request: NextRequest): Locale {
   return defaultLocale;
 }
 
-export function proxy(request: NextRequest) {
+export async function proxy(request: NextRequest) {
   const { pathname } = request.nextUrl;
   const first = pathname.split("/")[1];
+
+  // Private admin panel: everything except the login page needs a valid session.
+  if (first === "admin") {
+    if (pathname === "/admin/login") return NextResponse.next();
+    if (await verifySession(request.cookies.get(SESSION_COOKIE)?.value)) return NextResponse.next();
+    const url = request.nextUrl.clone();
+    url.pathname = "/admin/login";
+    url.search = "";
+    return NextResponse.redirect(url);
+  }
 
   if ((locales as readonly string[]).includes(first)) return NextResponse.next();
 
