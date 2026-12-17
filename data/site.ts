@@ -16,7 +16,7 @@ export const site = {
   // WhatsApp number: digits only, with country code, no "+" (e.g. 994501234567).
   whatsapp: "994000000000", // PLACEHOLDER
   email: "hello@example.com", // PLACEHOLDER
-  instagram: "brics.interior", // PLACEHOLDER: Instagram handle without "@"
+  instagram: "brics_group", // Instagram handle without "@"
 
   address: {
     street: "Nizami küçəsi 00", // PLACEHOLDER
