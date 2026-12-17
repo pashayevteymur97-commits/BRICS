@@ -1,0 +1,243 @@
+import type { Localized } from "@/i18n/config";
+
+/**
+ * ─── HOW TO ADD A NEW PROJECT ────────────────────────────────────────────────
+ * 1. Put the photos in  public/images/projects/<slug>/  (JPG or WebP, ~2000px wide
+ *    is plenty; next/image creates smaller AVIF/WebP versions automatically).
+ * 2. Copy one of the objects below, change the slug, texts and image paths.
+ * 3. Commit and push. Vercel rebuilds the site; the project page, portfolio
+ *    card, sitemap entry, image sizes and blur placeholders are generated for
+ *    you (by scripts/generate-image-data.mjs, which runs before every build).
+ *
+ * `featured: true` shows the project on the home page.
+ * `beforeAfter` is optional: leave it out if you have no "before" photo.
+ * ─────────────────────────────────────────────────────────────────────────────
+ */
+
+export const categories = ["residential", "commercial", "hospitality"] as const;
+export type Category = (typeof categories)[number];
+
+export type ProjectImage = {
+  /** Path inside /public, e.g. "/images/projects/my-flat/1.jpg". */
+  src: string;
+  /** Short description of the photo for screen readers and search engines. */
+  alt: Localized;
+};
+
+export type Project = {
+  slug: string;
+  category: Category;
+  featured?: boolean;
+  year: number;
+  areaM2: number;
+  location: Localized;
+  title: Localized;
+  summary: Localized;
+  description: Localized;
+  scope: Localized;
+  cover: ProjectImage;
+  images: ProjectImage[];
+  beforeAfter?: { before: ProjectImage; after: ProjectImage };
+};
+
+const img = (src: string, alt: Localized): ProjectImage => ({ src, alt });
+
+// PLACEHOLDER content: replace these sample projects with your real work.
+export const projects: Project[] = [
+  {
+    slug: "yasamal-residence",
+    category: "residential",
+    featured: true,
+    year: 2025,
+    areaM2: 145,
+    location: { az: "Yasamal, Bakı", en: "Yasamal, Baku", ru: "Ясамал, Баку" },
+    title: { az: "Yasamalda mənzil", en: "Yasamal Residence", ru: "Квартира в Ясамале" },
+    summary: {
+      az: "Gənc ailə üçün işıqlı, isti tonlarda üç otaqlı mənzil.",
+      en: "A bright three-bedroom apartment in warm tones for a young family.",
+      ru: "Светлая трёхкомнатная квартира в тёплых тонах для молодой семьи.",
+    },
+    description: {
+      az: "Planlaşdırmanı açaraq qonaq otağı, mətbəx və yemək zonasını vahid məkanda birləşdirdik. Palıd döşəmə, əhəng suvağı və kətan parçalar sakit, isti fon yaradır, gizli saxlama sistemləri isə gündəlik əşyaları gözdən uzaq saxlayır.",
+      en: "We opened up the plan to join the living room, kitchen and dining area into one generous space. Oak floors, lime plaster and linen create a calm, warm backdrop, while built-in storage keeps everyday clutter out of sight.",
+      ru: "Мы открыли планировку, объединив гостиную, кухню и столовую в одно просторное пространство. Дубовый пол, известковая штукатурка и лён создают спокойный тёплый фон, а встроенные системы хранения убирают бытовые мелочи из виду.",
+    },
+    scope: {
+      az: "Dizayn layihəsi, 3D vizualizasiya, müəllif nəzarəti, komplektasiya",
+      en: "Design project, 3D visualisation, site supervision, furnishing",
+      ru: "Дизайн-проект, 3D-визуализация, авторский надзор, комплектация",
+    },
+    cover: img("/images/projects/yasamal-residence/1.jpg", {
+      az: "İsti tonlarda qonaq otağı, divan və böyük pəncərə",
+      en: "Warm-toned living room with a sofa and a large window",
+      ru: "Гостиная в тёплых тонах с диваном и большим окном",
+    }),
+    images: [
+      img("/images/projects/yasamal-residence/2.jpg", { az: "Dəyirmi asma çıraqlı yemək zonası", en: "Dining area with a round pendant lamp", ru: "Столовая с круглым подвесным светильником" }),
+      img("/images/projects/yasamal-residence/3.jpg", { az: "Yumşaq başlıqlı yataq otağı", en: "Bedroom with an upholstered headboard", ru: "Спальня с мягким изголовьем" }),
+      img("/images/projects/yasamal-residence/4.jpg", { az: "Ada ilə açıq rəngli mətbəx", en: "Light kitchen with an island", ru: "Светлая кухня с островом" }),
+    ],
+  },
+  {
+    slug: "sea-breeze-penthouse",
+    category: "residential",
+    featured: true,
+    year: 2024,
+    areaM2: 260,
+    location: { az: "Sea Breeze, Bakı", en: "Sea Breeze, Baku", ru: "Sea Breeze, Баку" },
+    title: { az: "Dəniz kənarında penthaus", en: "Seaside Penthouse", ru: "Пентхаус у моря" },
+    summary: {
+      az: "Xəzərə baxan, şalfey və daş çalarlarında yay evi.",
+      en: "A summer home overlooking the Caspian in sage and stone tones.",
+      ru: "Летний дом с видом на Каспий в оттенках шалфея и камня.",
+    },
+    description: {
+      az: "Dəniz mənzərəsini əsas mövzu etdik: aşağı mebel, təbii daş və şalfey rəngli tekstil baxışı üfüqə yönəldir. Hər otaq səhər işığından günbatımına qədər fərqli əhval yaradır.",
+      en: "The sea view became the main theme: low furniture, natural stone and sage textiles draw the eye to the horizon. Every room changes mood from morning light to sunset.",
+      ru: "Главной темой стал вид на море: низкая мебель, натуральный камень и текстиль цвета шалфея направляют взгляд к горизонту. Каждая комната меняет настроение от утреннего света до заката.",
+    },
+    scope: {
+      az: "Tam dizayn layihəsi, təmirin idarə olunması",
+      en: "Full design project, renovation management",
+      ru: "Полный дизайн-проект, управление ремонтом",
+    },
+    cover: img("/images/projects/sea-breeze-penthouse/1.jpg", { az: "Şalfey çalarlarında qonaq otağı", en: "Sage-toned living room", ru: "Гостиная в оттенках шалфея" }),
+    images: [
+      img("/images/projects/sea-breeze-penthouse/2.jpg", { az: "Sakit yataq otağı", en: "Calm bedroom", ru: "Спокойная спальня" }),
+      img("/images/projects/sea-breeze-penthouse/3.jpg", { az: "Tağlı güzgülü vanna otağı", en: "Bathroom with an arched mirror", ru: "Ванная с арочным зеркалом" }),
+      img("/images/projects/sea-breeze-penthouse/4.jpg", { az: "Yemək zonası", en: "Dining area", ru: "Столовая" }),
+    ],
+  },
+  {
+    slug: "old-city-apartment",
+    category: "residential",
+    featured: true,
+    year: 2024,
+    areaM2: 95,
+    location: { az: "İçərişəhər, Bakı", en: "Old City, Baku", ru: "Ичеришехер, Баку" },
+    title: { az: "İçərişəhərdə mənzil", en: "Old City Apartment", ru: "Квартира в Старом городе" },
+    summary: {
+      az: "Tarixi binada terrakota çalarlarında tam yenidənqurma.",
+      en: "A full renovation in terracotta tones inside a historic building.",
+      ru: "Полная реконструкция в терракотовых тонах в историческом здании.",
+    },
+    description: {
+      az: "Köhnə tağları və daş divarları qoruyaraq mühəndis sistemlərini tamamilə yenilədik. Terrakota, palıd və latun tarixi qabığa müasir, rahat həyat gətirir.",
+      en: "We kept the original arches and stone walls while completely renewing the building services. Terracotta, oak and brass bring modern comfort into the historic shell.",
+      ru: "Мы сохранили исторические арки и каменные стены, полностью обновив инженерные системы. Терракота, дуб и латунь добавляют современный комфорт историческим стенам.",
+    },
+    scope: {
+      az: "Yenidənqurma, dizayn layihəsi, müəllif nəzarəti",
+      en: "Renovation, design project, site supervision",
+      ru: "Реконструкция, дизайн-проект, авторский надзор",
+    },
+    cover: img("/images/projects/old-city-apartment/1.jpg", { az: "Terrakota tonlarında qonaq otağı", en: "Terracotta-toned living room", ru: "Гостиная в терракотовых тонах" }),
+    images: [
+      img("/images/projects/old-city-apartment/2.jpg", { az: "Mətbəx", en: "Kitchen", ru: "Кухня" }),
+      img("/images/projects/old-city-apartment/3.jpg", { az: "Yataq otağı", en: "Bedroom", ru: "Спальня" }),
+      img("/images/projects/old-city-apartment/4.jpg", { az: "Vanna otağı", en: "Bathroom", ru: "Ванная" }),
+    ],
+    beforeAfter: {
+      before: img("/images/projects/old-city-apartment/before.jpg", { az: "Təmirdən əvvəl boş otaq", en: "Empty room before renovation", ru: "Пустая комната до ремонта" }),
+      after: img("/images/projects/old-city-apartment/after.jpg", { az: "Təmirdən sonra hazır qonaq otağı", en: "Finished living room after renovation", ru: "Готовая гостиная после ремонта" }),
+    },
+  },
+  {
+    slug: "port-baku-office",
+    category: "commercial",
+    featured: true,
+    year: 2023,
+    areaM2: 420,
+    location: { az: "Port Baku, Bakı", en: "Port Baku, Baku", ru: "Port Baku, Баку" },
+    title: { az: "Port Baku-da ofis", en: "Port Baku Office", ru: "Офис в Port Baku" },
+    summary: {
+      az: "Şüşə arakəsmələr və təbii işıqla 40 nəfərlik açıq ofis.",
+      en: "An open office for 40 people with glass partitions and natural light.",
+      ru: "Открытый офис на 40 человек со стеклянными перегородками и естественным светом.",
+    },
+    description: {
+      az: "Komandanın iş axınını öyrənərək açıq iş yerləri, sakit fokus otaqları və qonaqları qarşılamaq üçün lounge zonası planlaşdırdıq. Akustik panellər və isti işıq gün boyu rahatlıq yaradır.",
+      en: "After studying how the team works, we planned open desks, quiet focus rooms and a lounge for welcoming guests. Acoustic panels and warm lighting keep the space comfortable all day.",
+      ru: "Изучив, как работает команда, мы спланировали открытые рабочие места, тихие комнаты для концентрации и лаунж для гостей. Акустические панели и тёплый свет делают пространство комфортным весь день.",
+    },
+    scope: {
+      az: "Planlaşdırma, dizayn layihəsi, 3D vizualizasiya",
+      en: "Space planning, design project, 3D visualisation",
+      ru: "Планировка, дизайн-проект, 3D-визуализация",
+    },
+    cover: img("/images/projects/port-baku-office/1.jpg", { az: "Şüşə arakəsməli açıq ofis", en: "Open office with glass partitions", ru: "Открытый офис со стеклянными перегородками" }),
+    images: [
+      img("/images/projects/port-baku-office/2.jpg", { az: "Görüş otağı", en: "Meeting room", ru: "Переговорная" }),
+      img("/images/projects/port-baku-office/3.jpg", { az: "İş yerləri", en: "Workstations", ru: "Рабочие места" }),
+      img("/images/projects/port-baku-office/4.jpg", { az: "Lounge zonası", en: "Lounge area", ru: "Лаунж-зона" }),
+    ],
+  },
+  {
+    slug: "boutique-cafe",
+    category: "hospitality",
+    year: 2023,
+    areaM2: 110,
+    location: { az: "Nərimanov, Bakı", en: "Narimanov, Baku", ru: "Нариманов, Баку" },
+    title: { az: "Butik kafe", en: "Boutique Café", ru: "Бутик-кафе" },
+    summary: {
+      az: "Tünd, intim atmosferli 40 yerlik kafe.",
+      en: "A 40-seat café with a dark, intimate atmosphere.",
+      ru: "Кафе на 40 мест с тёмной, камерной атмосферой.",
+    },
+    description: {
+      az: "Tünd divarlar, isti işıq və yumşaq kreslolar qonaqları uzun söhbətlərə dəvət edir. Bar piştaxtası məkanın mərkəzinə çevrildi.",
+      en: "Dark walls, warm light and soft seating invite guests to stay for long conversations. The bar counter became the heart of the space.",
+      ru: "Тёмные стены, тёплый свет и мягкие кресла располагают к долгим разговорам. Барная стойка стала сердцем пространства.",
+    },
+    scope: {
+      az: "Konsepsiya, dizayn layihəsi, mebel dizaynı",
+      en: "Concept, design project, bespoke furniture",
+      ru: "Концепция, дизайн-проект, авторская мебель",
+    },
+    cover: img("/images/projects/boutique-cafe/1.jpg", { az: "Asma çıraqlı tünd kafe zalı", en: "Dark café hall with a pendant lamp", ru: "Тёмный зал кафе с подвесным светильником" }),
+    images: [
+      img("/images/projects/boutique-cafe/2.jpg", { az: "Bar zonası", en: "Bar area", ru: "Барная зона" }),
+      img("/images/projects/boutique-cafe/3.jpg", { az: "Yumşaq oturacaqlar", en: "Soft seating", ru: "Мягкие кресла" }),
+      img("/images/projects/boutique-cafe/4.jpg", { az: "Masalar", en: "Tables", ru: "Столы" }),
+    ],
+  },
+  {
+    slug: "villa-mardakan",
+    category: "residential",
+    year: 2022,
+    areaM2: 380,
+    location: { az: "Mərdəkan, Bakı", en: "Mardakan, Baku", ru: "Мардакан, Баку" },
+    title: { az: "Mərdəkanda villa", en: "Villa in Mardakan", ru: "Вилла в Мардакане" },
+    summary: {
+      az: "Bağa açılan, təbii materiallarla bəzədilmiş ailə villası.",
+      en: "A family villa opening onto the garden, finished in natural materials.",
+      ru: "Семейная вилла с выходом в сад, отделанная натуральными материалами.",
+    },
+    description: {
+      az: "Evin bağla əlaqəsini gücləndirmək üçün böyük şüşə qapılar, daş döşəmə və açıq rəngli taxta seçdik. Uşaqlar və qonaqlar üçün ayrıca zonalar ailə həyatını rahatlaşdırır.",
+      en: "To connect the house with the garden we used large glass doors, stone floors and pale timber. Separate zones for children and guests make family life easier.",
+      ru: "Чтобы связать дом с садом, мы использовали большие стеклянные двери, каменный пол и светлое дерево. Отдельные зоны для детей и гостей делают семейную жизнь удобнее.",
+    },
+    scope: {
+      az: "Yenidənqurma, tam dizayn layihəsi, komplektasiya",
+      en: "Renovation, full design project, furnishing",
+      ru: "Реконструкция, полный дизайн-проект, комплектация",
+    },
+    cover: img("/images/projects/villa-mardakan/1.jpg", { az: "Villanın qonaq otağı", en: "Villa living room", ru: "Гостиная виллы" }),
+    images: [
+      img("/images/projects/villa-mardakan/2.jpg", { az: "Mətbəx", en: "Kitchen", ru: "Кухня" }),
+      img("/images/projects/villa-mardakan/3.jpg", { az: "Vanna otağı", en: "Bathroom", ru: "Ванная" }),
+      img("/images/projects/villa-mardakan/4.jpg", { az: "Yataq otağı", en: "Bedroom", ru: "Спальня" }),
+    ],
+    beforeAfter: {
+      before: img("/images/projects/villa-mardakan/before.jpg", { az: "Təmirdən əvvəl", en: "Before renovation", ru: "До ремонта" }),
+      after: img("/images/projects/villa-mardakan/after.jpg", { az: "Təmirdən sonra", en: "After renovation", ru: "После ремонта" }),
+    },
+  },
+];
+
+export function getProject(slug: string) {
+  return projects.find((p) => p.slug === slug);
+}
+
+export const featuredProjects = projects.filter((p) => p.featured);

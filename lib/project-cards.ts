@@ -1,0 +1,22 @@
+import type { Locale } from "@/i18n/config";
+import type { Dictionary } from "@/i18n/get-dictionary";
+import type { Project, ProjectImage } from "@/data/projects";
+import type { ProjectCardData } from "@/components/ProjectCard";
+import { imageProps } from "./images";
+
+export function localizedImage(image: ProjectImage, locale: Locale) {
+  return { ...imageProps(image.src), alt: image.alt[locale] };
+}
+
+export function toCard(project: Project, locale: Locale, dict: Dictionary): ProjectCardData {
+  return {
+    slug: project.slug,
+    href: `/${locale}/portfolio/${project.slug}`,
+    title: project.title[locale],
+    summary: project.summary[locale],
+    category: project.category,
+    categoryLabel: dict.portfolio.categories[project.category],
+    year: project.year,
+    image: localizedImage(project.cover, locale),
+  };
+}

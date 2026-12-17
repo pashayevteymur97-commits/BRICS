@@ -1,0 +1,63 @@
+import Link from "next/link";
+import type { Locale } from "@/i18n/config";
+import type { Dictionary } from "@/i18n/get-dictionary";
+import { site, whatsappUrl } from "@/data/site";
+import { NavLink } from "./NavLink";
+import { LanguageSwitcher } from "./LanguageSwitcher";
+import { MobileMenu } from "./MobileMenu";
+
+export function navItems(locale: Locale, dict: Dictionary) {
+  return [
+    { href: `/${locale}`, label: dict.nav.home, exact: true },
+    { href: `/${locale}/portfolio`, label: dict.nav.portfolio },
+    { href: `/${locale}/services`, label: dict.nav.services },
+    { href: `/${locale}/about`, label: dict.nav.about },
+    { href: `/${locale}/contact`, label: dict.nav.contact },
+  ];
+}
+
+export function Header({ locale, dict }: { locale: Locale; dict: Dictionary }) {
+  const items = navItems(locale, dict);
+  return (
+    <header className="sticky top-0 z-40 border-b border-ink/10 bg-paper/90 backdrop-blur-md">
+      <div className="container-page flex h-16 items-center justify-between gap-6 lg:h-20">
+        <Link href={`/${locale}`} className="font-serif text-2xl tracking-wide" aria-label={`${site.name}, ${dict.nav.home}`}>
+          {site.shortName}
+          <span className="ml-2 hidden text-xs font-sans tracking-[0.3em] text-muted uppercase sm:inline">Interior</span>
+        </Link>
+
+        <nav aria-label={dict.nav.primary} className="hidden lg:block">
+          <ul className="flex items-center gap-8 text-sm">
+            {items.slice(1).map((item) => (
+              <li key={item.href}>
+                <NavLink href={item.href} className="py-2">
+                  {item.label}
+                </NavLink>
+              </li>
+            ))}
+          </ul>
+        </nav>
+
+        <div className="hidden items-center gap-6 lg:flex">
+          <LanguageSwitcher current={locale} label={dict.nav.language} />
+          <Link href={`/${locale}/contact`} className="btn-primary min-h-11 px-5">
+            {dict.common.bookConsultation}
+          </Link>
+        </div>
+
+        <MobileMenu
+          locale={locale}
+          items={items}
+          whatsappUrl={whatsappUrl}
+          labels={{
+            open: dict.nav.openMenu,
+            close: dict.nav.closeMenu,
+            menu: dict.nav.menu,
+            language: dict.nav.language,
+            whatsapp: dict.common.whatsapp,
+          }}
+        />
+      </div>
+    </header>
+  );
+}

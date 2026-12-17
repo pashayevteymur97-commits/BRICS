@@ -1,0 +1,157 @@
+import Image from "next/image";
+import Link from "next/link";
+import type { Metadata } from "next";
+import { notFound } from "next/navigation";
+import { hasLocale, locales } from "@/i18n/config";
+import { getDictionary } from "@/i18n/get-dictionary";
+import { localeUrl, pageMetadata } from "@/lib/seo";
+import { localizedImage } from "@/lib/project-cards";
+import { getProject, projects } from "@/data/projects";
+import { site } from "@/data/site";
+import { Gallery } from "@/components/Gallery";
+import { BeforeAfter } from "@/components/BeforeAfter";
+import { ContactCta } from "@/components/ContactCta";
+import { JsonLd } from "@/components/JsonLd";
+import { ArrowLeft, ArrowRight } from "@/components/Icons";
+
+export function generateStaticParams() {
+  return locales.flatMap((lang) => projects.map((p) => ({ lang, slug: p.slug })));
+}
+
+export const dynamicParams = false;
+
+export async function generateMetadata({ params }: PageProps<"/[lang]/portfolio/[slug]">): Promise<Metadata> {
+  const { lang, slug } = await params;
+  const project = getProject(slug);
+  if (!hasLocale(lang) || !project) return {};
+  return pageMetadata({
+    locale: lang,
+    path: `/portfolio/${slug}`,
+    title: project.title[lang],
+    description: project.summary[lang],
+    image: { url: project.cover.src, alt: project.cover.alt[lang] },
+  });
+}
+
+export default async function ProjectPage({ params }: PageProps<"/[lang]/portfolio/[slug]">) {
+  const { lang, slug } = await params;
+  const project = getProject(slug);
+  if (!hasLocale(lang) || !project) notFound();
+  const dict = await getDictionary(lang);
+  const t = dict.project;
+
+  const index = projects.findIndex((p) => p.slug === slug);
+  const next = projects[(index + 1) % projects.length];
+
+  const facts = [
+    { label: t.location, value: project.location[lang] },
+    { label: t.area, value: `${project.areaM2} m²` },
+    { label: t.year, value: String(project.year) },
+    { label: t.category, value: dict.portfolio.categories[project.category] },
+    { label: t.services, value: project.scope[lang] },
+  ];
+
+  const breadcrumbs = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: site.name, item: localeUrl(lang) },
+      { "@type": "ListItem", position: 2, name: dict.nav.portfolio, item: localeUrl(lang, "/portfolio") },
+      { "@type": "ListItem", position: 3, name: project.title[lang], item: localeUrl(lang, `/portfolio/${slug}`) },
+    ],
+  };
+
+  return (
+    <>
+      <article>
+        <header className="container-page pt-10 lg:pt-16">
+          <Link href={`/${lang}/portfolio`} className="inline-flex min-h-11 items-center gap-2 text-sm text-muted hover:text-ink">
+            <ArrowLeft className="size-4" />
+            {t.back}
+          </Link>
+          <div className="mt-6 grid gap-10 lg:grid-cols-12 lg:items-end">
+            <div className="lg:col-span-7">
+              <p className="eyebrow">{dict.portfolio.categories[project.category]}</p>
+              <h1 className="mt-4 text-5xl leading-[1.02] sm:text-6xl lg:text-7xl">{project.title[lang]}</h1>
+            </div>
+            <p className="text-lg leading-relaxed text-muted lg:col-span-5">{project.summary[lang]}</p>
+          </div>
+        </header>
+
+        <div className="container-page mt-12">
+          <Image
+            {...localizedImage(project.cover, lang)}
+            alt={project.cover.alt[lang]}
+            preload
+            sizes="(min-width: 1440px) 1340px, 100vw"
+            className="aspect-[16/10] w-full object-cover"
+          />
+        </div>
+
+        <section className="container-page mt-16 grid gap-12 lg:mt-24 lg:grid-cols-12">
+          <dl className="grid grid-cols-2 gap-6 self-start border-t border-ink/15 pt-6 lg:col-span-4 lg:grid-cols-1">
+            {facts.map((f) => (
+              <div key={f.label}>
+                <dt className="text-xs tracking-[0.18em] text-muted uppercase">{f.label}</dt>
+                <dd className="mt-1">{f.value}</dd>
+              </div>
+            ))}
+          </dl>
+          <div className="lg:col-span-7 lg:col-start-6">
+            <p className="font-serif text-2xl leading-snug sm:text-3xl">{project.description[lang]}</p>
+          </div>
+        </section>
+
+        {project.beforeAfter ? (
+          <section className="container-page mt-20 lg:mt-28" aria-labelledby="before-after">
+            <h2 id="before-after" className="text-4xl">
+              {t.beforeAfter}
+            </h2>
+            <div className="mt-8">
+              <BeforeAfter
+                before={localizedImage(project.beforeAfter.before, lang)}
+                after={localizedImage(project.beforeAfter.after, lang)}
+                labels={{ before: t.before, after: t.after, slider: t.sliderLabel }}
+              />
+            </div>
+          </section>
+        ) : null}
+
+        <section className="container-page mt-20 lg:mt-28" aria-labelledby="gallery">
+          <h2 id="gallery" className="text-4xl">
+            {t.gallery}
+          </h2>
+          <div className="mt-8">
+            <Gallery
+              images={project.images.map((img) => localizedImage(img, lang))}
+              labels={{
+                open: t.openImage,
+                close: t.close,
+                previous: t.previous,
+                next: t.next,
+                counter: t.imageCounter,
+              }}
+            />
+          </div>
+        </section>
+
+        {next && next.slug !== slug ? (
+          <nav className="container-page mt-20 border-t border-ink/15 pt-10 lg:mt-28" aria-label={t.nextProject}>
+            <Link href={`/${lang}/portfolio/${next.slug}`} className="group flex items-center justify-between gap-6">
+              <span>
+                <span className="eyebrow block">{t.nextProject}</span>
+                <span className="mt-3 block font-serif text-4xl sm:text-5xl">{next.title[lang]}</span>
+              </span>
+              <ArrowRight className="size-8 shrink-0 transition-transform duration-300 group-hover:translate-x-2" />
+            </Link>
+          </nav>
+        ) : null}
+      </article>
+
+      <div className="mt-20 lg:mt-28">
+        <ContactCta locale={lang} dict={dict} title={t.ctaTitle} />
+      </div>
+      <JsonLd data={breadcrumbs} />
+    </>
+  );
+}

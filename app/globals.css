@@ -1,0 +1,109 @@
+@import "tailwindcss";
+
+@theme {
+  /* Palette: warm off-white, charcoal and one muted sage accent. */
+  --color-paper: #f6f3ee;
+  --color-sand: #ece6dd;
+  --color-stone: #d9d1c5;
+  --color-ink: #23211f;
+  --color-muted: #5d5853;
+  --color-sage: #7d8b74;
+  --color-sage-dark: #56634f;
+
+  --font-serif: var(--font-cormorant), "Georgia", serif;
+  --font-sans: var(--font-manrope), system-ui, sans-serif;
+
+  --ease-soft: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-paper text-ink font-sans antialiased;
+    font-feature-settings: "ss01";
+  }
+
+  h1,
+  h2,
+  h3 {
+    @apply font-serif font-normal tracking-tight;
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-sage-dark);
+    outline-offset: 3px;
+  }
+
+  ::selection {
+    background: var(--color-stone);
+  }
+}
+
+@utility container-page {
+  @apply mx-auto w-full max-w-[1440px] px-5 sm:px-8 lg:px-12;
+}
+
+@utility eyebrow {
+  @apply text-xs font-medium tracking-[0.2em] text-sage-dark uppercase;
+}
+
+@utility btn {
+  @apply inline-flex min-h-12 items-center justify-center gap-2 px-7 text-sm font-medium tracking-wide transition-colors duration-300;
+}
+@utility btn-primary {
+  @apply btn bg-ink text-paper hover:bg-sage-dark;
+}
+@utility btn-outline {
+  @apply btn border border-ink/30 text-ink hover:border-ink hover:bg-ink hover:text-paper;
+}
+@utility btn-light {
+  @apply btn bg-paper text-ink hover:bg-sand;
+}
+
+@utility link-underline {
+  @apply underline decoration-ink/30 decoration-1 underline-offset-4 transition-colors hover:decoration-ink;
+}
+
+@utility field {
+  @apply block w-full rounded-none border-0 border-b border-ink/25 bg-transparent px-0 py-3 text-base text-ink placeholder:text-muted/70 focus:border-ink focus:outline-none;
+}
+
+/* Scroll reveal. Content stays visible if JavaScript is off (no .js class). */
+.js [data-reveal] {
+  opacity: 0;
+  transform: translateY(24px);
+  transition:
+    opacity 0.9s var(--ease-soft),
+    transform 0.9s var(--ease-soft);
+  transition-delay: var(--reveal-delay, 0ms);
+}
+.js [data-reveal].is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  .js [data-reveal] {
+    opacity: 1;
+    transform: none;
+  }
+}

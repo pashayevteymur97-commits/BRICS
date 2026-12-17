@@ -1,0 +1,67 @@
+import Image from "next/image";
+import Link from "next/link";
+import { ArrowRight } from "./Icons";
+
+export type ProjectCardData = {
+  slug: string;
+  href: string;
+  title: string;
+  summary: string;
+  categoryLabel: string;
+  category: string;
+  year: number;
+  image: {
+    src: string;
+    alt: string;
+    width: number;
+    height: number;
+    placeholder: "blur";
+    blurDataURL: string;
+  };
+};
+
+type Props = {
+  project: ProjectCardData;
+  sizes?: string;
+  priority?: boolean;
+  /** Visually hidden suffix, e.g. "View project", for screen-reader context. */
+  linkLabel: string;
+  headingLevel?: "h2" | "h3";
+};
+
+export function ProjectCard({
+  project,
+  sizes = "(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw",
+  priority = false,
+  linkLabel,
+  headingLevel: Heading = "h3",
+}: Props) {
+  return (
+    <article className="group relative">
+      <div className="overflow-hidden bg-sand">
+        <Image
+          {...project.image}
+          alt={project.image.alt}
+          sizes={sizes}
+          preload={priority}
+          className="aspect-[4/3] w-full object-cover transition-transform duration-[1.2s] ease-[var(--ease-soft)] group-hover:scale-[1.03]"
+        />
+      </div>
+      <div className="mt-5 flex items-start justify-between gap-4">
+        <div>
+          <p className="text-xs tracking-[0.18em] text-muted uppercase">
+            {project.categoryLabel} · {project.year}
+          </p>
+          <Heading className="mt-2 text-2xl sm:text-3xl">
+            <Link href={project.href} className="after:absolute after:inset-0">
+              {project.title}
+              <span className="sr-only">, {linkLabel}</span>
+            </Link>
+          </Heading>
+          <p className="mt-2 text-sm leading-relaxed text-muted">{project.summary}</p>
+        </div>
+        <ArrowRight className="mt-8 size-5 shrink-0 text-muted transition-transform duration-300 group-hover:translate-x-1 group-hover:text-ink" />
+      </div>
+    </article>
+  );
+}
