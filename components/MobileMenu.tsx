@@ -61,7 +61,7 @@ export function MobileMenu({ locale, items, labels, whatsappUrl }: Props) {
         aria-label={labels.menu}
         onClose={() => setOpen(false)}
         onClick={(e) => e.target === e.currentTarget && setOpen(false)}
-        className="m-0 ml-auto h-dvh max-h-none w-full max-w-sm bg-paper p-0 text-ink backdrop:bg-ink/40"
+        className="m-0 ml-auto h-dvh max-h-none w-full max-w-sm bg-paper p-0 text-ink backdrop:bg-black/60"
       >
         <div className="flex h-full flex-col px-6 pt-4 pb-8">
           <div className="flex items-center justify-between">

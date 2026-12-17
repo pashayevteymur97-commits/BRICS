@@ -1,14 +1,15 @@
 @import "tailwindcss";
 
 @theme {
-  /* Palette: warm off-white, charcoal and one muted sage accent. */
-  --color-paper: #f6f3ee;
-  --color-sand: #ece6dd;
-  --color-stone: #d9d1c5;
-  --color-ink: #23211f;
-  --color-muted: #5d5853;
-  --color-sage: #7d8b74;
-  --color-sage-dark: #56634f;
+  /* Palette: near-black background, warm off-white text, one soft stone accent.
+     Roles: paper = page background, sand = raised surfaces, ink = main text. */
+  --color-paper: #121212;
+  --color-sand: #1b1b1a;
+  --color-stone: #3a3835;
+  --color-ink: #f1eee8;
+  --color-muted: #a8a39b;
+  --color-sage: #b9c3ae;
+  --color-sage-dark: #cdbfa8;
 
   --font-serif: var(--font-cormorant), "Georgia", serif;
   --font-sans: var(--font-manrope), system-ui, sans-serif;
@@ -30,7 +31,7 @@
   h1,
   h2,
   h3 {
-    @apply font-serif font-normal tracking-tight;
+    @apply font-sans font-light tracking-[-0.01em] uppercase;
     text-wrap: balance;
   }
 
@@ -46,6 +47,10 @@
   ::selection {
     background: var(--color-stone);
   }
+
+  html {
+    color-scheme: dark;
+  }
 }
 
 @utility container-page {
@@ -57,7 +62,7 @@
 }
 
 @utility btn {
-  @apply inline-flex min-h-12 items-center justify-center gap-2 px-7 text-sm font-medium tracking-wide transition-colors duration-300;
+  @apply inline-flex min-h-12 items-center justify-center gap-2 rounded-full px-7 text-xs font-medium tracking-[0.16em] uppercase transition-colors duration-300;
 }
 @utility btn-primary {
   @apply btn bg-ink text-paper hover:bg-sage-dark;
@@ -77,6 +82,53 @@
   @apply block w-full rounded-none border-0 border-b border-ink/25 bg-transparent px-0 py-3 text-base text-ink placeholder:text-muted/70 focus:border-ink focus:outline-none;
 }
 
+/* Hero: slow zoom-out of the photo and staggered rise of the text on load. */
+@keyframes hero-zoom {
+  from {
+    transform: scale(1.14);
+  }
+  to {
+    transform: scale(1);
+  }
+}
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(36px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes scroll-cue {
+  0% {
+    transform: scaleY(0);
+    transform-origin: top;
+  }
+  50% {
+    transform: scaleY(1);
+    transform-origin: top;
+  }
+  51% {
+    transform-origin: bottom;
+  }
+  100% {
+    transform: scaleY(0);
+    transform-origin: bottom;
+  }
+}
+.hero-zoom {
+  animation: hero-zoom 2.8s var(--ease-soft) both;
+}
+.rise {
+  animation: rise 1.3s var(--ease-soft) both;
+  animation-delay: var(--d, 0ms);
+}
+.scroll-cue {
+  animation: scroll-cue 2.2s ease-in-out infinite;
+}
+
 /* Scroll reveal. Content stays visible if JavaScript is off (no .js class). */
 .js [data-reveal] {
   opacity: 0;
@@ -90,6 +142,29 @@
   opacity: 1;
   transform: none;
 }
+/* Images open like a curtain from the bottom. The clip sits on the child,
+   because a clipped target never counts as visible for IntersectionObserver. */
+.js [data-reveal="image"] {
+  opacity: 1;
+  transform: none;
+}
+.js [data-reveal="image"] > * {
+  clip-path: inset(100% 0 0 0);
+  transition: clip-path 1.4s var(--ease-soft);
+  transition-delay: var(--reveal-delay, 0ms);
+}
+.js [data-reveal="image"] img {
+  transform: scale(1.15);
+  transition:
+    transform 1.8s var(--ease-soft),
+    scale 1.2s var(--ease-soft);
+}
+.js [data-reveal="image"].is-visible > * {
+  clip-path: inset(0 0 0 0);
+}
+.js [data-reveal="image"].is-visible img {
+  transform: scale(1);
+}
 
 @media (prefers-reduced-motion: reduce) {
   html {
@@ -102,8 +177,13 @@
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
   }
-  .js [data-reveal] {
+  .js [data-reveal],
+  .js [data-reveal="image"] > * {
     opacity: 1;
+    transform: none;
+    clip-path: none;
+  }
+  .js [data-reveal="image"] img {
     transform: none;
   }
 }

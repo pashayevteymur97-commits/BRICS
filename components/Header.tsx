@@ -19,15 +19,15 @@ export function navItems(locale: Locale, dict: Dictionary) {
 export function Header({ locale, dict }: { locale: Locale; dict: Dictionary }) {
   const items = navItems(locale, dict);
   return (
-    <header className="sticky top-0 z-40 border-b border-ink/10 bg-paper/90 backdrop-blur-md">
+    <header className="sticky top-0 z-40 border-b border-white/10 bg-black/35 backdrop-blur-md">
       <div className="container-page flex h-16 items-center justify-between gap-6 lg:h-20">
-        <Link href={`/${locale}`} className="font-serif text-2xl tracking-wide" aria-label={`${site.name}, ${dict.nav.home}`}>
+        <Link href={`/${locale}`} className="text-xl font-light tracking-[0.35em] uppercase" aria-label={`${site.name}, ${dict.nav.home}`}>
           {site.shortName}
           <span className="ml-2 hidden text-xs font-sans tracking-[0.3em] text-muted uppercase sm:inline">Interior</span>
         </Link>
 
         <nav aria-label={dict.nav.primary} className="hidden lg:block">
-          <ul className="flex items-center gap-8 text-sm">
+          <ul className="flex items-center gap-9 text-xs tracking-[0.16em] uppercase">
             {items.slice(1).map((item) => (
               <li key={item.href}>
                 <NavLink href={item.href} className="py-2">

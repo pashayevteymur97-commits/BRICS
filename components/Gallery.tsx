@@ -96,12 +96,12 @@ export function Gallery({ images, labels }: Props) {
         onKeyDown={onKeyDown}
         onTouchStart={onTouchStart}
         onTouchEnd={onTouchEnd}
-        className="m-0 h-dvh max-h-none w-screen max-w-none bg-ink/95 p-0 text-paper backdrop:bg-ink/80"
+        className="m-0 h-dvh max-h-none w-screen max-w-none bg-black/95 p-0 text-white backdrop:bg-black/80"
       >
         {current ? (
           <div className="flex h-full flex-col">
             <div className="flex items-center justify-between px-4 py-3 sm:px-6">
-              <p className="text-sm text-paper/70" aria-live="polite">
+              <p className="text-sm text-white/70" aria-live="polite">
                 {format(labels.counter, { n: (index ?? 0) + 1, total })}
               </p>
               <button type="button" onClick={close} className="inline-flex min-h-11 min-w-11 items-center justify-center" autoFocus>
@@ -122,7 +122,7 @@ export function Gallery({ images, labels }: Props) {
                   <button
                     type="button"
                     onClick={() => show((index ?? 0) - 1)}
-                    className="absolute top-1/2 left-2 inline-flex size-12 -translate-y-1/2 items-center justify-center bg-ink/60 hover:bg-ink sm:left-4"
+                    className="absolute top-1/2 left-2 inline-flex size-12 -translate-y-1/2 items-center justify-center bg-black/50 hover:bg-black sm:left-4"
                   >
                     <ArrowLeft />
                     <span className="sr-only">{labels.previous}</span>
@@ -130,7 +130,7 @@ export function Gallery({ images, labels }: Props) {
                   <button
                     type="button"
                     onClick={() => show((index ?? 0) + 1)}
-                    className="absolute top-1/2 right-2 inline-flex size-12 -translate-y-1/2 items-center justify-center bg-ink/60 hover:bg-ink sm:right-4"
+                    className="absolute top-1/2 right-2 inline-flex size-12 -translate-y-1/2 items-center justify-center bg-black/50 hover:bg-black sm:right-4"
                   >
                     <ArrowRight />
                     <span className="sr-only">{labels.next}</span>
@@ -138,7 +138,7 @@ export function Gallery({ images, labels }: Props) {
                 </>
               ) : null}
             </div>
-            <p className="px-4 pb-4 text-center text-sm text-paper/70">{current.alt}</p>
+            <p className="px-4 pb-4 text-center text-sm text-white/70">{current.alt}</p>
           </div>
         ) : null}
       </dialog>

@@ -15,12 +15,12 @@ export default async function OpengraphImage() {
 
   return new ImageResponse(
     (
-      <div style={{ display: "flex", width: "100%", height: "100%", background: "#f6f3ee" }}>
+      <div style={{ display: "flex", width: "100%", height: "100%", background: "#121212" }}>
         <div style={{ display: "flex", flexDirection: "column", justifyContent: "space-between", width: 520, padding: 64 }}>
-          <div style={{ fontSize: 22, letterSpacing: 6, color: "#56634f" }}>INTERIOR DESIGN · BAKU</div>
+          <div style={{ fontSize: 22, letterSpacing: 6, color: "#cdbfa8" }}>INTERIOR DESIGN · BAKU</div>
           <div style={{ display: "flex", flexDirection: "column" }}>
-            <div style={{ fontSize: 84, color: "#23211f", lineHeight: 1 }}>{site.shortName}</div>
-            <div style={{ fontSize: 30, color: "#5d5853", marginTop: 20 }}>Residential · Commercial · 3D</div>
+            <div style={{ fontSize: 84, color: "#f1eee8", lineHeight: 1 }}>{site.shortName}</div>
+            <div style={{ fontSize: 30, color: "#a8a39b", marginTop: 20 }}>Residential · Commercial · 3D</div>
           </div>
         </div>
         <img src={src} alt="" width={680} height={630} style={{ objectFit: "cover" }} />

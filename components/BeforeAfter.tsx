@@ -21,16 +21,16 @@ export function BeforeAfter({ before, after, labels }: Props) {
         <Image {...before} alt={before.alt} sizes="(min-width: 1440px) 1340px, 100vw" className="block h-full w-full object-cover" />
       </div>
 
-      <div className="pointer-events-none absolute inset-y-0 w-px bg-paper" style={{ left: `${position}%` }} aria-hidden>
-        <span className="absolute top-1/2 left-1/2 flex size-11 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full bg-paper text-ink shadow-md">
+      <div className="pointer-events-none absolute inset-y-0 w-px bg-white" style={{ left: `${position}%` }} aria-hidden>
+        <span className="absolute top-1/2 left-1/2 flex size-11 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full bg-white text-black shadow-md">
           ↔
         </span>
       </div>
 
-      <span className="pointer-events-none absolute top-4 left-4 bg-ink/70 px-3 py-1 text-xs tracking-[0.15em] text-paper uppercase">
+      <span className="pointer-events-none absolute top-4 left-4 bg-black/60 px-3 py-1 text-xs tracking-[0.15em] text-white uppercase">
         {labels.before}
       </span>
-      <span className="pointer-events-none absolute top-4 right-4 bg-ink/70 px-3 py-1 text-xs tracking-[0.15em] text-paper uppercase">
+      <span className="pointer-events-none absolute top-4 right-4 bg-black/60 px-3 py-1 text-xs tracking-[0.15em] text-white uppercase">
         {labels.after}
       </span>
 

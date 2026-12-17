@@ -40,31 +40,35 @@ export default async function HomePage({ params }: PageProps<"/[lang]">) {
   return (
     <>
       {/* Hero */}
-      <section className="relative">
-        <div className="container-page grid items-end gap-10 pt-10 pb-16 lg:grid-cols-12 lg:gap-12 lg:pt-16 lg:pb-24">
-          <div className="lg:col-span-5 lg:pb-8">
-            <p className="eyebrow">{t.heroEyebrow}</p>
-            <h1 className="mt-5 text-5xl leading-[1.02] sm:text-6xl xl:text-7xl">{t.heroTitle}</h1>
-            <p className="mt-6 max-w-md text-base leading-relaxed text-muted sm:text-lg">{t.heroText}</p>
-            <div className="mt-10 flex flex-col gap-3 sm:flex-row">
-              <Link href={`/${lang}/contact`} className="btn-primary">
+      <section className="relative -mt-16 flex min-h-[100svh] items-end overflow-hidden lg:-mt-20">
+        <Image
+          {...imageProps("/images/projects/landau-library/15.jpg")}
+          alt=""
+          preload
+          sizes="100vw"
+          className="hero-zoom absolute inset-0 h-full w-full object-cover object-[center_62%]"
+        />
+        <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/35 to-black/45" aria-hidden />
+        <div className="container-page relative pt-40 pb-14 text-white lg:pb-20">
+          <p className="rise text-xs font-medium tracking-[0.3em] text-white/80 uppercase" style={{ "--d": "300ms" } as React.CSSProperties}>
+            {t.heroEyebrow}
+          </p>
+          <h1 style={{ "--d": "450ms" } as React.CSSProperties} className="rise mt-6 max-w-5xl text-[2.4rem] leading-[1.1] sm:text-6xl lg:text-7xl xl:text-[5.5rem]">{t.heroTitle}</h1>
+          <div className="rise mt-10 flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between" style={{ "--d": "700ms" } as React.CSSProperties}>
+            <p className="max-w-md text-base leading-relaxed text-white/80 sm:text-lg">{t.heroText}</p>
+            <div className="flex flex-col gap-3 sm:flex-row">
+              <Link href={`/${lang}/contact`} className="btn bg-white text-black hover:bg-white/85">
                 {dict.common.bookConsultation}
               </Link>
-              <Link href={`/${lang}/portfolio`} className="btn-outline">
+              <Link href={`/${lang}/portfolio`} className="btn border border-white/50 text-white hover:border-white hover:bg-white hover:text-black">
                 {dict.common.viewProjects}
               </Link>
             </div>
           </div>
-          <div className="lg:col-span-7">
-            <Image
-              {...imageProps("/images/hero.jpg")}
-              alt=""
-              preload
-              sizes="(min-width: 1440px) 800px, (min-width: 1024px) 58vw, 100vw"
-              className="aspect-[4/3] w-full object-cover lg:aspect-[5/4]"
-            />
-          </div>
         </div>
+        <span className="absolute bottom-0 left-1/2 hidden h-14 w-px -translate-x-1/2 bg-white/25 lg:block" aria-hidden>
+          <span className="scroll-cue absolute inset-0 bg-white" />
+        </span>
       </section>
 
       {/* About */}
@@ -92,7 +96,7 @@ export default async function HomePage({ params }: PageProps<"/[lang]">) {
               <ArrowRight className="size-4" />
             </Link>
           </div>
-          <div className="lg:col-span-5 lg:col-start-8" data-reveal>
+          <div className="overflow-hidden lg:col-span-5 lg:col-start-8" data-reveal="image">
             <Image
               {...imageProps("/images/about.jpg")}
               alt=""
@@ -138,8 +142,8 @@ export default async function HomePage({ params }: PageProps<"/[lang]">) {
             </Link>
           </div>
           <ul className="mt-12 grid gap-x-8 gap-y-14 sm:grid-cols-2 lg:mt-16">
-            {featuredProjects.slice(0, 4).map((p) => (
-              <li key={p.slug} data-reveal>
+            {featuredProjects.slice(0, 4).map((p, i) => (
+              <li key={p.slug} data-reveal style={{ "--reveal-delay": `${(i % 2) * 150}ms` } as React.CSSProperties}>
                 <ProjectCard
                   project={toCard(p, lang, dict)}
                   sizes="(min-width: 1440px) 680px, (min-width: 640px) 50vw, 100vw"
@@ -152,17 +156,17 @@ export default async function HomePage({ params }: PageProps<"/[lang]">) {
       </section>
 
       {/* Process */}
-      <section className="bg-ink py-20 text-paper lg:py-32">
+      <section className="border-y border-ink/10 bg-sand py-20 lg:py-32">
         <div className="container-page">
           <div className="max-w-2xl" data-reveal>
             <p className="text-xs font-medium tracking-[0.2em] text-stone uppercase">{t.processEyebrow}</p>
-            <h2 className="mt-4 text-4xl leading-[1.05] sm:text-5xl">{t.processTitle}</h2>
+            <h2 className="mt-4 text-4xl leading-[1.12] sm:text-5xl">{t.processTitle}</h2>
           </div>
           <ol className="mt-14 grid gap-10 sm:grid-cols-2 lg:grid-cols-4 lg:gap-8">
             {t.process.map((step, i) => (
               <li
                 key={step.title}
-                className="border-t border-paper/20 pt-6"
+                className="border-t border-ink/20 pt-6"
                 data-reveal
                 style={{ "--reveal-delay": `${i * 100}ms` } as React.CSSProperties}
               >
@@ -170,7 +174,7 @@ export default async function HomePage({ params }: PageProps<"/[lang]">) {
                   {i + 1}
                 </span>
                 <h3 className="mt-4 text-2xl">{step.title}</h3>
-                <p className="mt-3 text-sm leading-relaxed text-paper/75">{step.text}</p>
+                <p className="mt-3 text-sm leading-relaxed text-muted">{step.text}</p>
               </li>
             ))}
           </ol>
@@ -182,8 +186,8 @@ export default async function HomePage({ params }: PageProps<"/[lang]">) {
         <div className="container-page">
           <SectionHeading eyebrow={t.testimonialsEyebrow} title={t.testimonialsTitle} />
           <ul className="mt-12 grid gap-10 lg:mt-16 lg:grid-cols-3 lg:gap-12">
-            {testimonials.map((item) => (
-              <li key={item.name} data-reveal>
+            {testimonials.map((item, i) => (
+              <li key={item.name} data-reveal style={{ "--reveal-delay": `${i * 120}ms` } as React.CSSProperties}>
                 <figure className="flex h-full flex-col border-t border-ink/15 pt-8">
                   <blockquote className="flex-1 font-serif text-2xl leading-snug italic">“{item.quote[lang]}”</blockquote>
                   <figcaption className="mt-6 text-sm">
@@ -207,8 +211,8 @@ export default async function HomePage({ params }: PageProps<"/[lang]">) {
             </a>
           </div>
           <ul className="mt-12 grid grid-cols-2 gap-1 sm:grid-cols-3 lg:mt-16">
-            {instagramTiles.map((src) => (
-              <li key={src} data-reveal>
+            {instagramTiles.map((src, i) => (
+              <li key={src} data-reveal="image" style={{ "--reveal-delay": `${(i % 3) * 120}ms` } as React.CSSProperties}>
                 <a
                   href={instagramUrl}
                   target="_blank"

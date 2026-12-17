@@ -8,19 +8,19 @@ import { InstagramIcon, WhatsAppIcon } from "./Icons";
 export function Footer({ locale, dict }: { locale: Locale; dict: Dictionary }) {
   const year = new Date().getFullYear();
   return (
-    <footer className="mt-24 bg-ink text-paper/80 lg:mt-32">
+    <footer className="mt-24 border-t border-ink/10 bg-sand text-ink/75 lg:mt-32">
       <div className="container-page grid gap-12 py-16 md:grid-cols-2 lg:grid-cols-4 lg:py-20">
         <div className="lg:col-span-2">
-          <p className="font-serif text-3xl text-paper">{site.name}</p>
+          <p className="text-2xl font-light tracking-[0.3em] text-ink uppercase">{site.name}</p>
           <p className="mt-4 max-w-sm text-sm leading-relaxed">{dict.footer.tagline}</p>
         </div>
 
         <nav aria-label={dict.footer.navigation}>
-          <h2 className="font-sans text-xs font-medium tracking-[0.2em] text-paper uppercase">{dict.footer.navigation}</h2>
+          <h2 className="font-sans text-xs font-medium tracking-[0.2em] text-ink uppercase">{dict.footer.navigation}</h2>
           <ul className="mt-5 space-y-3 text-sm">
             {navItems(locale, dict).map((item) => (
               <li key={item.href}>
-                <Link href={item.href} className="transition-colors hover:text-paper">
+                <Link href={item.href} className="transition-colors hover:text-ink">
                   {item.label}
                 </Link>
               </li>
@@ -29,18 +29,18 @@ export function Footer({ locale, dict }: { locale: Locale; dict: Dictionary }) {
         </nav>
 
         <div>
-          <h2 className="font-sans text-xs font-medium tracking-[0.2em] text-paper uppercase">{dict.footer.contact}</h2>
+          <h2 className="font-sans text-xs font-medium tracking-[0.2em] text-ink uppercase">{dict.footer.contact}</h2>
           <address className="mt-5 space-y-3 text-sm not-italic">
             <p>
               {site.address.street}, {locale === "az" ? site.address.city : site.address.cityEn}
             </p>
             <p>
-              <a href={`tel:${site.phone}`} className="transition-colors hover:text-paper">
+              <a href={`tel:${site.phone}`} className="transition-colors hover:text-ink">
                 {site.phoneDisplay}
               </a>
             </p>
             <p>
-              <a href={`mailto:${site.email}`} className="transition-colors hover:text-paper">
+              <a href={`mailto:${site.email}`} className="transition-colors hover:text-ink">
                 {site.email}
               </a>
             </p>
@@ -51,7 +51,7 @@ export function Footer({ locale, dict }: { locale: Locale; dict: Dictionary }) {
               href={instagramUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex size-11 items-center justify-center border border-paper/25 transition-colors hover:border-paper hover:text-paper"
+              className="inline-flex size-11 items-center justify-center border border-ink/25 transition-colors hover:border-ink hover:text-ink"
             >
               <InstagramIcon className="size-5" />
               <span className="sr-only">Instagram @{site.instagram}</span>
@@ -60,7 +60,7 @@ export function Footer({ locale, dict }: { locale: Locale; dict: Dictionary }) {
               href={whatsappUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex size-11 items-center justify-center border border-paper/25 transition-colors hover:border-paper hover:text-paper"
+              className="inline-flex size-11 items-center justify-center border border-ink/25 transition-colors hover:border-ink hover:text-ink"
             >
               <WhatsAppIcon className="size-5" />
               <span className="sr-only">{dict.common.whatsapp}</span>
@@ -68,8 +68,8 @@ export function Footer({ locale, dict }: { locale: Locale; dict: Dictionary }) {
           </div>
         </div>
       </div>
-      <div className="border-t border-paper/10">
-        <p className="container-page py-6 text-xs text-paper/60">
+      <div className="border-t border-ink/10">
+        <p className="container-page py-6 text-xs text-ink/60">
           © {year} {site.name}. {dict.footer.rights}
         </p>
       </div>
