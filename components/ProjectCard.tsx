@@ -9,7 +9,7 @@ export type ProjectCardData = {
   summary: string;
   categoryLabel: string;
   category: string;
-  year: number;
+  year?: number;
   image: {
     src: string;
     alt: string;
@@ -50,7 +50,8 @@ export function ProjectCard({
       <div className="mt-5 flex items-start justify-between gap-4">
         <div>
           <p className="text-xs tracking-[0.18em] text-muted uppercase">
-            {project.categoryLabel} · {project.year}
+            {project.categoryLabel}
+            {project.year ? ` · ${project.year}` : null}
           </p>
           <Heading className="mt-2 text-2xl sm:text-3xl">
             <Link href={project.href} className="after:absolute after:inset-0">

@@ -60,9 +60,12 @@ export function Gallery({ images, labels }: Props) {
 
   return (
     <>
-      <ul className="grid gap-4 sm:grid-cols-2 lg:gap-6">
-        {images.map((image, i) => (
-          <li key={image.src} className={i % 3 === 0 ? "sm:col-span-2" : ""} data-reveal>
+      <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3 lg:gap-6">
+        {images.map((image, i) => {
+          // Landscape photos span the full row; portrait photos sit side by side.
+          const wide = image.width > image.height;
+          return (
+          <li key={image.src} className={wide ? "sm:col-span-2 lg:col-span-3" : ""} data-reveal>
             <button
               ref={(el) => {
                 triggerRefs.current[i] = el;
@@ -74,7 +77,7 @@ export function Gallery({ images, labels }: Props) {
               <Image
                 {...image}
                 alt={image.alt}
-                sizes={i % 3 === 0 ? "(min-width: 1440px) 1340px, 100vw" : "(min-width: 640px) 50vw, 100vw"}
+                sizes={wide ? "(min-width: 1440px) 1340px, 100vw" : "(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"}
                 className="h-full w-full object-cover transition-transform duration-[1.2s] ease-[var(--ease-soft)] group-hover:scale-[1.02]"
               />
               <span className="sr-only">
@@ -82,7 +85,8 @@ export function Gallery({ images, labels }: Props) {
               </span>
             </button>
           </li>
-        ))}
+          );
+        })}
       </ul>
 
       <dialog

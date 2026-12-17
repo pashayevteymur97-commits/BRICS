@@ -28,9 +28,10 @@ export type Project = {
   slug: string;
   category: Category;
   featured?: boolean;
-  year: number;
-  areaM2: number;
-  location: Localized;
+  /** Optional: leave out if unknown; the field is then hidden on the site. */
+  year?: number;
+  areaM2?: number;
+  location?: Localized;
   title: Localized;
   summary: Localized;
   description: Localized;
@@ -42,8 +43,57 @@ export type Project = {
 
 const img = (src: string, alt: Localized): ProjectImage => ({ src, alt });
 
-// PLACEHOLDER content: replace these sample projects with your real work.
+const LANDAU_IMAGES: ProjectImage[] = [
+  img("/images/projects/landau-library/01.jpg", { az: "Landau Library loqosu olan qəbul masası", en: "Reception desk with the Landau Library logo", ru: "Стойка ресепшн с логотипом Landau Library" }),
+  img("/images/projects/landau-library/03.jpg", { az: "Riyaziyyat bölməsində dəyirmi masalar", en: "Round tables in the mathematics section", ru: "Круглые столы в разделе математики" }),
+  img("/images/projects/landau-library/04.jpg", { az: "Terrakota divan və oxu masaları", en: "Terracotta sofa and reading tables", ru: "Терракотовый диван и столы для чтения" }),
+  img("/images/projects/landau-library/05.jpg", { az: "Kimya və fizika bölmələri", en: "Chemistry and physics sections", ru: "Разделы химии и физики" }),
+  img("/images/projects/landau-library/06.jpg", { az: "Fizika bölməsində dəyirmi oxu yuvaları", en: "Round reading nooks in the physics section", ru: "Круглые ниши для чтения в разделе физики" }),
+  img("/images/projects/landau-library/07.jpg", { az: "Yuxarıdan görünüş: masalar və puzzle oturacaqlar", en: "Top view of tables and puzzle seats", ru: "Вид сверху на столы и сиденья-пазлы" }),
+  img("/images/projects/landau-library/08.jpg", { az: "Yuxarıdan görünüş: oxu yuvaları və masalar", en: "Top view of reading nooks and tables", ru: "Вид сверху на ниши для чтения и столы" }),
+  img("/images/projects/landau-library/10.jpg", { az: "Fəlsəfə bölməsində divan və masalar", en: "Sofa and tables in the philosophy section", ru: "Диван и столы в разделе философии" }),
+  img("/images/projects/landau-library/11.jpg", { az: "Uzun kitab rəfləri arasında keçid", en: "Aisle between tall bookshelves", ru: "Проход между высокими стеллажами" }),
+  img("/images/projects/landau-library/12.jpg", { az: "Texnologiya və ədəbiyyat bölmələri", en: "Technology and literature sections", ru: "Разделы технологий и литературы" }),
+  img("/images/projects/landau-library/13.jpg", { az: "Rəflər arasından tağlı nişlərə baxış", en: "View along the shelves to the arched alcoves", ru: "Вид вдоль стеллажей на арочные ниши" }),
+  img("/images/projects/landau-library/14.jpg", { az: "Kitabxananın ümumi görünüşü", en: "Overview of the library", ru: "Общий вид библиотеки" }),
+  img("/images/projects/landau-library/15.jpg", { az: "Terrakota tağlı nişlər və oxu masaları", en: "Terracotta arched alcoves and reading tables", ru: "Терракотовые арочные ниши и столы для чтения" }),
+  img("/images/projects/landau-library/16.jpg", { az: "Tağlar önündə oxu zonası", en: "Reading area in front of the arches", ru: "Зона для чтения перед арками" }),
+  img("/images/projects/landau-library/17.jpg", { az: "Dillər, texnologiya və ədəbiyyat rəfləri", en: "Languages, technology and literature shelves", ru: "Стеллажи языков, технологий и литературы" }),
+  img("/images/projects/landau-library/18.jpg", { az: "Dillər bölməsi", en: "Languages section", ru: "Раздел языков" }),
+  img("/images/projects/landau-library/19.jpg", { az: "Tarix bölməsi", en: "History section", ru: "Раздел истории" }),
+  img("/images/projects/landau-library/20.jpg", { az: "Tarix bölməsindən ümumi görünüş", en: "Overview from the history section", ru: "Общий вид из раздела истории" }),
+];
+
+// Landau Library is a real project. The other entries are PLACEHOLDER samples:
+// replace them with your real work.
 export const projects: Project[] = [
+  {
+    slug: "landau-library",
+    category: "commercial",
+    featured: true,
+    title: { az: "Landau Library", en: "Landau Library", ru: "Landau Library" },
+    summary: {
+      az: "Gənclər üçün rəngli, işıqlı və rahat kitabxana-oxu məkanı.",
+      en: "A bright, colourful and welcoming library and study space for young readers.",
+      ru: "Светлое, яркое и уютное пространство библиотеки для юных читателей.",
+    },
+    description: {
+      az: "Kitabxananı fənlər üzrə zonalara böldük: riyaziyyat, fizika, kimya, tarix, dillər və ədəbiyyat. Açıq rəngli taxta rəflər sakit fon yaradır, xardal, firuzəyi və terrakota mebel isə məkana enerji verir. Divardakı dəyirmi oxu yuvaları, tağlı nişlər və puzzle formalı oturacaqlar uşaqları və gəncləri burada uzun müddət qalmağa həvəsləndirir.",
+      en: "We organised the library into subject zones: mathematics, physics, chemistry, history, languages and literature. Light timber shelving forms a calm backdrop, while mustard, teal and terracotta furniture brings energy. Round reading nooks set into the walls, arched alcoves and puzzle-shaped seats invite children and teenagers to stay and read.",
+      ru: "Мы разделили библиотеку на тематические зоны: математика, физика, химия, история, языки и литература. Светлые деревянные стеллажи создают спокойный фон, а мебель горчичного, бирюзового и терракотового цвета добавляет энергии. Круглые ниши для чтения в стенах, арочные альковы и сиденья в форме пазлов приглашают детей и подростков задержаться и почитать.",
+    },
+    scope: {
+      az: "Konsepsiya, planlaşdırma, mebel seçimi, 3D vizualizasiya",
+      en: "Concept, space planning, furniture selection, 3D visualisation",
+      ru: "Концепция, планировка, подбор мебели, 3D-визуализация",
+    },
+    cover: img("/images/projects/landau-library/09.jpg", {
+      az: "Divarda dəyirmi sarı oxu yuvaları və rəngli stullar",
+      en: "Round yellow reading nooks in the wall and colourful chairs",
+      ru: "Круглые жёлтые ниши для чтения в стене и яркие стулья",
+    }),
+    images: LANDAU_IMAGES,
+  },
   {
     slug: "yasamal-residence",
     category: "residential",

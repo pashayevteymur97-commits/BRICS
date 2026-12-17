@@ -3,14 +3,14 @@ export type ImageData = { width: number; height: number; blurDataURL: string };
 
 export const imageData: Record<string, ImageData> = {
   "/images/about.jpg": {
-    "width": 1600,
-    "height": 1100,
-    "blurDataURL": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAADQAQCdASoQAAsAA4BaJQBdgB4lCGCaAAD+6E4m2+9wqo4M2bQi3TJi/Mcxml41q3UErlYzbFpG8Vs40WFMqRwAAAA="
+    "width": 1537,
+    "height": 1921,
+    "blurDataURL": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAADwAQCdASoNABAAA4BaJZACdADhHHeAooAA/O+Tw1rlJ8Rjwaf0HpNGelHATY1MDQXR6Z0zQEy/Y4YFChebkcuVCYAtocMtx0m+eZcJJ17lopFFNzsSAAAA"
   },
   "/images/hero.jpg": {
-    "width": 2400,
-    "height": 1650,
-    "blurDataURL": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAAAwAgCdASoQAAsAA4BaJQBOgCP/6TN7eJMQAAD+63a2JVM2oUNhbVxeTi0CrQ5jb3SXkfCZ6odDdVYd1Z18aiQAAAA="
+    "width": 1536,
+    "height": 1229,
+    "blurDataURL": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAABQAgCdASoQAA0AA4BaJbACdAYvXbTr0kgWtYAAzjp4nFBYDbqY7vns+VQTVewctQg4ZwyG7hkSHHo8AWl1zDw6dPTgoUtrssbazpnTtQMUl3yZgPgtGOdLpH+q3y5n7dwOKFJSVQAAAA=="
   },
   "/images/projects/boutique-cafe/1.jpg": {
     "width": 1600,
@@ -31,6 +31,106 @@ export const imageData: Record<string, ImageData> = {
     "width": 1600,
     "height": 1100,
     "blurDataURL": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAAAwAgCdASoQAAsAA4BaJYwCdAD0uSBfWYBkAAD+wSsGbzElKMzdnE+O7Wagg+n3f2qXlJG6n45dYs3gKiBIj8sFT6X1di6ic2eXpVgAAAA="
+  },
+  "/images/projects/landau-library/01.jpg": {
+    "width": 1537,
+    "height": 2000,
+    "blurDataURL": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAADwAQCdASoMABAAA4BaJZgCdADbYtMnPAAA3OwMj+BwUZiQxVrr65ZNYV8rxKxW06dRebK/HejD9nYzsmDoJBgctnBfJSQTn2LEEB6xbrCUZ4im504LQAAA"
+  },
+  "/images/projects/landau-library/02.jpg": {
+    "width": 1537,
+    "height": 2000,
+    "blurDataURL": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAADwAQCdASoMABAAA4BaJZACdADc6uqllYAA4ngo5TrO8EQnIT0rFUWJwwIZXxi/96xUPGjfy8oGMi4yZy1LPsdDyB56GZNVBj43nW8YTSTmVf39BVAAAA=="
+  },
+  "/images/projects/landau-library/03.jpg": {
+    "width": 1537,
+    "height": 2000,
+    "blurDataURL": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAACwAQCdASoMABAAA4BaJQBOgBuE31TgAP6QkMnqtMDixC2Cilp6cbE+Yi3nO6j18da/pNEq4YyAZ3OM7WXpHxuSrOlXuWikOTfR3gAA"
+  },
+  "/images/projects/landau-library/04.jpg": {
+    "width": 1537,
+    "height": 2000,
+    "blurDataURL": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAABQAgCdASoMABAAA4BaJYgCdADdZZs4idvifAAA9r118ut0JRKSh4GgitiDC+Zwo51KWV2pejrqmE9wzlXxl5W7FjzusG4BHiCGgHSzuHGE0k/K8bzRAAAA"
+  },
+  "/images/projects/landau-library/05.jpg": {
+    "width": 1537,
+    "height": 2000,
+    "blurDataURL": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAAAwAgCdASoMABAAA4BaJZACdADhHWWoSvIiAAD3cHTXv/8MmxCW3I3fDG7DLOLOA7R8lKlUFOpvGO55F1n77Hd4rxTlIaiBzee+F+6LNjCaS2yyeELWAAAA"
+  },
+  "/images/projects/landau-library/06.jpg": {
+    "width": 1537,
+    "height": 2000,
+    "blurDataURL": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAADwAQCdASoMABAAA4BaJZgCdADcHgys0YAA/fpAMSoCm1bWmukVsUPGzOvyClSRhLuJNFHOOAqDRPVKTJD6f2L/LptoU53Ebxwdvw10jGE0lwBNeKbUAAAA"
+  },
+  "/images/projects/landau-library/07.jpg": {
+    "width": 1537,
+    "height": 2000,
+    "blurDataURL": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAAAwAgCdASoMABAAA4BaJbACdADdjNljIAqtgAD1gTcKY46e0qTeKIOzCyhkIq3GrmprJq1lDMNogGsBFHh2ekzqU85MHZEegxnnX0iLLp6poIFQmMWK+Q3VfIQTTX0AAAA="
+  },
+  "/images/projects/landau-library/08.jpg": {
+    "width": 1537,
+    "height": 2000,
+    "blurDataURL": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAADwAQCdASoMABAAA4BaJbACdADZe6JIgwAA/myXGN+WnJtkrGKACoQrLnpuAwf+XK+J5FV6yKBil07DXUqRQbqJOnEHvO8otBEce7M2REXHEazAPgB0HD2T66zS94lyAAZZL/s8UngAAA=="
+  },
+  "/images/projects/landau-library/09.jpg": {
+    "width": 1537,
+    "height": 2000,
+    "blurDataURL": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAADwAQCdASoMABAAA4BaJaACdAEO5YXPGIAA/pFjMG3yoIBL8vvAU5vD8eWK4P0nvL+FrfP1b3CqCThhv+C6Lz4rDITnsvQiR8yK3wLEFf5C6Kbzcdr1p086x+eooAAA"
+  },
+  "/images/projects/landau-library/10.jpg": {
+    "width": 1537,
+    "height": 2000,
+    "blurDataURL": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAACwAQCdASoMABAAA4BaJYgCdACQvMUgAP6YIEMg6521EW4ivWA+/7fTilAhkFkfzLQrGOTFG/ZV6mdcJaRW2CmsMJgnItRJ+lEAAA=="
+  },
+  "/images/projects/landau-library/11.jpg": {
+    "width": 1536,
+    "height": 2000,
+    "blurDataURL": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADwAQCdASoMABAAA4BaJYgCdAD0tLsRa8AAyedjPz4XsnRwIW+shOgvwl6YshoH8Pt7COE8Ic97ghknj+1KP7rGgZ81e5aKRYIRUUWCRhDSAAAA"
+  },
+  "/images/projects/landau-library/12.jpg": {
+    "width": 1537,
+    "height": 2000,
+    "blurDataURL": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAAAQAgCdASoMABAAA4BaJYgCdAEDpP3mbAAAAPxdbqlSDz9i3tbuUV3ayCmqMzpntknegSvUwR5Vc6o8vbl9xMh6oi027VVlPeIo1vYYTBORN9HeAAA="
+  },
+  "/images/projects/landau-library/13.jpg": {
+    "width": 1537,
+    "height": 2000,
+    "blurDataURL": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADwAQCdASoMABAAA4BaJaACdACkeivvYQAAzWb218Ob2tgjTEbsDwHf14W9ZbpJWNLo5PjjBd27JIcDLvNHo95wOYh1JdOF/Sm52JAA"
+  },
+  "/images/projects/landau-library/14.jpg": {
+    "width": 1537,
+    "height": 2000,
+    "blurDataURL": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAAAQAgCdASoMABAAA4BaJZACdAEO/trPnIWAAP6XIDyCPbcABIONnRSDB3fIEP6vLOIJqkgA43tdwqRTr7F6ZhiQLgUlV5fXGE0k5lX9+eAAAA=="
+  },
+  "/images/projects/landau-library/15.jpg": {
+    "width": 1536,
+    "height": 2000,
+    "blurDataURL": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADQAQCdASoMABAAA4BaJZgCdACEwxbJwAD+U/yLyui9wXnNtAmd3la6dlmZkv03eeWr1V+TS4mljYD5zLbRtwN03QNv99/TJ8jw1GJ1fQ/fNAAA"
+  },
+  "/images/projects/landau-library/16.jpg": {
+    "width": 1536,
+    "height": 2000,
+    "blurDataURL": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAABQAgCdASoMABAAA4BaJZACdAEemUNn/tx3p0AA/eI7evmIm/2Wmde8tpbRT32d+UX1E9hZiRstBkuKlg5QDsJ74W7WyZN3Yql+PuvzlxqU7ZUjX0P3awAA"
+  },
+  "/images/projects/landau-library/17.jpg": {
+    "width": 1537,
+    "height": 2000,
+    "blurDataURL": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADwAQCdASoMABAAA4BaJYgCdAELWTtrMAAA/lHsSAvYOuJRswv4FeG3LA02fZn7sduSDKGsz7rOFAnLRu66KaLEze5aJJAPL43mEdfw1AAAAA=="
+  },
+  "/images/projects/landau-library/18.jpg": {
+    "width": 1536,
+    "height": 2000,
+    "blurDataURL": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAACQAQCdASoMABAAA4BaJQBOgBmH+LAA/ld7tmohuVDgu6qDBBJWQP94OpiOiB0rWuJZEF1ZLHVsS8KEx28CJuwMAAA="
+  },
+  "/images/projects/landau-library/19.jpg": {
+    "width": 1536,
+    "height": 2000,
+    "blurDataURL": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAACwAQCdASoMABAAA4BaJYgCdACyj/lAAPxeRIbOhnQVc3gt5tOW1WSJoUk4bMVWBuDsll6lN5vyu3m5hV6rA5qspXv0PHFYe2Ztt2wU37aLUSSgAAA="
+  },
+  "/images/projects/landau-library/20.jpg": {
+    "width": 1537,
+    "height": 2000,
+    "blurDataURL": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAAAQAgCdASoMABAAA4BaJYgCdAELgmLzfYAAAP6us1ABOPSbPYGpVCxTf95BxaBk561gdnJ0sV7BbkuQ+qwmA9QzfQyWwHbyfb1iIcY7DCJ1QtQYEugqAAAA"
   },
   "/images/projects/old-city-apartment/1.jpg": {
     "width": 1600,
