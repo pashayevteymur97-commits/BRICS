@@ -10,7 +10,7 @@ export function Footer({ dict }: { locale: Locale; dict: Dictionary }) {
   const year = new Date().getFullYear();
   return (
     <footer className="mt-24 border-t border-ink/15 lg:mt-32">
-      <div className="container-page flex flex-wrap items-center justify-between gap-4 py-6 text-xs text-muted">
+      <div className="container-page flex flex-wrap items-center justify-between gap-4 py-6 pr-20 text-xs text-muted sm:pr-24">
         <p className="flex items-center gap-3">
           <LogoMark className="h-5 w-auto text-ink" />
           © {year} {site.name}. {dict.footer.rights}

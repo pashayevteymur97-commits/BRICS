@@ -54,7 +54,7 @@ export function HeroSlider({ slides, viewLabel, slideLabel }: { slides: HeroSlid
       ))}
       <div className="absolute inset-x-0 bottom-0 h-40 bg-gradient-to-t from-black/70 to-transparent" aria-hidden />
 
-      <div className="container-page absolute inset-x-0 bottom-0 flex flex-wrap items-center justify-between gap-x-8 gap-y-4 pb-6 text-white lg:pb-8">
+      <div className="container-page absolute inset-x-0 bottom-0 flex flex-wrap items-center justify-between gap-x-8 gap-y-4 pr-24 pb-6 text-white sm:pr-28 lg:pb-8">
         <div className="flex flex-wrap items-baseline gap-x-8 gap-y-1 text-xs font-medium tracking-[0.16em] uppercase" aria-live="polite">
           <span lang={current.titleLang}>{current.title}</span>
           {current.caption ? <span className="text-white/75">{current.caption}</span> : null}

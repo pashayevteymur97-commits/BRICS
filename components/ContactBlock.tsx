@@ -6,10 +6,10 @@ import { instagramUrl, site, whatsappUrl } from "@/data/site";
 export function ContactBlock({ locale, dict }: { locale: Locale; dict: Dictionary }) {
   const rows = [
     { label: dict.common.whatsapp, value: site.phoneDisplay, href: whatsappUrl, external: true },
-    { label: "Instagram", value: `@${site.instagram}`, href: instagramUrl, external: true },
-    site.email ? { label: "E-mail", value: site.email, href: `mailto:${site.email}`, external: false } : null,
+    { label: dict.common.instagram, value: `@${site.instagram}`, href: instagramUrl, external: true },
+    site.email ? { label: dict.common.email, value: site.email, href: `mailto:${site.email}`, external: false } : null,
     {
-      label: dict.footer.contact,
+      label: dict.common.address,
       value: [site.address.street, locale === "az" ? site.address.city : site.address.cityEn].filter(Boolean).join(", "),
       href: undefined,
       external: false,
