@@ -76,7 +76,7 @@ export function HeroSlider({ slides, viewLabel, slideLabel }: { slides: HeroSlid
               ))}
             </div>
           ) : null}
-          <Link href={current.href} className="btn min-h-11 bg-white/90 px-5 text-ink hover:bg-white">
+          <Link href={current.href} className="btn min-h-11 bg-white/90 px-5 whitespace-nowrap text-ink hover:bg-white">
             {viewLabel}
           </Link>
         </div>
