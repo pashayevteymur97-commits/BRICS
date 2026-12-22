@@ -3,7 +3,6 @@ import { UserIcon } from "./Icons";
 import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/get-dictionary";
 import { site, whatsappUrl } from "@/data/site";
-import { NavLink } from "./NavLink";
 import { LanguageSwitcher } from "./LanguageSwitcher";
 import { MobileMenu } from "./MobileMenu";
 
@@ -27,19 +26,8 @@ export function Header({ locale, dict }: { locale: Locale; dict: Dictionary }) {
           <span className="ml-2 hidden text-xs font-sans tracking-[0.3em] text-muted uppercase sm:inline">Interior</span>
         </Link>
 
-        <nav aria-label={dict.nav.primary} className="hidden lg:block">
-          <ul className="flex items-center gap-9 text-xs tracking-[0.16em] uppercase">
-            {items.slice(1).map((item) => (
-              <li key={item.href}>
-                <NavLink href={item.href} className="py-2">
-                  {item.label}
-                </NavLink>
-              </li>
-            ))}
-          </ul>
-        </nav>
-
-        <div className="hidden items-center gap-6 lg:flex">
+        <div className="flex items-center gap-6">
+          <div className="hidden items-center gap-6 lg:flex">
           <LanguageSwitcher current={locale} label={dict.nav.language} />
           <Link
             href="/admin"
@@ -52,7 +40,7 @@ export function Header({ locale, dict }: { locale: Locale; dict: Dictionary }) {
           <Link href={`/${locale}/contact`} className="btn-primary min-h-11 px-5">
             {dict.common.bookConsultation}
           </Link>
-        </div>
+          </div>
 
         <MobileMenu
           locale={locale}
@@ -67,6 +55,7 @@ export function Header({ locale, dict }: { locale: Locale; dict: Dictionary }) {
             login: dict.nav.login,
           }}
         />
+        </div>
       </div>
     </header>
   );

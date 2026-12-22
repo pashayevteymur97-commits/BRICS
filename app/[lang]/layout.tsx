@@ -4,6 +4,11 @@ import "../globals.css";
 import { hasLocale, locales } from "@/i18n/config";
 import { getDictionary } from "@/i18n/get-dictionary";
 import { sans } from "@/lib/fonts";
+import { Intro } from "@/components/Intro";
+
+// Runs before first paint: marks that JS works, and plays the intro once per visit
+// (skipped for people who prefer reduced motion).
+const introScript = `(function(){var d=document.documentElement;d.classList.add('js');try{if(!sessionStorage.getItem('brics-intro')&&!matchMedia('(prefers-reduced-motion: reduce)').matches){d.classList.add('intro-on');sessionStorage.setItem('brics-intro','1');setTimeout(function(){d.classList.remove('intro-on')},3000)}}catch(e){}})()`;
 import { site, instagramUrl } from "@/data/site";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
@@ -70,9 +75,10 @@ export default async function RootLayout({ children, params }: LayoutProps<"/[la
     <html lang={lang} className={sans.variable} suppressHydrationWarning>
       <head>
         {/* Enables scroll animations only when JavaScript runs. */}
-        <script dangerouslySetInnerHTML={{ __html: "document.documentElement.classList.add('js')" }} />
+        <script dangerouslySetInnerHTML={{ __html: introScript }} />
       </head>
       <body className="flex min-h-dvh flex-col">
+        <Intro />
         <a
           href="#main"
           className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:bg-ink focus:px-4 focus:py-3 focus:text-paper"

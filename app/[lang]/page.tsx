@@ -12,7 +12,7 @@ import { site, instagramUrl } from "@/data/site";
 import { services } from "@/data/services";
 import { testimonials } from "@/data/testimonials";
 import { SectionHeading } from "@/components/SectionHeading";
-import { ProjectCard } from "@/components/ProjectCard";
+import { ProjectSlider } from "@/components/ProjectSlider";
 import { ArrowRight, InstagramIcon } from "@/components/Icons";
 import { ContactCta } from "@/components/ContactCta";
 
@@ -156,17 +156,12 @@ export default async function HomePage({ params }: PageProps<"/[lang]">) {
               {dict.common.viewAll}
             </Link>
           </div>
-          <ul className="mt-12 grid gap-x-8 gap-y-14 sm:grid-cols-2 lg:mt-16">
-            {featuredProjects.slice(0, 4).map((p, i) => (
-              <li key={p.slug} data-reveal style={{ "--reveal-delay": `${(i % 2) * 150}ms` } as React.CSSProperties}>
-                <ProjectCard
-                  project={toCard(p, lang, dict)}
-                  sizes="(min-width: 1440px) 680px, (min-width: 640px) 50vw, 100vw"
-                  linkLabel={dict.common.viewProject}
-                />
-              </li>
-            ))}
-          </ul>
+        </div>
+        <div className="mt-12 lg:mt-16" data-reveal>
+          <ProjectSlider
+            projects={featuredProjects.map((p) => toCard(p, lang, dict))}
+            labels={{ previous: dict.project.previous, next: dict.project.next, view: t.featuredTitle }}
+          />
         </div>
       </section>
 
