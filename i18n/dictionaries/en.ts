@@ -45,6 +45,9 @@ const en = {
     hours: "Opening hours",
   },
   home: {
+    statement: 'We design architecture and interiors that are a pleasure to live in',
+    intro: 'BRICS is an architecture and interior design studio in Baku: homes, offices, cafés and public spaces, from concept to completion.',
+    contactTitle: "Let's talk about your project",
     heroEyebrow: "Interior design studio · Baku",
     heroTitle: "Quiet, considered interiors made for real life",
     heroText:

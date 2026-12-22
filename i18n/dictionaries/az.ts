@@ -47,6 +47,9 @@ const az: Dictionary = {
     hours: "İş saatları",
   },
   home: {
+    statement: 'Yaşamaq istədiyiniz memarlıq və interyerlər yaradırıq',
+    intro: 'BRICS Bakıda memarlıq və interyer dizaynı studiyasıdır: evlər, ofislər, kafelər və ictimai məkanlar, konsepsiyadan reallaşmaya qədər.',
+    contactTitle: 'Layihənizi müzakirə edək',
     heroEyebrow: "İnteryer dizayn studiyası · Bakı",
     heroTitle: "Gündəlik həyat üçün sakit, düşünülmüş interyerlər",
     heroText:

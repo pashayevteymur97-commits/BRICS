@@ -16,20 +16,20 @@ export const site = {
   phoneDisplay: "+994 55 265 20 00",
   // WhatsApp number: digits only, with country code, no "+" (e.g. 994501234567).
   whatsapp: "994552652000",
-  email: "" as string, // e.g. "info@bricsgr.com"
-  instagram: "brics_group", // Instagram handle without "@"
+  email: "info@bricsg.com" as string,
+  instagram: "bricsinterior", // Instagram handle without "@"
 
   address: {
-    street: "" as string, // e.g. "Nizami küçəsi 10"
+    street: "Zahid Xəlilov 43" as string,
     city: "Bakı",
     cityEn: "Baku",
-    postalCode: "" as string, // e.g. "AZ1000"
+    postalCode: "AZ1070" as string,
     country: "AZ",
   },
   // Coordinates of the studio for search engines. Leave null until the office address is known.
   geo: null as { latitude: number; longitude: number } | null,
   // What the Google Map shows. Use the full address once it is known.
-  mapQuery: "Baku, Azerbaijan", // replace with the full address
+  mapQuery: "Zahid Khalilov 43, Baku, Azerbaijan",
 
   // Opening hours in schema.org format and for display. Empty = not shown.
   // Example: ["Mo-Fr 10:00-19:00"] and { az: "B.e.–C. 10:00–19:00", en: "Mon–Fri 10:00–19:00", ru: "Пн–Пт 10:00–19:00" }

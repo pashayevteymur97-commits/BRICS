@@ -1,15 +1,15 @@
 @import "tailwindcss";
 
 @theme {
-  /* Palette: near-black background, warm off-white text, one soft stone accent.
+  /* Palette: light gallery grey background, near-black text; colour comes from the photos.
      Roles: paper = page background, sand = raised surfaces, ink = main text. */
-  --color-paper: #121212;
-  --color-sand: #1b1b1a;
-  --color-stone: #3a3835;
-  --color-ink: #f1eee8;
-  --color-muted: #a8a39b;
-  --color-sage: #b9c3ae;
-  --color-sage-dark: #cdbfa8;
+  --color-paper: #f1efec;
+  --color-sand: #e7e4df;
+  --color-stone: #c9c4bc;
+  --color-ink: #1f2124;
+  --color-muted: #66625c;
+  --color-sage: #8a8f84;
+  --color-sage-dark: #4c4a46;
 
   /* "serif" is kept as a name for accent text but uses the same family. */
   --font-serif: var(--font-manrope), system-ui, sans-serif;
@@ -32,7 +32,7 @@
   h1,
   h2,
   h3 {
-    @apply font-sans font-light tracking-[-0.01em] uppercase;
+    @apply font-sans font-bold tracking-[-0.02em] uppercase;
     text-wrap: balance;
   }
 
@@ -50,7 +50,7 @@
   }
 
   html {
-    color-scheme: dark;
+    color-scheme: light;
   }
 }
 
@@ -67,6 +67,9 @@
 }
 @utility btn-primary {
   @apply btn bg-ink text-paper hover:bg-sage-dark;
+}
+@utility display {
+  @apply font-bold leading-[0.95] tracking-[-0.03em] uppercase;
 }
 @utility btn-outline {
   @apply btn border border-ink/30 text-ink hover:border-ink hover:bg-ink hover:text-paper;

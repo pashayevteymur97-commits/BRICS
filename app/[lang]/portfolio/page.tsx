@@ -7,7 +7,7 @@ import { toCard } from "@/lib/project-cards";
 import { categories, projects } from "@/data/projects";
 import { SectionHeading } from "@/components/SectionHeading";
 import { PortfolioGrid } from "@/components/PortfolioGrid";
-import { ContactCta } from "@/components/ContactCta";
+import { ContactBlock } from "@/components/ContactBlock";
 
 export async function generateMetadata({ params }: PageProps<"/[lang]/portfolio">): Promise<Metadata> {
   const { lang } = await params;
@@ -48,7 +48,7 @@ export default async function PortfolioPage({ params }: PageProps<"/[lang]/portf
           />
         </div>
       </section>
-      <ContactCta locale={lang} dict={dict} />
+      <ContactBlock locale={lang} dict={dict} />
     </>
   );
 }

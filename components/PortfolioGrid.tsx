@@ -39,7 +39,7 @@ export function PortfolioGrid({ projects, categories, labels }: Props) {
       {visible.length === 0 ? (
         <p className="mt-12 text-muted">{labels.empty}</p>
       ) : (
-        <ul className="mt-10 grid gap-x-8 gap-y-14 sm:grid-cols-2 lg:mt-14 lg:grid-cols-3">
+        <ul className="mt-10 grid gap-x-8 gap-y-14 sm:grid-cols-2 lg:mt-14 lg:gap-y-20">
           {visible.map((project, i) => (
             <li key={project.slug}>
               <ProjectCard project={project} priority={i < 2} linkLabel={labels.viewProject} headingLevel="h2" />

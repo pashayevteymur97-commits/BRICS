@@ -1,86 +1,24 @@
 import Link from "next/link";
 import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/get-dictionary";
-import { instagramUrl, site, whatsappUrl } from "@/data/site";
-import { navItems } from "./Header";
-import { InstagramIcon, UserIcon, WhatsAppIcon } from "./Icons";
+import { site } from "@/data/site";
+import { LogoMark } from "./Logo";
+import { UserIcon } from "./Icons";
 
-export function Footer({ locale, dict }: { locale: Locale; dict: Dictionary }) {
+/** One quiet line: the mark, the year and the staff sign-in. */
+export function Footer({ dict }: { locale: Locale; dict: Dictionary }) {
   const year = new Date().getFullYear();
   return (
-    <footer className="mt-24 border-t border-ink/10 bg-sand text-ink/75 lg:mt-32">
-      <div className="container-page grid gap-12 py-16 md:grid-cols-2 lg:grid-cols-4 lg:py-20">
-        <div className="lg:col-span-2">
-          <p className="text-2xl font-light tracking-[0.3em] text-ink uppercase">{site.name}</p>
-          <p className="mt-4 max-w-sm text-sm leading-relaxed">{dict.footer.tagline}</p>
-        </div>
-
-        <nav aria-label={dict.footer.navigation}>
-          <h2 className="font-sans text-xs font-medium tracking-[0.2em] text-ink uppercase">{dict.footer.navigation}</h2>
-          <ul className="mt-5 space-y-3 text-sm">
-            {navItems(locale, dict).map((item) => (
-              <li key={item.href}>
-                <Link href={item.href} className="transition-colors hover:text-ink">
-                  {item.label}
-                </Link>
-              </li>
-            ))}
-          </ul>
-        </nav>
-
-        <div>
-          <h2 className="font-sans text-xs font-medium tracking-[0.2em] text-ink uppercase">{dict.footer.contact}</h2>
-          <address className="mt-5 space-y-3 text-sm not-italic">
-            <p>
-              {site.address.street ? `${site.address.street}, ` : ""}
-              {locale === "az" ? site.address.city : site.address.cityEn}
-            </p>
-            <p>
-              <a href={`tel:${site.phone}`} className="transition-colors hover:text-ink">
-                {site.phoneDisplay}
-              </a>
-            </p>
-            {site.email ? (
-              <p>
-                <a href={`mailto:${site.email}`} className="transition-colors hover:text-ink">
-                  {site.email}
-                </a>
-              </p>
-            ) : null}
-            {site.openingHoursDisplay ? <p>{site.openingHoursDisplay[locale]}</p> : null}
-          </address>
-          <div className="mt-6 flex gap-2" aria-label={dict.footer.follow}>
-            <a
-              href={instagramUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex size-11 items-center justify-center border border-ink/25 transition-colors hover:border-ink hover:text-ink"
-            >
-              <InstagramIcon className="size-5" />
-              <span className="sr-only">Instagram @{site.instagram}</span>
-            </a>
-            <a
-              href={whatsappUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex size-11 items-center justify-center border border-ink/25 transition-colors hover:border-ink hover:text-ink"
-            >
-              <WhatsAppIcon className="size-5" />
-              <span className="sr-only">{dict.common.whatsapp}</span>
-            </a>
-          </div>
-        </div>
-      </div>
-      <div className="border-t border-ink/10">
-        <div className="container-page flex items-center justify-between gap-4 py-6 text-xs text-ink/60">
-          <p>
-            © {year} {site.name}. {dict.footer.rights}
-          </p>
-          <Link href="/admin" prefetch={false} className="inline-flex min-h-11 items-center gap-2 tracking-[0.16em] uppercase hover:text-ink">
-            <UserIcon className="size-4" />
-            {dict.nav.login}
-          </Link>
-        </div>
+    <footer className="mt-24 border-t border-ink/15 lg:mt-32">
+      <div className="container-page flex flex-wrap items-center justify-between gap-4 py-6 text-xs text-muted">
+        <p className="flex items-center gap-3">
+          <LogoMark className="h-5 w-auto text-ink" />
+          © {year} {site.name}. {dict.footer.rights}
+        </p>
+        <Link href="/admin" prefetch={false} className="inline-flex min-h-11 items-center gap-2 tracking-[0.16em] uppercase hover:text-ink">
+          <UserIcon className="size-4" />
+          {dict.nav.login}
+        </Link>
       </div>
     </footer>
   );

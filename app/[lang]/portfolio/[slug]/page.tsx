@@ -10,7 +10,7 @@ import { getProject, projects } from "@/data/projects";
 import { site } from "@/data/site";
 import { Gallery } from "@/components/Gallery";
 import { BeforeAfter } from "@/components/BeforeAfter";
-import { ContactCta } from "@/components/ContactCta";
+import { ContactBlock } from "@/components/ContactBlock";
 import { JsonLd } from "@/components/JsonLd";
 import { ArrowLeft, ArrowRight } from "@/components/Icons";
 
@@ -66,7 +66,7 @@ export default async function ProjectPage({ params }: PageProps<"/[lang]/portfol
     <>
       <article>
         {/* Full-screen cover with the title over it */}
-        <header className="relative -mt-16 flex min-h-[88svh] items-end overflow-hidden lg:-mt-20">
+        <header className="relative flex min-h-[80svh] items-end overflow-hidden">
           <Image
             {...localizedImage(project.cover, lang)}
             alt={project.cover.alt[lang]}
@@ -168,9 +168,7 @@ export default async function ProjectPage({ params }: PageProps<"/[lang]/portfol
         ) : null}
       </article>
 
-      <div className="mt-20 lg:mt-28">
-        <ContactCta locale={lang} dict={dict} title={t.ctaTitle} />
-      </div>
+      <ContactBlock locale={lang} dict={dict} />
       <JsonLd data={breadcrumbs} />
     </>
   );
