@@ -8,7 +8,7 @@
 export const site = {
   name: "BRICS Interior", // PLACEHOLDER: studio name as it should appear on the site
   shortName: "BRICS",
-  // Public URL of the site. Set NEXT_PUBLIC_SITE_URL in Vercel (e.g. https://brics.az).
+  // Public URL of the site. Set NEXT_PUBLIC_SITE_URL in Vercel (https://www.bricsinterior.com).
   url: (process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000").replace(/\/$/, ""),
 
   // Phone in international format, digits only after "+". Used for tel: links.
@@ -16,7 +16,7 @@ export const site = {
   phoneDisplay: "+994 55 265 20 00",
   // WhatsApp number: digits only, with country code, no "+" (e.g. 994501234567).
   whatsapp: "994552652000",
-  email: "" as string, // e.g. "info@bricsgr.com"
+  email: "" as string, // e.g. "info@bricsinterior.com"
   instagram: "brics_group", // Instagram handle without "@"
 
   address: {

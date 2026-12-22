@@ -37,10 +37,10 @@ See `.env.example`. In Vercel add them in **Project → Settings → Environment
 
 | Name | Example | Notes |
 | --- | --- | --- |
-| `NEXT_PUBLIC_SITE_URL` | `https://brics.az` | Your final domain, without a trailing `/` |
+| `NEXT_PUBLIC_SITE_URL` | `https://www.bricsinterior.com` | Your final domain, without a trailing `/` |
 | `RESEND_API_KEY` | `re_…` | From resend.com → API Keys. Mark it **Sensitive** |
-| `CONTACT_TO_EMAIL` | `hello@brics.az` | Where form requests arrive |
-| `CONTACT_FROM_EMAIL` | `BRICS Interior <noreply@brics.az>` | Must use a domain verified in Resend |
+| `CONTACT_TO_EMAIL` | `info@bricsinterior.com` | Where form requests arrive |
+| `CONTACT_FROM_EMAIL` | `BRICS Interior <noreply@bricsinterior.com>` | Must use a domain verified in Resend |
 
 After changing variables, redeploy (Deployments → ⋯ → Redeploy).
 
@@ -50,14 +50,14 @@ After changing variables, redeploy (Deployments → ⋯ → Redeploy).
 2. In Vercel: **Add New → Project → Import** the repository. The framework (Next.js) is detected automatically; keep the default settings.
 3. Add the environment variables above, then **Deploy**.
 
-## Custom domain (e.g. brics.az)
+## Custom domain (bricsinterior.com)
 
-1. Vercel → Project → **Settings → Domains → Add** `brics.az`, then also add `www.brics.az` and set it to redirect to `brics.az`.
+1. Vercel → Project → **Settings → Domains → Add** `bricsinterior.com`, then also add `www.bricsinterior.com`. In this project the bare domain redirects to `www`.
 2. At your domain registrar, add the DNS records that Vercel shows. Usually:
    - `A` record for `@` → `76.76.21.21`
    - `CNAME` record for `www` → `cname.vercel-dns.com`
 
    (Always use the exact values shown on the Vercel Domains page.)
 3. Wait until Vercel shows **Valid Configuration** (minutes to a few hours). HTTPS is set up automatically.
-4. Set `NEXT_PUBLIC_SITE_URL=https://brics.az` and redeploy.
-5. In Resend → Domains, verify `brics.az` so the form can send from `noreply@brics.az`.
+4. Set `NEXT_PUBLIC_SITE_URL=https://www.bricsinterior.com` and redeploy.
+5. In Resend → Domains, verify `bricsinterior.com` so the form can send from `noreply@bricsinterior.com`.
