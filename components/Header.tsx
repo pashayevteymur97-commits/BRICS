@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { UserIcon } from "./Icons";
+import { Logo } from "./Logo";
 import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/get-dictionary";
 import { site, whatsappUrl } from "@/data/site";
@@ -22,9 +23,8 @@ export function Header({ locale, dict }: { locale: Locale; dict: Dictionary }) {
   return (
     <header className="sticky top-0 z-40 border-b border-white/10 bg-black/35 backdrop-blur-md">
       <div className="container-page flex h-16 items-center justify-between gap-6 lg:h-20">
-        <Link href={`/${locale}`} className="text-xl font-light tracking-[0.35em] uppercase" aria-label={`${site.name}, ${dict.nav.home}`}>
-          {site.shortName}
-          <span className="ml-2 hidden text-xs font-sans tracking-[0.3em] text-muted uppercase sm:inline">Interior</span>
+        <Link href={`/${locale}`} className="text-ink" aria-label={`${site.name}, ${dict.nav.home}`}>
+          <Logo showTagline />
         </Link>
 
         <nav aria-label={dict.nav.primary} className="hidden lg:block">
