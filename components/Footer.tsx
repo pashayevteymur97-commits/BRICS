@@ -4,6 +4,7 @@ import type { Dictionary } from "@/i18n/get-dictionary";
 import { instagramUrl, site, whatsappUrl } from "@/data/site";
 import { navItems } from "./Header";
 import { InstagramIcon, UserIcon, WhatsAppIcon } from "./Icons";
+import { Logo } from "./Logo";
 
 export function Footer({ locale, dict }: { locale: Locale; dict: Dictionary }) {
   const year = new Date().getFullYear();
@@ -11,7 +12,10 @@ export function Footer({ locale, dict }: { locale: Locale; dict: Dictionary }) {
     <footer className="mt-24 border-t border-ink/10 bg-sand text-ink/75 lg:mt-32">
       <div className="container-page grid gap-12 py-16 md:grid-cols-2 lg:grid-cols-4 lg:py-20">
         <div className="lg:col-span-2">
-          <p className="text-2xl font-light tracking-[0.3em] text-ink uppercase">{site.name}</p>
+          <div className="text-ink">
+            <Logo />
+            <span className="sr-only">{site.name}</span>
+          </div>
           <p className="mt-4 max-w-sm text-sm leading-relaxed">{dict.footer.tagline}</p>
         </div>
 

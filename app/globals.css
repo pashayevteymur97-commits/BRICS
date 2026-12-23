@@ -10,6 +10,8 @@
   --color-muted: #a8a39b;
   --color-sage: #b9c3ae;
   --color-sage-dark: #cdbfa8;
+  /* Logo colour. Use #a8865a instead on light backgrounds. */
+  --color-bronze: #c4a273;
 
   /* "serif" is kept as a name for accent text but uses the same family. */
   --font-serif: var(--font-manrope), system-ui, sans-serif;
@@ -145,8 +147,11 @@
   pointer-events: none;
   animation: intro-out 0.9s var(--ease-soft) 1.7s forwards;
 }
+.intro-mark {
+  animation: rise 0.9s var(--ease-soft) 0.1s both;
+}
 .intro-letter {
-  display: inline-block;
+  transform-box: fill-box;
   animation: intro-letter 0.9s var(--ease-soft) both;
   animation-delay: calc(150ms + var(--d, 0ms));
 }
