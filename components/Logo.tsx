@@ -45,24 +45,15 @@ export function Wordmark({ className, letterClassName }: { className?: string; l
   );
 }
 
-/** Mark + word, with the dimension line and the five words under it on wide screens. */
-export function Logo({ showTagline = false }: { showTagline?: boolean }) {
+/**
+ * Mark + word for the header. The five-word line is left out here because it is
+ * unreadable at this size; the full logo is public/brand/logo-on-dark.svg (footer).
+ */
+export function Logo() {
   return (
     <span className="flex items-center gap-3 lg:gap-4">
       <LogoMark className="h-9 w-auto shrink-0 text-bronze lg:h-11" />
-      <span className="flex flex-col">
-        <Wordmark className="h-5 w-auto self-start lg:h-[1.35rem]" />
-        {showTagline && (
-          <span className="hidden xl:block">
-            <span className="mt-1.5 flex h-1.5 items-center border-x border-bronze">
-              <span className="h-px flex-1 bg-bronze" />
-            </span>
-            <span className="mt-1 block text-[8px] leading-none tracking-[0.12em] whitespace-nowrap text-muted uppercase">
-              Building · Residential · Interior · Concept · Style
-            </span>
-          </span>
-        )}
-      </span>
+      <Wordmark className="h-5 w-auto lg:h-[1.6rem]" />
     </span>
   );
 }

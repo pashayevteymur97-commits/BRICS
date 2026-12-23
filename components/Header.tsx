@@ -23,7 +23,7 @@ export function Header({ locale, dict }: { locale: Locale; dict: Dictionary }) {
     <header className="sticky top-0 z-40 border-b border-white/10 bg-black/35 backdrop-blur-md">
       <div className="container-page flex h-16 items-center justify-between gap-6 lg:h-20">
         <Link href={`/${locale}`} className="shrink-0" aria-label={`${site.name}, ${dict.nav.home}`}>
-          <Logo showTagline />
+          <Logo />
         </Link>
 
         <div className="flex items-center gap-6">
