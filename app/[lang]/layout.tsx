@@ -90,7 +90,7 @@ export default async function RootLayout({ children, params }: LayoutProps<"/[la
           {children}
         </main>
         <Footer locale={lang} dict={dict} />
-        <WhatsAppButton label={dict.common.whatsapp} />
+        <WhatsAppButton label={dict.common.whatsapp} callLabel={dict.estimate.call} />
         <RevealObserver />
         <JsonLd data={localBusiness} />
       </body>

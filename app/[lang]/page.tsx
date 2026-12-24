@@ -13,6 +13,7 @@ import { services } from "@/data/services";
 import { testimonials } from "@/data/testimonials";
 import { SectionHeading } from "@/components/SectionHeading";
 import { ProjectSlider } from "@/components/ProjectSlider";
+import { EstimateForm } from "@/components/EstimateForm";
 import { ArrowRight, InstagramIcon } from "@/components/Icons";
 import { ContactCta } from "@/components/ContactCta";
 
@@ -58,9 +59,9 @@ export default async function HomePage({ params }: PageProps<"/[lang]">) {
           <div className="rise mt-10 flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between" style={{ "--d": "700ms" } as React.CSSProperties}>
             <p className="max-w-md text-base leading-relaxed text-white/80 sm:text-lg">{t.heroText}</p>
             <div className="flex flex-col gap-3 sm:flex-row">
-              <Link href={`/${lang}/contact`} className="btn bg-white text-black hover:bg-white/85">
-                {dict.common.bookConsultation}
-              </Link>
+              <a href="#estimate" className="btn bg-white text-black hover:bg-white/85">
+                {dict.estimate.cta}
+              </a>
               <Link href={`/${lang}/portfolio`} className="btn border border-white/50 text-white hover:border-white hover:bg-white hover:text-black">
                 {dict.common.viewProjects}
               </Link>
@@ -242,6 +243,20 @@ export default async function HomePage({ params }: PageProps<"/[lang]">) {
               </li>
             ))}
           </ul>
+        </div>
+      </section>
+
+      {/* Cost estimate */}
+      <section id="estimate" className="scroll-mt-24 border-t border-ink/10 py-20 lg:py-32">
+        <div className="container-page grid gap-12 lg:grid-cols-12">
+          <div className="lg:col-span-5" data-reveal>
+            <p className="text-xs tracking-[0.3em] text-muted uppercase">{dict.estimate.eyebrow}</p>
+            <h2 className="mt-5 text-3xl leading-[1.12] sm:text-5xl">{dict.estimate.title}</h2>
+            <p className="mt-6 max-w-md leading-relaxed text-muted">{dict.estimate.text}</p>
+          </div>
+          <div className="lg:col-span-6 lg:col-start-7" data-reveal>
+            <EstimateForm labels={dict.estimate} />
+          </div>
         </div>
       </section>
 
