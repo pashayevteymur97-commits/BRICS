@@ -8,7 +8,7 @@ import { Intro } from "@/components/Intro";
 
 // Runs before first paint: marks that JS works, and plays the intro once per visit
 // (skipped for people who prefer reduced motion).
-const introScript = `(function(){var d=document.documentElement;d.classList.add('js');try{if(!sessionStorage.getItem('brics-intro')&&!matchMedia('(prefers-reduced-motion: reduce)').matches){d.classList.add('intro-on');sessionStorage.setItem('brics-intro','1');setTimeout(function(){d.classList.remove('intro-on')},3000)}}catch(e){}})()`;
+const introScript = `(function(){var d=document.documentElement;d.classList.add('js');try{if(!sessionStorage.getItem('brics-intro')&&!matchMedia('(prefers-reduced-motion: reduce)').matches){d.classList.add('intro-on');sessionStorage.setItem('brics-intro','1');setTimeout(function(){d.classList.remove('intro-on')},5800)}}catch(e){}})()`;
 import { site, instagramUrl } from "@/data/site";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";

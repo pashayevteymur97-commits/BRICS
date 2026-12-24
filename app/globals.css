@@ -152,37 +152,42 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  background: #0b0b0b;
+  background: #121212;
   pointer-events: none;
-  animation: intro-out 0.9s var(--ease-soft) 1.7s forwards;
+  animation: intro-out 1s var(--ease-soft) 4.6s forwards;
 }
-.intro-mark {
-  animation: rise 0.9s var(--ease-soft) 0.1s both;
+/* Lines draw themselves: each path has pathLength=1, so the dash covers it exactly. */
+.intro-draw {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  animation: intro-draw var(--t, 1.2s) var(--ease-soft) var(--d, 0ms) forwards;
 }
-.intro-letter {
+.intro-fade {
+  opacity: 0;
+  animation: intro-fade 1.2s var(--ease-soft) var(--d, 0ms) forwards;
+}
+.intro-rule {
   transform-box: fill-box;
-  animation: intro-letter 0.9s var(--ease-soft) both;
-  animation-delay: calc(150ms + var(--d, 0ms));
-}
-.intro-line {
   transform-origin: left;
-  animation: intro-line 1s var(--ease-soft) 0.6s both;
+  transform: scaleX(0);
+  animation: intro-line 1.2s var(--ease-soft) 2.5s forwards;
 }
-.intro-tag {
-  animation: rise 0.9s var(--ease-soft) 0.8s both;
+@keyframes intro-draw {
+  to {
+    stroke-dashoffset: 0;
+  }
 }
-@keyframes intro-letter {
+@keyframes intro-fade {
   from {
-    transform: translateY(110%);
+    opacity: 0;
+    transform: translateY(8px);
   }
   to {
+    opacity: 1;
     transform: none;
   }
 }
 @keyframes intro-line {
-  from {
-    transform: scaleX(0);
-  }
   to {
     transform: scaleX(1);
   }
@@ -195,10 +200,10 @@
 }
 /* While the intro plays, the hero waits for it. */
 .intro-on .hero-zoom {
-  animation-delay: 1.9s;
+  animation-delay: 4.8s;
 }
 .intro-on .rise {
-  animation-delay: calc(var(--d, 0ms) + 2s);
+  animation-delay: calc(var(--d, 0ms) + 4.9s);
 }
 
 /* Full-screen menu: the panel drops down like a curtain, links rise one by one. */
