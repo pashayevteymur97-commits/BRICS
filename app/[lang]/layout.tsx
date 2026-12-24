@@ -5,6 +5,7 @@ import { hasLocale, locales } from "@/i18n/config";
 import { getDictionary } from "@/i18n/get-dictionary";
 import { sans } from "@/lib/fonts";
 import { Intro } from "@/components/Intro";
+import { AnimatedFavicon } from "@/components/AnimatedFavicon";
 
 // Runs before first paint: marks that JS works, and plays the intro once per visit
 // (skipped for people who prefer reduced motion).
@@ -79,6 +80,7 @@ export default async function RootLayout({ children, params }: LayoutProps<"/[la
       </head>
       <body className="flex min-h-dvh flex-col">
         <Intro />
+        <AnimatedFavicon />
         <a
           href="#main"
           className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:bg-ink focus:px-4 focus:py-3 focus:text-paper"
