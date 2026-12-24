@@ -2,19 +2,19 @@ import type { Dictionary } from "./en";
 
 const az: Dictionary = {
   meta: {
-    homeTitle: "Bakıda interyer dizayn studiyası",
+    homeTitle: "İnteryer Dizayn Bakı | Interior Design",
     homeDescription:
       "Bakıda yaşayış və kommersiya interyer dizaynı, təmir, 3D vizualizasiya və konsultasiyalar. Həyat tərzinizə uyğun, sakit və zamansız məkanlar.",
-    portfolioTitle: "Portfolio",
+    portfolioTitle: "İnteryer Dizayn Layihələri | Portfolio",
     portfolioDescription:
       "Studiyamızın seçilmiş yaşayış və kommersiya interyerləri: Bakıda mənzillər, villalar, ofislər və restoran-kafe layihələri.",
-    servicesTitle: "Xidmətlər",
+    servicesTitle: "İnteryer Dizayn Xidmətləri | Services",
     servicesDescription:
       "Yaşayış və kommersiya interyer dizaynı, təmirin idarə olunması, 3D vizualizasiya və dizayn konsultasiyaları.",
-    aboutTitle: "Studiya haqqında",
+    aboutTitle: "İnteryer Dizayn Studiyası | Studio",
     aboutDescription:
       "Studiyanın komandası ilə tanış olun və hər interyerə necə yanaşdığımızı öyrənin: diqqətlə, sadəliklə və detallara həssaslıqla.",
-    contactTitle: "Əlaqə",
+    contactTitle: "Əlaqə | Contact",
     contactDescription:
       "Məkanınız haqqında bizə yazın. Sorğu göndərin, WhatsApp-da yazın və ya Bakıdakı studiyamıza gəlin.",
     notFoundTitle: "Səhifə tapılmadı",

@@ -29,7 +29,7 @@ export async function generateMetadata({ params }: LayoutProps<"/[lang]">): Prom
   const dict = await getDictionary(lang);
   return {
     metadataBase: new URL(site.url),
-    title: { default: `${site.name} | ${dict.meta.homeTitle}`, template: `%s | ${site.name}` },
+    title: { default: `${dict.meta.homeTitle} | ${site.shortName}`, template: `%s | ${site.shortName}` },
     description: dict.meta.homeDescription,
     applicationName: site.name,
     formatDetection: { telephone: false },

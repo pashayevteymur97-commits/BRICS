@@ -11,7 +11,8 @@ import { categories, featuredProjects, projects } from "@/data/projects";
 import { site, instagramUrl, whatsappUrl } from "@/data/site";
 import { testimonials } from "@/data/testimonials";
 import { SectionHeading } from "@/components/SectionHeading";
-import { ProjectSlider } from "@/components/ProjectSlider";
+import { ProjectRows } from "@/components/ProjectRows";
+import { Wordmark } from "@/components/Logo";
 import { ScrollWords } from "@/components/ScrollWords";
 import { LiveClock } from "@/components/LiveClock";
 import { ArrowRight, InstagramIcon, WhatsAppIcon } from "@/components/Icons";
@@ -27,7 +28,7 @@ export async function generateMetadata({ params }: PageProps<"/[lang]">): Promis
   const dict = await getDictionary(lang);
   return {
     ...pageMetadata({ locale: lang, path: "", title: dict.meta.homeTitle, description: dict.meta.homeDescription }),
-    title: { absolute: `${site.name} | ${dict.meta.homeTitle}` },
+    title: { absolute: `${dict.meta.homeTitle} | ${site.shortName}` },
   };
 }
 
@@ -39,8 +40,8 @@ export default async function HomePage({ params }: PageProps<"/[lang]">) {
 
   return (
     <>
-      {/* Hero */}
-      <section className="relative -mt-16 flex min-h-[100svh] items-end overflow-hidden lg:-mt-20">
+      {/* Hero: centred wordmark over a dimmed image */}
+      <section className="relative -mt-16 flex min-h-[100svh] items-center justify-center overflow-hidden lg:-mt-20">
         <Image
           {...imageProps("/images/projects/landau-library/15.jpg")}
           alt=""
@@ -49,27 +50,35 @@ export default async function HomePage({ params }: PageProps<"/[lang]">) {
           sizes="100vw"
           className="hero-zoom absolute inset-0 h-full w-full object-cover object-[center_62%]"
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/35 to-black/45" aria-hidden />
-        <div className="container-page relative pt-40 pb-14 text-white lg:pb-20">
-          <p className="rise text-xs font-medium tracking-[0.3em] text-white/80 uppercase" style={{ "--d": "300ms" } as React.CSSProperties}>
+        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(10,10,10,0.55),rgba(10,10,10,0.88))]" aria-hidden />
+        <div className="container-page relative flex flex-col items-center pt-24 pb-28 text-center text-white">
+          <p className="rise text-[0.7rem] font-medium tracking-[0.35em] text-bronze uppercase" style={{ "--d": "300ms" } as React.CSSProperties}>
             {t.heroEyebrow}
           </p>
-          <h1 style={{ "--d": "450ms" } as React.CSSProperties} className="rise mt-6 max-w-5xl text-[2.4rem] leading-[1.1] sm:text-6xl lg:text-7xl xl:text-[5.5rem]">{t.heroTitle}</h1>
-          <div className="rise mt-10 flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between" style={{ "--d": "700ms" } as React.CSSProperties}>
-            <p className="max-w-md text-base leading-relaxed text-white/80 sm:text-lg">{t.heroText}</p>
-            <div className="flex flex-col gap-3 sm:flex-row">
-              <Link href={`/${lang}/portfolio`} className="btn bg-white text-black hover:bg-white/85">
-                {dict.common.viewProjects}
-              </Link>
-              <a href={instagramUrl} target="_blank" rel="noopener noreferrer" className="btn border border-white/50 text-white hover:border-white hover:bg-white hover:text-black">
-                <InstagramIcon className="size-4" />
-                Instagram
-              </a>
-            </div>
+          <h1 className="rise mt-8 w-[78vw] max-w-[620px]" style={{ "--d": "450ms" } as React.CSSProperties}>
+            <span className="sr-only">
+              {site.name}. {t.heroTitle}
+            </span>
+            <Wordmark className="h-auto w-full text-white" />
+          </h1>
+          <p className="rise mt-8 max-w-xl text-base leading-relaxed text-white/75 normal-case sm:text-lg" style={{ "--d": "650ms" } as React.CSSProperties}>
+            {t.heroText}
+          </p>
+          <div className="rise mt-10 flex flex-col gap-3 sm:flex-row" style={{ "--d": "800ms" } as React.CSSProperties}>
+            <Link href={`/${lang}/portfolio`} className="btn bg-bronze text-black hover:bg-white">
+              {dict.common.viewProjects}
+            </Link>
+            <a href={instagramUrl} target="_blank" rel="noopener noreferrer" className="btn border border-white/40 text-white hover:border-white hover:bg-white hover:text-black">
+              <InstagramIcon className="size-4" />
+              Instagram
+            </a>
           </div>
         </div>
-        <span className="absolute bottom-0 left-1/2 hidden h-14 w-px -translate-x-1/2 bg-white/25 lg:block" aria-hidden>
-          <span className="scroll-cue absolute inset-0 bg-white" />
+        <span className="absolute bottom-8 left-6 hidden items-center gap-4 text-[0.65rem] tracking-[0.35em] text-white/70 uppercase lg:left-12 lg:flex" aria-hidden>
+          <span className="relative h-12 w-px overflow-hidden bg-white/25">
+            <span className="scroll-cue absolute inset-0 bg-white" />
+          </span>
+          Scroll
         </span>
       </section>
 
@@ -83,21 +92,17 @@ export default async function HomePage({ params }: PageProps<"/[lang]">) {
         </div>
       </section>
 
-      {/* Featured projects */}
+      {/* Featured projects: full-width bands */}
       <section className="pb-20 lg:pb-32">
-        <div className="container-page">
-          <div className="flex flex-col justify-between gap-6 sm:flex-row sm:items-end">
-            <SectionHeading eyebrow={t.featuredEyebrow} title={t.featuredTitle} />
-            <Link href={`/${lang}/portfolio`} className="btn-outline shrink-0">
-              {dict.common.viewAll}
-            </Link>
-          </div>
+        <div className="container-page pb-10 lg:pb-14">
+          <SectionHeading eyebrow={t.featuredEyebrow} title={t.featuredTitle} />
         </div>
-        <div className="mt-12 lg:mt-16" data-reveal>
-          <ProjectSlider
-            projects={featuredProjects.map((p) => toCard(p, lang, dict))}
-            labels={{ previous: dict.project.previous, next: dict.project.next, view: t.featuredTitle }}
-          />
+        <ProjectRows projects={featuredProjects.map((p) => toCard(p, lang, dict))} />
+        <div className="container-page mt-12 flex justify-center">
+          <Link href={`/${lang}/portfolio`} className="btn-outline">
+            {dict.common.viewAll}
+            <ArrowRight className="size-4" />
+          </Link>
         </div>
       </section>
 

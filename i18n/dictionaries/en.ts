@@ -1,18 +1,18 @@
 const en = {
   meta: {
-    homeTitle: "Interior design studio in Baku",
+    homeTitle: "Interior Design Baku | İnteryer Dizayn",
     homeDescription:
       "Residential and commercial interior design, renovation, 3D visualisation and consultations in Baku. Calm, timeless spaces designed around the way you live.",
-    portfolioTitle: "Portfolio",
+    portfolioTitle: "Interior Design Projects | Portfolio",
     portfolioDescription:
       "Selected residential and commercial interiors by our studio: apartments, villas, offices and hospitality projects in Baku.",
-    servicesTitle: "Services",
+    servicesTitle: "Interior Design Services | Baku",
     servicesDescription:
       "Residential and commercial interior design, renovation management, 3D visualisation and design consultations.",
-    aboutTitle: "About the studio",
+    aboutTitle: "Interior Design Studio | Baku",
     aboutDescription:
       "Meet the team behind the studio and learn how we approach every interior: with care, restraint and attention to detail.",
-    contactTitle: "Contact",
+    contactTitle: "Contact | Əlaqə",
     contactDescription:
       "Tell us about your space. Send a request, message us on WhatsApp or visit the studio in Baku.",
     notFoundTitle: "Page not found",
