@@ -24,18 +24,18 @@ export function Wordmark({ className, letterClassName }: { className?: string; l
   const letters = [
     <path key="b" d="M0 3 H45 A23.5 23.5 0 0 1 45 50 H0 M0 50 H56 A23.5 23.5 0 0 1 56 97 H0" />,
     <g key="r">
-      <path d="M116 3 H160 A23.5 23.5 0 0 1 160 50 H119 V100" />
-      <path d="M149.16 50 H156.84 L196.84 100 H189.16 Z" fill="currentColor" stroke="none" />
+      <path d="M122.8 3 H166.8 A23.5 23.5 0 0 1 166.8 50 H125.8 V100" />
+      <path d="M155.96 50 H163.64 L203.64 100 H195.96 Z" fill="currentColor" stroke="none" />
     </g>,
-    <path key="i" d="M238 0 V100" />,
-    <path key="c" d="M353 19.8 A47 47 0 1 0 353 80.2" />,
+    <path key="i" d="M251.61 0 V100" />,
+    <path key="c" d="M373.41 19.8 A47 47 0 1 0 373.41 80.2" />,
     <path
       key="s"
-      d="M451 12 C443 4 431 3 418 3 C399 3 389 13 389 26 C389 41 403 46 419 50 C437 54 453 60 453 75 C453 90 439 97 419 97 C403 97 391 92 383 84"
+      d="M478.21 12 C470.21 4 458.21 3 445.21 3 C426.21 3 416.21 13 416.21 26 C416.21 41 430.21 46 446.21 50 C464.21 54 480.21 60 480.21 75 C480.21 90 466.21 97 446.21 97 C430.21 97 418.21 92 410.21 84"
     />,
   ];
   return (
-    <svg viewBox="0 0 457 100" fill="none" stroke="currentColor" strokeWidth={6} className={className} aria-hidden="true">
+    <svg viewBox="0 0 484 100" fill="none" stroke="currentColor" strokeWidth={6} className={className} aria-hidden="true">
       {letters.map((letter, i) => (
         <g key={letter.key} className={letterClassName} style={{ "--d": `${i * 90}ms` } as React.CSSProperties}>
           {letter}
