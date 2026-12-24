@@ -4,10 +4,10 @@ import { hasLocale } from "@/i18n/config";
 import { getDictionary } from "@/i18n/get-dictionary";
 import { pageMetadata } from "@/lib/seo";
 import { instagramUrl, site, whatsappUrl } from "@/data/site";
-import { services } from "@/data/services";
 import { SectionHeading } from "@/components/SectionHeading";
-import { ContactForm } from "@/components/ContactForm";
-import { ClockIcon, InstagramIcon, MailIcon, PhoneIcon, PinIcon, WhatsAppIcon } from "@/components/Icons";
+import Image from "next/image";
+import { imageProps } from "@/lib/images";
+import { ClockIcon, InstagramIcon, MailIcon, PhoneIcon, WhatsAppIcon } from "@/components/Icons";
 
 export async function generateMetadata({ params }: PageProps<"/[lang]/contact">): Promise<Metadata> {
   const { lang } = await params;
@@ -21,21 +21,19 @@ export default async function ContactPage({ params }: PageProps<"/[lang]/contact
   if (!hasLocale(lang)) notFound();
   const dict = await getDictionary(lang);
   const t = dict.contact;
-  const mapSrc = `https://www.google.com/maps?q=${encodeURIComponent(site.mapQuery)}&hl=${lang}&z=15&output=embed`;
 
-  const city = lang === "az" ? site.address.city : site.address.cityEn;
   const contacts = [
-    { icon: PinIcon, label: dict.common.address, value: site.address.street ? `${site.address.street}, ${city}` : city },
+    // No office yet, so no address row. Add one back here when there is a studio to visit.
     { icon: PhoneIcon, label: dict.common.phone, value: site.phoneDisplay, href: `tel:${site.phone}` },
     ...(site.email ? [{ icon: MailIcon, label: dict.common.email, value: site.email, href: `mailto:${site.email}` }] : []),
     { icon: WhatsAppIcon, label: "WhatsApp", value: site.phoneDisplay, href: whatsappUrl, external: true },
     { icon: InstagramIcon, label: dict.common.instagram, value: `@${site.instagram}`, href: instagramUrl, external: true },
     ...(site.openingHoursDisplay ? [{ icon: ClockIcon, label: dict.common.hours, value: site.openingHoursDisplay[lang] }] : []),
-  ] as { icon: typeof PinIcon; label: string; value: string; href?: string; external?: boolean }[];
+  ] as { icon: typeof PhoneIcon; label: string; value: string; href?: string; external?: boolean }[];
 
   return (
     <>
-      <section className="container-page grid gap-16 pt-12 lg:grid-cols-12 lg:pt-20">
+      <section className="container-page grid gap-16 pt-12 pb-8 lg:grid-cols-12 lg:items-center lg:pt-20">
         <div className="lg:col-span-5">
           <SectionHeading as="h1" eyebrow={t.eyebrow} title={t.title}>
             <p>{t.intro}</p>
@@ -62,23 +60,14 @@ export default async function ContactPage({ params }: PageProps<"/[lang]/contact
             ))}
           </ul>
         </div>
-        <div className="lg:col-span-6 lg:col-start-7 lg:pt-8">
-          <ContactForm
-            locale={lang}
-            labels={t.form}
-            services={services.map((s) => ({ id: s.id, label: s.title[lang] }))}
+        <div className="overflow-hidden lg:col-span-6 lg:col-start-7" data-reveal="image">
+          <Image
+            {...imageProps("/images/projects/landau-library/06.jpg")}
+            alt=""
+            sizes="(min-width: 1024px) 50vw, 100vw"
+            className="aspect-[4/5] w-full object-cover"
           />
         </div>
-      </section>
-
-      <section className="container-page mt-20 lg:mt-28">
-        <iframe
-          title={t.mapTitle}
-          src={mapSrc}
-          loading="lazy"
-          referrerPolicy="no-referrer-when-downgrade"
-          className="aspect-[4/3] w-full border-0 grayscale-[60%] sm:aspect-[16/7]"
-        />
       </section>
     </>
   );

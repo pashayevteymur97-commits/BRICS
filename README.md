@@ -39,7 +39,7 @@ See `.env.example`. In Vercel add them in **Project → Settings → Environment
 | --- | --- | --- |
 | `NEXT_PUBLIC_SITE_URL` | `https://www.bricsinterior.com` | Your final domain, without a trailing `/` |
 | `RESEND_API_KEY` | `re_…` | From resend.com → API Keys. Mark it **Sensitive** |
-| `CONTACT_TO_EMAIL` | `info@bricsinterior.com` | Where form requests arrive |
+| `CONTACT_TO_EMAIL` | `info@bricsinterior.com` | Reply-to address for admin-panel mail |
 | `CONTACT_FROM_EMAIL` | `BRICS Interior <noreply@bricsinterior.com>` | Must use a domain verified in Resend |
 
 After changing variables, redeploy (Deployments → ⋯ → Redeploy).
@@ -60,4 +60,4 @@ After changing variables, redeploy (Deployments → ⋯ → Redeploy).
    (Always use the exact values shown on the Vercel Domains page.)
 3. Wait until Vercel shows **Valid Configuration** (minutes to a few hours). HTTPS is set up automatically.
 4. Set `NEXT_PUBLIC_SITE_URL=https://www.bricsinterior.com` and redeploy.
-5. In Resend → Domains, verify `bricsinterior.com` so the form can send from `noreply@bricsinterior.com`.
+5. In Resend → Domains, verify `bricsinterior.com` so the admin panel can send from `noreply@bricsinterior.com`.
