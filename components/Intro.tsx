@@ -1,7 +1,7 @@
 import { TAGLINE_DOTS, TAGLINE_PATH } from "./logo-tagline";
 
 /**
- * Opening animation with the full BRICS logo (about 5 seconds): the bronze "B"
+ * Opening animation with the full BRICS logo (about 4 seconds): the bronze "B"
  * is drawn line by line, then the letters of BRICS, the rule and the tagline
  * appear, and the black panel lifts away. Pure CSS, so it never blocks the
  * page; it only shows when the inline script in the layout adds the
@@ -30,11 +30,11 @@ export function Intro() {
         <g transform="translate(-7.290 0) scale(1.2462)" stroke={BRONZE} strokeWidth={4.3}>
           <path
             className="intro-draw"
-            style={v({ "--d": "200ms", "--t": "2s" })}
+            style={v({ "--d": "150ms", "--t": "1.6s" })}
             pathLength={1}
             d="M30 122 H8 V8 H62 A24 24 0 0 1 62 56 H8 M8 56 H62 A33 33 0 0 1 62 122 H56.71"
           />
-          <g className="intro-fade" style={v({ "--d": "1900ms" })}>
+          <g className="intro-fade" style={v({ "--d": "1500ms" })}>
             <path d="M57.355 124.15 V92.28" strokeWidth={1.29} />
             <path d="M56.71 92.71 A27.14 27.14 0 0 0 29.57 119.85" strokeWidth={0.86} strokeDasharray="2.151 2.347" />
           </g>
@@ -46,7 +46,7 @@ export function Intro() {
             <path
               key={i}
               className="intro-draw"
-              style={v({ "--d": `${1100 + i * 240}ms`, "--t": "1.2s" })}
+              style={v({ "--d": `${900 + i * 190}ms`, "--t": "1s" })}
               pathLength={1}
               d={d}
             />
@@ -54,7 +54,7 @@ export function Intro() {
           {/* R leg is a filled shape, so it fades in with the R */}
           <path
             className="intro-fade"
-            style={v({ "--d": "1600ms" })}
+            style={v({ "--d": "1300ms" })}
             d="M155.96 50 H163.64 L203.64 100 H195.96 Z"
             fill={INK}
             stroke="none"
@@ -70,7 +70,7 @@ export function Intro() {
         />
 
         {/* Tagline */}
-        <g className="intro-fade" style={v({ "--d": "3100ms" })} fill={BRONZE}>
+        <g className="intro-fade" style={v({ "--d": "2500ms" })} fill={BRONZE}>
           <path d={TAGLINE_PATH} />
           {TAGLINE_DOTS.map(([cx, cy, r]) => (
             <circle key={cx} cx={cx} cy={cy} r={r} />
