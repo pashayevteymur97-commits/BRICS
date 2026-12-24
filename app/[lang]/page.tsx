@@ -8,14 +8,13 @@ import { pageMetadata } from "@/lib/seo";
 import { imageProps } from "@/lib/images";
 import { toCard } from "@/lib/project-cards";
 import { categories, featuredProjects, projects } from "@/data/projects";
-import { site, instagramUrl } from "@/data/site";
-import { services } from "@/data/services";
+import { site, instagramUrl, whatsappUrl } from "@/data/site";
 import { testimonials } from "@/data/testimonials";
 import { SectionHeading } from "@/components/SectionHeading";
 import { ProjectSlider } from "@/components/ProjectSlider";
-import { EstimateForm } from "@/components/EstimateForm";
-import { ArrowRight, InstagramIcon } from "@/components/Icons";
-import { ContactCta } from "@/components/ContactCta";
+import { ScrollWords } from "@/components/ScrollWords";
+import { LiveClock } from "@/components/LiveClock";
+import { ArrowRight, InstagramIcon, WhatsAppIcon } from "@/components/Icons";
 
 // Square tiles for the Instagram block. Swap for your latest posts' photos.
 const instagramTiles = ["03", "06", "13", "15", "18", "19"].map(
@@ -59,12 +58,13 @@ export default async function HomePage({ params }: PageProps<"/[lang]">) {
           <div className="rise mt-10 flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between" style={{ "--d": "700ms" } as React.CSSProperties}>
             <p className="max-w-md text-base leading-relaxed text-white/80 sm:text-lg">{t.heroText}</p>
             <div className="flex flex-col gap-3 sm:flex-row">
-              <a href="#estimate" className="btn bg-white text-black hover:bg-white/85">
-                {dict.estimate.cta}
-              </a>
-              <Link href={`/${lang}/portfolio`} className="btn border border-white/50 text-white hover:border-white hover:bg-white hover:text-black">
+              <Link href={`/${lang}/portfolio`} className="btn bg-white text-black hover:bg-white/85">
                 {dict.common.viewProjects}
               </Link>
+              <a href={instagramUrl} target="_blank" rel="noopener noreferrer" className="btn border border-white/50 text-white hover:border-white hover:bg-white hover:text-black">
+                <InstagramIcon className="size-4" />
+                Instagram
+              </a>
             </div>
           </div>
         </div>
@@ -73,26 +73,31 @@ export default async function HomePage({ params }: PageProps<"/[lang]">) {
         </span>
       </section>
 
-      {/* About */}
-      <section className="bg-sand py-20 lg:py-32">
-        <div className="container-page grid gap-12 lg:grid-cols-12 lg:items-center">
-          <div className="lg:col-span-6">
-            <SectionHeading eyebrow={t.aboutEyebrow} title={t.aboutTitle}>
-              <p>{t.aboutText}</p>
-            </SectionHeading>
-            <Link href={`/${lang}/about`} className="link-underline mt-10 inline-flex items-center gap-2 text-sm">
-              {dict.common.learnMore}
-              <ArrowRight className="size-4" />
+      {/* Manifesto */}
+      <section className="py-24 lg:py-40">
+        <div className="container-page">
+          <ScrollWords
+            text={dict.manifesto.text}
+            className="max-w-6xl text-[1.7rem] leading-[1.2] font-light uppercase sm:text-4xl lg:text-[3.4rem]"
+          />
+        </div>
+      </section>
+
+      {/* Featured projects */}
+      <section className="pb-20 lg:pb-32">
+        <div className="container-page">
+          <div className="flex flex-col justify-between gap-6 sm:flex-row sm:items-end">
+            <SectionHeading eyebrow={t.featuredEyebrow} title={t.featuredTitle} />
+            <Link href={`/${lang}/portfolio`} className="btn-outline shrink-0">
+              {dict.common.viewAll}
             </Link>
           </div>
-          <div className="overflow-hidden lg:col-span-5 lg:col-start-8" data-reveal="image">
-            <Image
-              {...imageProps("/images/about.jpg")}
-              alt=""
-              sizes="(min-width: 1024px) 40vw, 100vw"
-              className="aspect-[4/5] w-full object-cover"
-            />
-          </div>
+        </div>
+        <div className="mt-12 lg:mt-16" data-reveal>
+          <ProjectSlider
+            projects={featuredProjects.map((p) => toCard(p, lang, dict))}
+            labels={{ previous: dict.project.previous, next: dict.project.next, view: t.featuredTitle }}
+          />
         </div>
       </section>
 
@@ -123,72 +128,26 @@ export default async function HomePage({ params }: PageProps<"/[lang]">) {
         </div>
       </section>
 
-      {/* Services */}
-      <section className="py-20 lg:py-32">
-        <div className="container-page">
-          <SectionHeading eyebrow={t.servicesEyebrow} title={t.servicesTitle} />
-          <ul className="mt-12 grid border-t border-ink/15 sm:grid-cols-2 lg:mt-16 lg:grid-cols-5">
-            {services.map((s, i) => (
-              <li
-                key={s.id}
-                className="border-b border-ink/15 py-8 sm:px-6 sm:odd:pl-0 lg:border-r lg:border-b-0 lg:px-6 lg:first:pl-0 lg:last:border-r-0"
-                data-reveal
-                style={{ "--reveal-delay": `${i * 80}ms` } as React.CSSProperties}
-              >
-                <span className="font-light text-lg text-sage-dark">0{i + 1}</span>
-                <h3 className="mt-4 text-2xl">{s.title[lang]}</h3>
-                <p className="mt-3 text-sm leading-relaxed text-muted">{s.short[lang]}</p>
-              </li>
-            ))}
-          </ul>
-          <Link href={`/${lang}/services`} className="link-underline mt-10 inline-flex items-center gap-2 text-sm">
-            {dict.common.learnMore}
-            <ArrowRight className="size-4" />
-          </Link>
-        </div>
-      </section>
-
-      {/* Featured projects */}
-      <section className="pb-20 lg:pb-32">
-        <div className="container-page">
-          <div className="flex flex-col justify-between gap-6 sm:flex-row sm:items-end">
-            <SectionHeading eyebrow={t.featuredEyebrow} title={t.featuredTitle} />
-            <Link href={`/${lang}/portfolio`} className="btn-outline shrink-0">
-              {dict.common.viewAll}
+      {/* About */}
+      <section className="bg-sand py-20 lg:py-32">
+        <div className="container-page grid gap-12 lg:grid-cols-12 lg:items-center">
+          <div className="lg:col-span-6">
+            <SectionHeading eyebrow={t.aboutEyebrow} title={t.aboutTitle}>
+              <p>{t.aboutText}</p>
+            </SectionHeading>
+            <Link href={`/${lang}/about`} className="link-underline mt-10 inline-flex items-center gap-2 text-sm">
+              {dict.common.learnMore}
+              <ArrowRight className="size-4" />
             </Link>
           </div>
-        </div>
-        <div className="mt-12 lg:mt-16" data-reveal>
-          <ProjectSlider
-            projects={featuredProjects.map((p) => toCard(p, lang, dict))}
-            labels={{ previous: dict.project.previous, next: dict.project.next, view: t.featuredTitle }}
-          />
-        </div>
-      </section>
-
-      {/* Process */}
-      <section className="border-y border-ink/10 bg-sand py-20 lg:py-32">
-        <div className="container-page">
-          <div className="max-w-2xl" data-reveal>
-            <p className="text-xs font-medium tracking-[0.2em] text-stone uppercase">{t.processEyebrow}</p>
-            <h2 className="mt-4 text-4xl leading-[1.12] sm:text-5xl">{t.processTitle}</h2>
+          <div className="overflow-hidden lg:col-span-5 lg:col-start-8" data-reveal="image">
+            <Image
+              {...imageProps("/images/about.jpg")}
+              alt=""
+              sizes="(min-width: 1024px) 40vw, 100vw"
+              className="aspect-[4/5] w-full object-cover"
+            />
           </div>
-          <ol className="mt-14 grid gap-10 sm:grid-cols-2 lg:grid-cols-4 lg:gap-8">
-            {t.process.map((step, i) => (
-              <li
-                key={step.title}
-                className="border-t border-ink/20 pt-6"
-                data-reveal
-                style={{ "--reveal-delay": `${i * 100}ms` } as React.CSSProperties}
-              >
-                <span className="font-light text-5xl text-stone" aria-hidden>
-                  {i + 1}
-                </span>
-                <h3 className="mt-4 text-2xl">{step.title}</h3>
-                <p className="mt-3 text-sm leading-relaxed text-muted">{step.text}</p>
-              </li>
-            ))}
-          </ol>
         </div>
       </section>
 
@@ -246,21 +205,42 @@ export default async function HomePage({ params }: PageProps<"/[lang]">) {
         </div>
       </section>
 
-      {/* Cost estimate */}
-      <section id="estimate" className="scroll-mt-24 border-t border-ink/10 py-20 lg:py-32">
-        <div className="container-page grid gap-12 lg:grid-cols-12">
-          <div className="lg:col-span-5" data-reveal>
-            <p className="text-xs tracking-[0.3em] text-muted uppercase">{dict.estimate.eyebrow}</p>
-            <h2 className="mt-5 text-3xl leading-[1.12] sm:text-5xl">{dict.estimate.title}</h2>
-            <p className="mt-6 max-w-md leading-relaxed text-muted">{dict.estimate.text}</p>
+      {/* Contacts, large type */}
+      <section className="border-t border-ink/10 py-20 lg:py-28">
+        <div className="container-page grid gap-10 lg:grid-cols-12 lg:items-end">
+          <div className="lg:col-span-7" data-reveal>
+            <p className="flex items-baseline gap-5 text-5xl font-light uppercase sm:text-7xl lg:text-8xl">
+              {dict.manifesto.city}
+              <span className="text-base tracking-[0.2em] text-muted sm:text-xl">
+                <LiveClock />
+              </span>
+            </p>
           </div>
-          <div className="lg:col-span-6 lg:col-start-7" data-reveal>
-            <EstimateForm labels={dict.estimate} />
+          <div className="space-y-3 text-sm tracking-[0.12em] uppercase lg:col-span-4 lg:col-start-9" data-reveal>
+            <p>
+              <span className="text-muted">{dict.manifesto.phone} </span>
+              <a href={`tel:${site.phone}`} className="link-underline">
+                {site.phoneDisplay}
+              </a>
+            </p>
+            <p>
+              <span className="text-muted">IG. </span>
+              <a href={instagramUrl} target="_blank" rel="noopener noreferrer" className="link-underline">
+                @{site.instagram}
+              </a>
+            </p>
+            <div className="flex flex-wrap gap-3 pt-5">
+              <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" className="btn-primary">
+                <WhatsAppIcon className="size-5" />
+                {dict.common.whatsapp}
+              </a>
+              <Link href={`/${lang}/contact`} className="btn-outline">
+                {dict.manifesto.write}
+              </Link>
+            </div>
           </div>
         </div>
       </section>
-
-      <ContactCta locale={lang} dict={dict} />
     </>
   );
 }

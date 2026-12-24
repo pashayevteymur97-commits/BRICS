@@ -37,9 +37,6 @@ export function Header({ locale, dict }: { locale: Locale; dict: Dictionary }) {
             <UserIcon className="size-4" />
             {dict.nav.login}
           </Link>
-          <Link href={`/${locale}/contact`} className="btn-primary min-h-11 px-5">
-            {dict.common.bookConsultation}
-          </Link>
           </div>
 
         <MobileMenu

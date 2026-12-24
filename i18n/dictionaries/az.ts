@@ -78,8 +78,8 @@ const az: Dictionary = {
     instagramEyebrow: "Instagram",
     instagramTitle: "Yeni işlərimizi izləyin",
     instagramCta: "Instagram-da izləyin",
-    ctaTitle: "Yeni məkan planlaşdırırsınız?",
-    ctaText: "Layihəniz haqqında yazın, bir iş günü ərzində sizinlə əlaqə saxlayaq.",
+    ctaTitle: "Daha çox iş görmək istəyirsiniz?",
+    ctaText: "Yeni layihələri Instagram-da paylaşırıq. Suallarınız üçün WhatsApp-da yazın.",
   },
   estimate: {
     eyebrow: "Qiymət hesablaması",
@@ -97,6 +97,12 @@ const az: Dictionary = {
     required: "Obyektin növünü və sahəni qeyd edin.",
     cta: "Hesablama al",
     call: "Zəng et",
+  },
+  manifesto: {
+    text: "Evlər, ofislər və ictimai məkanlar üçün sakit, zamansız interyerlər yaradırıq. Hər xətt, material və işıq mənbəyi düşünülür ki, məkan orada yaşayan insanlar üçün işləsin.",
+    city: "Bakı",
+    phone: "T.",
+    write: "Bizə yazın",
   },
   portfolio: {
     eyebrow: "Portfolio",
@@ -154,8 +160,8 @@ const az: Dictionary = {
   },
   contact: {
     eyebrow: "Əlaqə",
-    title: "Məkanınız haqqında danışaq",
-    intro: "Formu doldurun, WhatsApp-da yazın və ya studiyaya gəlin. Bir iş günü ərzində cavab veririk.",
+    title: "Bizimlə əlaqə",
+    intro: "WhatsApp və ya Instagram-da yazın, zəng edin — layihələrimiz haqqında suallarınızı cavablandıraq.",
     mapTitle: "Studiyanın xəritədə yeri",
     form: {
       name: "Adınız",

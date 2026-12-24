@@ -64,18 +64,4 @@ export const services: Service[] = [
       { az: "İki düzəliş mərhələsi", en: "Two rounds of revisions", ru: "Два круга правок" },
     ],
   },
-  {
-    id: "consultation",
-    title: { az: "Konsultasiya", en: "Consultation", ru: "Консультация" },
-    short: {
-      az: "Planlaşdırma, rəng, material və ya mebel seçimi üzrə bir dəfəlik peşəkar məsləhət.",
-      en: "One-off expert advice on layout, colour, materials or furniture.",
-      ru: "Разовая консультация по планировке, цвету, материалам или мебели.",
-    },
-    includes: [
-      { az: "Obyektdə və ya onlayn görüş", en: "On-site or online meeting", ru: "Встреча на объекте или онлайн" },
-      { az: "Yazılı tövsiyələr", en: "Written recommendations", ru: "Письменные рекомендации" },
-      { az: "Mağaza və brend siyahısı", en: "Shopping and brand list", ru: "Список магазинов и брендов" },
-    ],
-  },
 ];

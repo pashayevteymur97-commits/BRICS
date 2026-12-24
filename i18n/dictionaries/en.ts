@@ -76,8 +76,8 @@ const en = {
     instagramEyebrow: "Instagram",
     instagramTitle: "Follow our latest work",
     instagramCta: "Follow on Instagram",
-    ctaTitle: "Planning a new space?",
-    ctaText: "Tell us about your project and we will get back to you within one working day.",
+    ctaTitle: "Want to see more of our work?",
+    ctaText: "We post new projects on Instagram. For any questions, message us on WhatsApp.",
   },
   estimate: {
     eyebrow: "Cost estimate",
@@ -95,6 +95,12 @@ const en = {
     required: "Please fill in the type of space and the area.",
     cta: "Get an estimate",
     call: "Call",
+  },
+  manifesto: {
+    text: "We design calm, timeless interiors for homes, offices and public spaces. Every line, material and light source is thought through, so the space works for the people in it.",
+    city: "Baku",
+    phone: "P.",
+    write: "Write to us",
   },
   portfolio: {
     eyebrow: "Portfolio",
@@ -152,8 +158,8 @@ const en = {
   },
   contact: {
     eyebrow: "Contact",
-    title: "Let's talk about your space",
-    intro: "Fill in the form, message us on WhatsApp or come by the studio. We reply within one working day.",
+    title: "Get in touch",
+    intro: "Message us on WhatsApp or Instagram, or give us a call with any questions about our projects.",
     mapTitle: "Studio location on the map",
     form: {
       name: "Your name",

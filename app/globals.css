@@ -130,6 +130,15 @@
   animation: scroll-cue 2.2s ease-in-out infinite;
 }
 
+/* Statement whose words light up on scroll. */
+.is-scrubbing .scroll-word {
+  color: color-mix(in srgb, var(--color-ink) 22%, transparent);
+  transition: color 0.4s ease;
+}
+.is-scrubbing .scroll-word.is-lit {
+  color: var(--color-ink);
+}
+
 /* Opening intro (first page of a visit). */
 .intro {
   display: none;
