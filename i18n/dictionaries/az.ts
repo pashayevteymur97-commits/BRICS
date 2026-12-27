@@ -5,7 +5,7 @@ const az: Dictionary = {
     homeTitle: "İnteryer Dizayn Bakı | Interior Design",
     homeDescription:
       "Bakıda yaşayış və kommersiya interyer dizaynı, təmir, 3D vizualizasiya və konsultasiyalar. Həyat tərzinizə uyğun, sakit və zamansız məkanlar.",
-    portfolioTitle: "İnteryer Dizayn Layihələri | Portfolio",
+    portfolioTitle: "İnteryer Dizayn Layihələri | Projects",
     portfolioDescription:
       "Studiyamızın seçilmiş yaşayış və kommersiya interyerləri: Bakıda mənzillər, villalar, ofislər və restoran-kafe layihələri.",
     servicesTitle: "İnteryer Dizayn Xidmətləri | Services",
@@ -22,7 +22,7 @@ const az: Dictionary = {
   nav: {
     login: "Giriş",
     home: "Ana səhifə",
-    portfolio: "Portfolio",
+    portfolio: "Layihələr",
     services: "Xidmətlər",
     about: "Haqqımızda",
     contact: "Əlaqə",
@@ -105,7 +105,7 @@ const az: Dictionary = {
     write: "Bizə yazın",
   },
   portfolio: {
-    eyebrow: "Portfolio",
+    eyebrow: "Layihələr",
     title: "Layihələrimiz",
     intro: "Layihələndirdiyimiz və həyata keçirdiyimiz evlər, ofislər və ictimai məkanlardan seçmələr.",
     filterLabel: "Layihələri kateqoriyaya görə süz",

@@ -3,7 +3,7 @@ const en = {
     homeTitle: "Interior Design Baku | İnteryer Dizayn",
     homeDescription:
       "Residential and commercial interior design, renovation, 3D visualisation and consultations in Baku. Calm, timeless spaces designed around the way you live.",
-    portfolioTitle: "Interior Design Projects | Portfolio",
+    portfolioTitle: "Interior Design Projects | Baku",
     portfolioDescription:
       "Selected residential and commercial interiors by our studio: apartments, villas, offices and hospitality projects in Baku.",
     servicesTitle: "Interior Design Services | Baku",
@@ -20,7 +20,7 @@ const en = {
   nav: {
     login: "Login",
     home: "Home",
-    portfolio: "Portfolio",
+    portfolio: "Projects",
     services: "Services",
     about: "About",
     contact: "Contact",
@@ -103,7 +103,7 @@ const en = {
     write: "Write to us",
   },
   portfolio: {
-    eyebrow: "Portfolio",
+    eyebrow: "Projects",
     title: "Our projects",
     intro: "A selection of homes, offices and hospitality interiors we have designed and delivered.",
     filterLabel: "Filter projects by category",

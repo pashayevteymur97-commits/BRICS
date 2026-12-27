@@ -5,7 +5,7 @@ const ru: Dictionary = {
     homeTitle: "Дизайн интерьера в Баку | Interior Design",
     homeDescription:
       "Дизайн жилых и коммерческих интерьеров, ремонт, 3D-визуализация и консультации в Баку. Спокойные, вневременные пространства, созданные под ваш образ жизни.",
-    portfolioTitle: "Проекты дизайна интерьера | Portfolio",
+    portfolioTitle: "Проекты дизайна интерьера | Projects",
     portfolioDescription:
       "Избранные жилые и коммерческие интерьеры студии: квартиры, виллы, офисы и рестораны в Баку.",
     servicesTitle: "Услуги дизайна интерьера | Services",
@@ -22,7 +22,7 @@ const ru: Dictionary = {
   nav: {
     login: "Вход",
     home: "Главная",
-    portfolio: "Портфолио",
+    portfolio: "Проекты",
     services: "Услуги",
     about: "О нас",
     contact: "Контакты",
@@ -105,7 +105,7 @@ const ru: Dictionary = {
     write: "Написать нам",
   },
   portfolio: {
-    eyebrow: "Портфолио",
+    eyebrow: "Проекты",
     title: "Наши проекты",
     intro: "Подборка домов, офисов и общественных интерьеров, которые мы спроектировали и реализовали.",
     filterLabel: "Фильтр проектов по категории",
