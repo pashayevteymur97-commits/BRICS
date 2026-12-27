@@ -119,10 +119,10 @@ export default async function HomePage({ params }: PageProps<"/[lang]">) {
                   href={`/${lang}/portfolio`}
                   className="group flex items-baseline justify-between gap-6 border-b border-ink/10 py-6 transition-colors lg:py-8"
                 >
-                  <span className="text-4xl font-light tracking-[-0.01em] text-ink/80 uppercase transition-all duration-500 group-hover:translate-x-3 group-hover:text-ink sm:text-6xl lg:text-7xl">
+                  <span className="min-w-0 text-[1.7rem] font-light tracking-[-0.01em] break-words text-ink/80 uppercase transition-all duration-500 group-hover:translate-x-3 group-hover:text-ink sm:text-5xl lg:text-7xl">
                     {dict.portfolio.categories[c]}
                   </span>
-                  <span className="flex items-center gap-4 text-sm text-muted">
+                  <span className="flex shrink-0 items-center gap-4 text-sm text-muted">
                     {String(projects.filter((p) => p.category === c).length).padStart(2, "0")}
                     <ArrowRight className="size-5 -translate-x-2 opacity-0 transition-all duration-500 group-hover:translate-x-0 group-hover:opacity-100" />
                   </span>

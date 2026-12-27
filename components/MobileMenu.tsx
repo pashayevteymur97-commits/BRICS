@@ -1,11 +1,10 @@
 "use client";
 
-import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { usePathname } from "next/navigation";
 import { NavLink } from "./NavLink";
 import { LanguageSwitcher } from "./LanguageSwitcher";
-import { CloseIcon, InstagramIcon, MenuIcon, PhoneIcon, UserIcon, WhatsAppIcon } from "./Icons";
+import { CloseIcon, InstagramIcon, MenuIcon, PhoneIcon, WhatsAppIcon } from "./Icons";
 import { instagramUrl, site } from "@/data/site";
 import type { Locale } from "@/i18n/config";
 
@@ -102,10 +101,6 @@ export function MobileMenu({ locale, items, labels, whatsappUrl }: Props) {
                 <WhatsAppIcon className="size-5" />
                 {labels.whatsapp}
               </a>
-              <Link href="/admin" prefetch={false} onClick={() => setOpen(false)} className="btn-outline w-full">
-                <UserIcon className="size-4" />
-                {labels.login}
-              </Link>
             </div>
           </div>
         </div>

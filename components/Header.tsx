@@ -1,5 +1,4 @@
 import Link from "next/link";
-import { UserIcon } from "./Icons";
 import { Logo } from "./Logo";
 import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/get-dictionary";
@@ -48,15 +47,6 @@ export function Header({ locale, dict }: { locale: Locale; dict: Dictionary }) {
               {dict.nav.contact}
             </Link>
             <LanguageSwitcher current={locale} label={dict.nav.language} />
-            <Link
-              href="/admin"
-              prefetch={false}
-              aria-label={dict.nav.login}
-              title={dict.nav.login}
-              className="inline-flex min-h-11 min-w-8 items-center justify-center text-muted transition-colors hover:text-ink"
-            >
-              <UserIcon className="size-4" />
-            </Link>
           </div>
           <MobileMenu
             locale={locale}

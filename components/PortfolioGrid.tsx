@@ -16,7 +16,7 @@ export function PortfolioGrid({ projects, categories, labels }: Props) {
 
   return (
     <div>
-      <div role="group" aria-label={labels.filter} className="-mx-5 flex gap-2 overflow-x-auto px-5 pb-2 sm:mx-0 sm:flex-wrap sm:px-0">
+      <div role="group" aria-label={labels.filter} className="flex flex-wrap gap-2 pb-2">
         {filters.map((f) => (
           <button
             key={f.id}
