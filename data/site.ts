@@ -16,7 +16,7 @@ export const site = {
   phoneDisplay: "+994 55 265 20 00",
   // WhatsApp number: digits only, with country code, no "+" (e.g. 994501234567).
   whatsapp: "994552652000",
-  email: "" as string, // e.g. "info@bricsinterior.com"
+  email: "info@bricsg.com" as string,
   instagram: "bricsinterior", // Instagram handle without "@"
 
   address: {

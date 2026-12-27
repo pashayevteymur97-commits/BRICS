@@ -8,14 +8,13 @@ import { pageMetadata } from "@/lib/seo";
 import { imageProps } from "@/lib/images";
 import { toCard } from "@/lib/project-cards";
 import { categories, featuredProjects, projects } from "@/data/projects";
-import { site, instagramUrl, whatsappUrl } from "@/data/site";
+import { site, instagramUrl } from "@/data/site";
 import { testimonials } from "@/data/testimonials";
 import { SectionHeading } from "@/components/SectionHeading";
 import { ProjectRows } from "@/components/ProjectRows";
 import { Wordmark } from "@/components/Logo";
 import { ScrollWords } from "@/components/ScrollWords";
-import { LiveClock } from "@/components/LiveClock";
-import { ArrowRight, InstagramIcon, WhatsAppIcon } from "@/components/Icons";
+import { ArrowRight, InstagramIcon } from "@/components/Icons";
 
 // Square tiles for the Instagram block. Swap for your latest posts' photos.
 const instagramTiles = ["03", "06", "13", "15", "18", "19"].map(
@@ -210,42 +209,6 @@ export default async function HomePage({ params }: PageProps<"/[lang]">) {
         </div>
       </section>
 
-      {/* Contacts, large type */}
-      <section className="border-t border-ink/10 py-20 lg:py-28">
-        <div className="container-page grid gap-10 lg:grid-cols-12 lg:items-end">
-          <div className="lg:col-span-7" data-reveal>
-            <p className="flex items-baseline gap-5 text-5xl font-light uppercase sm:text-7xl lg:text-8xl">
-              {dict.manifesto.city}
-              <span className="text-base tracking-[0.2em] text-muted sm:text-xl">
-                <LiveClock />
-              </span>
-            </p>
-          </div>
-          <div className="space-y-3 text-sm tracking-[0.12em] uppercase lg:col-span-4 lg:col-start-9" data-reveal>
-            <p>
-              <span className="text-muted">{dict.manifesto.phone} </span>
-              <a href={`tel:${site.phone}`} className="link-underline">
-                {site.phoneDisplay}
-              </a>
-            </p>
-            <p>
-              <span className="text-muted">IG. </span>
-              <a href={instagramUrl} target="_blank" rel="noopener noreferrer" className="link-underline">
-                @{site.instagram}
-              </a>
-            </p>
-            <div className="flex flex-wrap gap-3 pt-5">
-              <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" className="btn-primary">
-                <WhatsAppIcon className="size-5" />
-                {dict.common.whatsapp}
-              </a>
-              <Link href={`/${lang}/contact`} className="btn-outline">
-                {dict.manifesto.write}
-              </Link>
-            </div>
-          </div>
-        </div>
-      </section>
     </>
   );
 }

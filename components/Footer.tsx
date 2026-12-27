@@ -8,7 +8,7 @@ import { InstagramIcon, UserIcon, WhatsAppIcon } from "./Icons";
 export function Footer({ locale, dict }: { locale: Locale; dict: Dictionary }) {
   const year = new Date().getFullYear();
   return (
-    <footer className="mt-24 border-t border-ink/10 bg-sand text-ink/75 lg:mt-32">
+    <footer className="mt-16 border-t border-ink/10 bg-sand text-ink/75 lg:mt-20">
       <div className="container-page grid gap-12 py-16 md:grid-cols-2 lg:grid-cols-4 lg:py-20">
         <div className="lg:col-span-2">
           {/* eslint-disable-next-line @next/next/no-img-element -- small static SVG */}
@@ -49,6 +49,11 @@ export function Footer({ locale, dict }: { locale: Locale; dict: Dictionary }) {
               </p>
             ) : null}
             {site.openingHoursDisplay ? <p>{site.openingHoursDisplay[locale]}</p> : null}
+            <p>
+              <a href={instagramUrl} target="_blank" rel="noopener noreferrer" className="transition-colors hover:text-ink">
+                @{site.instagram}
+              </a>
+            </p>
           </address>
           <div className="mt-6 flex gap-2" aria-label={dict.footer.follow}>
             <a
