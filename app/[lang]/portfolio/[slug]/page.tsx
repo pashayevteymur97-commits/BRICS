@@ -85,26 +85,18 @@ export default async function ProjectPage({ params }: PageProps<"/[lang]/portfol
               <ArrowLeft className="size-4" />
               {t.back}
             </Link>
-            <div className="mt-6 grid gap-8 lg:grid-cols-12 lg:items-end">
-              <div className="lg:col-span-8">
-                <p className="rise text-xs font-medium tracking-[0.3em] text-white/75 uppercase" style={{ "--d": "150ms" } as React.CSSProperties}>
-                  {dict.portfolio.categories[project.category]}
-                  {project.kind ? ` · ${project.kind[lang]}` : ""}
-                </p>
-                <h1
-                  className="rise mt-4 text-5xl leading-[1.1] sm:text-6xl lg:text-8xl"
-                  style={{ "--d": "300ms" } as React.CSSProperties}
-                  lang={project.title.az === project.title.en ? "en" : undefined}
-                >
-                  {project.title[lang]}
-                </h1>
-              </div>
-              <p
-                className="rise text-base leading-relaxed text-white/80 sm:text-lg lg:col-span-4"
-                style={{ "--d": "500ms" } as React.CSSProperties}
-              >
-                {project.summary[lang]}
+            <div className="mt-6">
+              <p className="rise text-xs font-medium tracking-[0.3em] text-white/75 uppercase" style={{ "--d": "150ms" } as React.CSSProperties}>
+                {dict.portfolio.categories[project.category]}
+                {project.kind ? ` · ${project.kind[lang]}` : ""}
               </p>
+              <h1
+                className="rise mt-4 text-5xl leading-[1.1] sm:text-6xl lg:text-8xl"
+                style={{ "--d": "300ms" } as React.CSSProperties}
+                lang={project.title.az === project.title.en ? "en" : undefined}
+              >
+                {project.title[lang]}
+              </h1>
             </div>
           </div>
         </header>

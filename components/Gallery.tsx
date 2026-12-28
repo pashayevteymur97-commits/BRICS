@@ -141,7 +141,6 @@ export function Gallery({ images, labels }: Props) {
                 </>
               ) : null}
             </div>
-            <p className="px-4 pb-4 text-center text-sm text-white/70">{current.alt}</p>
           </div>
         ) : null}
       </dialog>
