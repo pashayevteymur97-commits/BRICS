@@ -17,7 +17,7 @@ import { ScrollWords } from "@/components/ScrollWords";
 import { ArrowRight, InstagramIcon } from "@/components/Icons";
 
 // Square tiles for the Instagram block. Swap for your latest posts' photos.
-const instagramTiles = ["05", "07", "10", "14", "16", "18"].map(
+const instagramTiles = ["05", "10", "07", "14", "03", "15"].map(
   (n) => `/images/projects/qraf-116/${n}.jpg`,
 );
 
