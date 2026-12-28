@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Logo } from "./Logo";
+import { Logo, LogoMark } from "./Logo";
 import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/get-dictionary";
 import { site, whatsappUrl } from "@/data/site";
@@ -23,21 +23,34 @@ export function Header({ locale, dict }: { locale: Locale; dict: Dictionary }) {
   return (
     <header className="sticky top-0 z-40 border-b border-white/10 bg-black/40 backdrop-blur-md">
       <div className="container-page grid h-16 grid-cols-[1fr_auto] items-center gap-6 lg:h-20 lg:grid-cols-[1fr_auto_1fr]">
-        {/* Left: main links (desktop) */}
-        <nav aria-label={dict.nav.primary} className="hidden lg:block">
-          <ul className="flex items-center gap-8 text-xs tracking-[0.18em] uppercase">
-            {items.slice(1, 3).map((item) => (
-              <li key={item.href}>
-                <NavLink href={item.href} className="py-2">
-                  {item.label}
-                </NavLink>
-              </li>
-            ))}
-          </ul>
-        </nav>
+        {/* Left: the bronze "B" mark, then the main links (desktop) */}
+        <div className="hidden items-center gap-10 lg:flex">
+          <Link
+            href={`/${locale}`}
+            className="shrink-0"
+            aria-label={`${site.name}, ${dict.nav.home}`}
+          >
+            <LogoMark className="h-10 w-auto text-bronze" />
+          </Link>
+          <nav aria-label={dict.nav.primary}>
+            <ul className="flex items-center gap-8 text-xs tracking-[0.18em] uppercase">
+              {items.slice(1, 3).map((item) => (
+                <li key={item.href}>
+                  <NavLink href={item.href} className="py-2">
+                    {item.label}
+                  </NavLink>
+                </li>
+              ))}
+            </ul>
+          </nav>
+        </div>
 
         {/* Centre: logo */}
-        <Link href={`/${locale}`} className="shrink-0 justify-self-start lg:justify-self-center" aria-label={`${site.name}, ${dict.nav.home}`}>
+        <Link
+          href={`/${locale}`}
+          className="shrink-0 justify-self-start lg:justify-self-center"
+          aria-label={`${site.name}, ${dict.nav.home}`}
+        >
           <Logo />
         </Link>
 
