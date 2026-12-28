@@ -166,7 +166,6 @@ export default async function ProjectPage({ params }: PageProps<"/[lang]/portfol
             <h2 id="gallery" className="text-4xl">
               {t.gallery}
             </h2>
-            {project.renders ? <p className="text-xs tracking-[0.18em] text-muted uppercase">{t.visualisation}</p> : null}
           </div>
           <div className="mt-8">
             <Gallery
