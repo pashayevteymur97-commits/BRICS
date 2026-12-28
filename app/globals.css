@@ -260,6 +260,22 @@
   animation-delay: var(--d, 0ms);
 }
 
+/* Floor plan: rooms light up when chosen in the list */
+.plan-room {
+  fill: #c4a273;
+  fill-opacity: 0;
+  stroke: #c4a273;
+  stroke-opacity: 0;
+  stroke-width: 1.2;
+  transition:
+    fill-opacity 0.35s ease,
+    stroke-opacity 0.35s ease;
+}
+.plan-room.is-active {
+  fill-opacity: 0.28;
+  stroke-opacity: 0.9;
+}
+
 /* Scroll reveal. Content stays visible if JavaScript is off (no .js class). */
 .js [data-reveal] {
   opacity: 0;

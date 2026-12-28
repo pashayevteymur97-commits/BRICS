@@ -54,6 +54,12 @@ export type Project = {
     /** Nothing was taken down: the animation has three stages (before, new walls, after). */
     noDemolition?: boolean;
     rooms: { name: Localized; areaM2: number }[];
+    /**
+     * Optional outline of each room (SVG path data in the plan's own
+     * coordinates), in the same order as `rooms`. With it, choosing a room in
+     * the list lights that room up on the plan.
+     */
+    roomShapes?: string[];
   };
 };
 
@@ -210,6 +216,20 @@ export const projects: Project[] = [
         { name: { az: "Eyvan", en: "Balcony", ru: "Балкон" }, areaM2: 5 },
         { name: { az: "Eyvan", en: "Balcony", ru: "Балкон" }, areaM2: 2 },
         { name: { az: "Eyvan", en: "Balcony", ru: "Балкон" }, areaM2: 2 },
+      ],
+      roomShapes: [
+        "M392.3 237.7L428.5 237.7L428.5 441.1L560.7 441.1L560.7 476.1L368.8 476.1L368.8 587.3L276.0 587.3L276.0 441.1L392.3 441.1Z",
+        "M446.3 83.9L686.6 83.9L686.6 285.4L446.3 285.4Z",
+        "M446.3 300.0L644.6 300.0L644.6 425.2L446.3 425.2Z",
+        "M560.7 441.1L706.9 441.1L706.9 539.6L560.7 539.6Z",
+        "M447.6 482.4L556.3 482.4L556.3 541.5L447.6 541.5Z",
+        "M288.7 50.2L428.5 50.2L428.5 230.1L288.7 230.1Z",
+        "M287.4 250.4L373.9 250.4L373.9 364.8L287.4 364.8Z",
+        "M392.3 482.4L443.8 482.4L443.8 541.5L392.3 541.5Z",
+        "M287.4 371.2L373.9 371.2L373.9 427.1L287.4 427.1Z",
+        "M662.4 302.6L705.0 302.6L705.0 424.6L662.4 424.6Z",
+        "M724.7 439.8L743.8 439.8L743.8 546.0L724.7 546.0Z",
+        "M527.7 48.3L635.7 48.3L635.7 68.7L527.7 68.7Z",
       ],
     },
   },

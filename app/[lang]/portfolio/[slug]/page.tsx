@@ -10,7 +10,7 @@ import { getProject, projects } from "@/data/projects";
 import { site } from "@/data/site";
 import { Gallery } from "@/components/Gallery";
 import { BeforeAfter } from "@/components/BeforeAfter";
-import { PlanDrawing } from "@/components/PlanDrawing";
+import { PlanSection } from "@/components/PlanSection";
 import { JsonLd } from "@/components/JsonLd";
 import { ArrowLeft, ArrowRight } from "@/components/Icons";
 
@@ -134,30 +134,16 @@ export default async function ProjectPage({ params }: PageProps<"/[lang]/portfol
             <h2 id="plan" className="text-4xl">
               {t.plan}
             </h2>
-            <div className="mt-8 grid gap-10 lg:grid-cols-12 lg:items-start">
-              <div className={project.plan.height > project.plan.width ? "lg:col-span-6" : "lg:col-span-8"}>
-                <PlanDrawing
-                  src={project.plan.src}
-                  alt={project.plan.alt[lang]}
-                  width={project.plan.width}
-                  height={project.plan.height}
-                  stages={project.plan.noDemolition ? t.planStages.filter((_, i) => i !== 1) : t.planStages}
-                />
-              </div>
-              {/* The offset puts the first line level with the top of the outer wall in the drawing. */}
-              <ol
-                className={`text-sm lg:mt-[calc(var(--list-top)+1px)] ${project.plan.height > project.plan.width ? "lg:col-span-5 lg:col-start-8" : "lg:col-span-4"}`}
-                style={{ "--list-top": project.plan.listTop ?? "0%" } as React.CSSProperties}
-              >
-                {project.plan.rooms.map((room, i) => (
-                  <li key={i} className="flex items-baseline gap-4 border-t border-ink/15 py-3">
-                    <span className="w-4 shrink-0 text-bronze">{i + 1}</span>
-                    <span className="grow">{room.name[lang]}</span>
-                    <span className="shrink-0 text-muted">{room.areaM2.toLocaleString(lang)} m²</span>
-                  </li>
-                ))}
-              </ol>
-            </div>
+            <PlanSection
+              src={project.plan.src}
+              alt={project.plan.alt[lang]}
+              width={project.plan.width}
+              height={project.plan.height}
+              stages={project.plan.noDemolition ? t.planStages.filter((_, i) => i !== 1) : t.planStages}
+              rooms={project.plan.rooms.map((room) => ({ name: room.name[lang], area: `${room.areaM2.toLocaleString(lang)} m²` }))}
+              shapes={project.plan.roomShapes}
+              listTop={project.plan.listTop}
+            />
           </section>
         ) : null}
 
