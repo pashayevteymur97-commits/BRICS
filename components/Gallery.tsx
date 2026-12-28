@@ -57,10 +57,12 @@ export function Gallery({ images, labels }: Props) {
   };
 
   const current = index !== null ? images[index] : null;
+  // Only portrait pictures: two large ones in a row instead of three small ones.
+  const allPortrait = images.every((image) => image.height > image.width);
 
   return (
     <>
-      <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3 lg:gap-6">
+      <ul className={`grid gap-4 sm:grid-cols-2 lg:gap-6 ${allPortrait ? "" : "lg:grid-cols-3"}`}>
         {images.map((image, i) => {
           // Landscape photos span the full row; portrait photos sit side by side.
           const wide = image.width > image.height;
@@ -77,7 +79,7 @@ export function Gallery({ images, labels }: Props) {
               <Image
                 {...image}
                 alt={image.alt}
-                sizes={wide ? "(min-width: 1440px) 1340px, 100vw" : "(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"}
+                sizes={wide ? "(min-width: 1440px) 1340px, 100vw" : allPortrait ? "(min-width: 640px) 50vw, 100vw" : "(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"}
                 className="h-full w-full object-cover transition-transform duration-[1.2s] ease-[var(--ease-soft)] group-hover:scale-[1.02]"
               />
               <span className="sr-only">

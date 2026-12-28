@@ -10,6 +10,7 @@ import { getProject, projects } from "@/data/projects";
 import { site } from "@/data/site";
 import { Gallery } from "@/components/Gallery";
 import { BeforeAfter } from "@/components/BeforeAfter";
+import { PlanDrawing } from "@/components/PlanDrawing";
 import { ContactCta } from "@/components/ContactCta";
 import { JsonLd } from "@/components/JsonLd";
 import { ArrowLeft, ArrowRight } from "@/components/Icons";
@@ -137,10 +138,55 @@ export default async function ProjectPage({ params }: PageProps<"/[lang]/portfol
           </section>
         ) : null}
 
+        {project.sketch ? (
+          <section className="container-page mt-20 lg:mt-28" aria-labelledby="sketch">
+            <h2 id="sketch" className="text-4xl">
+              {t.sketchTitle}
+            </h2>
+            <div className="mt-8">
+              <BeforeAfter
+                before={localizedImage(project.sketch.drawing, lang)}
+                after={localizedImage(project.sketch.render, lang)}
+                labels={{ before: t.sketch, after: "3D", slider: t.sketchSlider }}
+              />
+            </div>
+          </section>
+        ) : null}
+
+        {project.plan ? (
+          <section className="container-page mt-20 lg:mt-28" aria-labelledby="plan">
+            <h2 id="plan" className="text-4xl">
+              {t.plan}
+            </h2>
+            <div className="mt-8 grid gap-10 lg:grid-cols-12 lg:items-end">
+              <div className="lg:col-span-8">
+                <PlanDrawing
+                  src={project.plan.src}
+                  alt={project.plan.alt[lang]}
+                  width={project.plan.width}
+                  height={project.plan.height}
+                />
+              </div>
+              <ol className="text-sm lg:col-span-4">
+                {project.plan.rooms.map((room, i) => (
+                  <li key={room.name.en} className="flex items-baseline gap-4 border-t border-ink/15 py-3">
+                    <span className="w-4 shrink-0 text-bronze">{i + 1}</span>
+                    <span className="grow">{room.name[lang]}</span>
+                    <span className="shrink-0 text-muted">{room.areaM2.toLocaleString(lang)} m²</span>
+                  </li>
+                ))}
+              </ol>
+            </div>
+          </section>
+        ) : null}
+
         <section className="container-page mt-20 lg:mt-28" aria-labelledby="gallery">
-          <h2 id="gallery" className="text-4xl">
-            {t.gallery}
-          </h2>
+          <div className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-2">
+            <h2 id="gallery" className="text-4xl">
+              {t.gallery}
+            </h2>
+            {project.renders ? <p className="text-xs tracking-[0.18em] text-muted uppercase">{t.visualisation}</p> : null}
+          </div>
           <div className="mt-8">
             <Gallery
               images={project.images.map((img) => localizedImage(img, lang))}

@@ -132,6 +132,86 @@ export const imageData: Record<string, ImageData> = {
     "height": 2000,
     "blurDataURL": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAAAQAgCdASoMABAAA4BaJYgCdAELgmLzfYAAAP6us1ABOPSbPYGpVCxTf95BxaBk561gdnJ0sV7BbkuQ+qwmA9QzfQyWwHbyfb1iIcY7DCJ1QtQYEugqAAAA"
   },
+  "/images/projects/marble-count/01.jpg": {
+    "width": 2000,
+    "height": 2334,
+    "blurDataURL": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAACwAQCdASoOABAAA4BaJYwCsADaxVN4AO8V2yu93ffRmA1uf+KgdPNXQ3DzAQ/1cgIKoyb3b8D2kbohWAOIGRHGMhGzM8KUqyaAAA=="
+  },
+  "/images/projects/marble-count/02.jpg": {
+    "width": 2000,
+    "height": 2334,
+    "blurDataURL": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAAAQAgCdASoOABAAA4BaJZQCdADcFjJlCLxAANv2dyhuhpqyy43v2JzLCOYVkiwaGOu84s4uTLIIHWWQiPe1ukgQqKBHAES9H0AAAA=="
+  },
+  "/images/projects/marble-count/03.jpg": {
+    "width": 2000,
+    "height": 2334,
+    "blurDataURL": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAAAQAgCdASoOABAAA4BaJYwCdAD0SSvM2sgAAP6zj1DVBvOg6iRWE+A7IA08PWHChEaAt1fHOGG0X1mNZqzs2OrlvJwS8LhgAAA="
+  },
+  "/images/projects/marble-count/04.jpg": {
+    "width": 2000,
+    "height": 2334,
+    "blurDataURL": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADQAQCdASoOABAAA4BaJZQC7ADB5gprOAD+bGdQEQNqJaeXienveZejGQuewb9j47kd8lKGzyADyHNyZYyiZ5wcOro5xtMc3nsmhF3A2+CAAAAA"
+  },
+  "/images/projects/marble-count/05.jpg": {
+    "width": 2000,
+    "height": 2334,
+    "blurDataURL": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAAAQAgCdASoOABAAA4BaJZwAApA7xs8rGUvAAP6HPEvnHnEHQm/plZfsZWCEOnPGQprbp79xOgX05aeZ3LBSpMb++KLBwxqnmR3FAAAA"
+  },
+  "/images/projects/marble-count/06.jpg": {
+    "width": 2000,
+    "height": 2334,
+    "blurDataURL": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAABQAgCdASoOABAAA4BaJZQCw7EfUpDI5KUElgAA/uhQQHVyLquoPyxn0y2yNvvTayFpGRJeM+jwZFQuzTyNunIYoF5jIzxKyMhc9wAA"
+  },
+  "/images/projects/marble-count/07.jpg": {
+    "width": 2000,
+    "height": 2334,
+    "blurDataURL": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAAAQAgCdASoOABAAA4BaJZwCdAC3ZoQM9Vk4AOG2WKsI5jHB7tFv7/YojvVE8wvoTEYInVF/TK7Q1KITiy/mG2RxMvyxnNPfCKMSAAAA"
+  },
+  "/images/projects/marble-count/08.jpg": {
+    "width": 2000,
+    "height": 2334,
+    "blurDataURL": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAACwAQCdASoOABAAA4BaJZwAAm1E8BDgAP6gpw2BRvdD/HRggGcqhzZZ90hp5fgripC2UB2xsD4+aX0AKORyLmJgzlPU0UnFmw8gAA=="
+  },
+  "/images/projects/marble-count/09.jpg": {
+    "width": 2000,
+    "height": 2334,
+    "blurDataURL": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAADQAQCdASoOABAAA4BaJZwAAh6l9JuRiAD+xyskN5QZNnIlBFWmaGaDNDbO2/U+YXGZso/Gv1y85+n01rvywAAA"
+  },
+  "/images/projects/marble-count/10.jpg": {
+    "width": 2000,
+    "height": 2334,
+    "blurDataURL": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAAAQAgCdASoOABAAA4BaJZwAAxORXnX9vyqIAP7iRwT3cMwhalB51/tda7dQL0K6QJR4gtQbGfmiqzQfPKof2U+AA5ugotw2wDwAAA=="
+  },
+  "/images/projects/marble-count/11.jpg": {
+    "width": 1932,
+    "height": 2576,
+    "blurDataURL": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADQAQCdASoMABAAA4BaJQBOgCHYF78nAAD+5gLZIEHGMdW5NlOJT041MP7Q5AYZphex4dgpnkyF5l82QE2shepTrRmz+dsm3eloCpeIoBMsoAAA"
+  },
+  "/images/projects/marble-count/12.jpg": {
+    "width": 1932,
+    "height": 2576,
+    "blurDataURL": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADQAQCdASoMABAAA4BaJQBOgBt9ejC1QAD+5rCBVKQ9UMn/J63Fs0wF8y3bXvXV0vxiGv1LHRJG/k4cgMbfn+ujzVjJv3chiJ1cO9XWerkAAA=="
+  },
+  "/images/projects/marble-count/13.jpg": {
+    "width": 1932,
+    "height": 2576,
+    "blurDataURL": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAAAQAgCdASoMABAAA4BaJYwCdAD0iYs6LJaAAP6xAXGTGU1V95EwCzKnqIM/ypH3vtWsX6oLrSj7VsDPJw6CVPa4grKi4KHd6mjljyaW1fbuwGH1WRnwAA=="
+  },
+  "/images/projects/marble-count/14.jpg": {
+    "width": 1932,
+    "height": 2576,
+    "blurDataURL": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAAAQAgCdASoMABAAA4BaJZQCdADc75rJaGmAAP3bKune3GpsfYq4CCgYbsvWlFGJ7v8gwvXjwCVJRy4NqPdVnY8ugAA="
+  },
+  "/images/projects/marble-count/sketch-render.jpg": {
+    "width": 2000,
+    "height": 1350,
+    "blurDataURL": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAAAwAgCdASoQAAsAA4BaJYwCdAD5PJoWtffBAAD+H1h/JEG8MgzDWQhdODdmzGZqOB4yB/IZLSPonC6Yj00Y6j27vgfn+nAO/jf4Ro+dlkv8YnxhuDAAAA=="
+  },
+  "/images/projects/marble-count/sketch.jpg": {
+    "width": 2000,
+    "height": 1350,
+    "blurDataURL": "data:image/webp;base64,UklGRjoAAABXRUJQVlA4IC4AAAAwAgCdASoQAAsAA4BaJZQCdAERHuPoYvGgAAD+78rJ01q3B6sEaTQE3BDUlQAA"
+  },
   "/images/projects/old-city-apartment/1.jpg": {
     "width": 1600,
     "height": 1100,
