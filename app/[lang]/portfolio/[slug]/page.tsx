@@ -143,7 +143,7 @@ export default async function ProjectPage({ params }: PageProps<"/[lang]/portfol
             <h2 id="plan" className="text-4xl">
               {t.plan}
             </h2>
-            <div className="mt-8 grid gap-10 lg:grid-cols-12 lg:items-end">
+            <div className="mt-8 grid gap-10 lg:grid-cols-12 lg:items-start">
               <div className="lg:col-span-8">
                 <PlanDrawing
                   src={project.plan.src}
@@ -152,7 +152,8 @@ export default async function ProjectPage({ params }: PageProps<"/[lang]/portfol
                   height={project.plan.height}
                 />
               </div>
-              <ol className="text-sm lg:col-span-4">
+              {/* The offset puts the first line level with the top of the outer wall in the drawing. */}
+              <ol className="text-sm lg:col-span-4 lg:mt-[calc(5.8%+1px)]">
                 {project.plan.rooms.map((room, i) => (
                   <li key={room.name.en} className="flex items-baseline gap-4 border-t border-ink/15 py-3">
                     <span className="w-4 shrink-0 text-bronze">{i + 1}</span>
