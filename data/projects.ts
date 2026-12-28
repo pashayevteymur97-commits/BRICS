@@ -192,9 +192,9 @@ export const projects: Project[] = [
       ru: "Современная классика в бежевых тонах.",
     },
     description: {
-      az: "Müasir klassika üslubunda, isti bej tonlarda tərtib olunmuş mənzil. İnteryerdə açıq rəngli mərmər, ağac və latun istifadə olunub, yaşıl detallar vurğu yaradır.",
-      en: "An apartment in a modern classic style and warm beige tones. Pale marble, wood and brass, with accents of green.",
-      ru: "Квартира в стиле современной классики в тёплых бежевых тонах. Светлый мрамор, дерево и латунь, с акцентами зелёного.",
+      az: "Bakıda yerləşən mənzil müasir klassika üslubunda tərtib olunub. Divarlardakı dekorativ haşiyələr və sakit nisbətlər klassikaya istinad edir, hamar fasadlar, gizli işıqlandırma və sadə mebel isə interyerə müasir görünüş verir.\n\nRəng palitrasının əsasını isti bej tonlar, zərif naxışlı mərmər, ağac və latun təşkil edir. Zeytun rəngindən zümrüdə qədər yaşılın çalarları otaqdan otağa keçərək onları bir-birinə bağlayır. Nəticədə hər otağın ümumi ideyanı davam etdirdiyi isti və bütöv bir interyer yaranıb.",
+      en: "An apartment in Baku designed in a modern classic style. Wall mouldings and calm proportions refer to the classic, while smooth cabinet fronts, concealed lighting and simple furniture give the interior a contemporary look.\n\nThe palette is based on warm beige tones, softly veined marble, wood and brass. Shades of green, from olive to emerald, move from room to room and tie them together. The result is a warm, coherent interior in which every room continues the same idea.",
+      ru: "Квартира в Баку, оформленная в стиле современной классики. Молдинги на стенах и спокойные пропорции отсылают к классике, а гладкие фасады, скрытая подсветка и лаконичная мебель придают интерьеру современный вид.\n\nОснову палитры составляют тёплые бежевые тона, мрамор с мягким рисунком, дерево и латунь. Оттенки зелёного, от оливкового до изумрудного, переходят из комнаты в комнату и связывают их между собой. Получился тёплый и цельный интерьер, в котором каждая комната продолжает общую идею.",
     },
     renders: true,
     cover: img("/images/projects/mirvari-151/11.jpg", MIRVARI_ALTS[10]),
