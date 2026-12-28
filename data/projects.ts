@@ -197,8 +197,7 @@ export const projects: Project[] = [
       ru: "Квартира в стиле современной классики в тёплых бежевых тонах. Светлый мрамор, дерево и латунь, с акцентами зелёного.",
     },
     renders: true,
-    cover: img("/images/projects/mirvari-151/29.jpg", MIRVARI_ALTS[28]),
-    coverPosition: "50% 100%",
+    cover: img("/images/projects/mirvari-151/11.jpg", MIRVARI_ALTS[10]),
     images: MIRVARI_ALTS.map((alt, i) => img(`/images/projects/mirvari-151/${String(i + 1).padStart(2, "0")}.jpg`, alt)),
     plan: {
       src: "/images/projects/mirvari-151/plan.svg",
