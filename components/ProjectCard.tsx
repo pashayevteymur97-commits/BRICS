@@ -59,8 +59,8 @@ export function ProjectTile({
           alt={project.image.alt}
           sizes={
             feature
-              ? "(min-width: 820px) 760px, 100vw"
-              : "(min-width: 820px) 370px, (min-width: 640px) 50vw, 100vw"
+              ? "(min-width: 1200px) 1120px, 100vw"
+              : "(min-width: 1200px) 545px, (min-width: 640px) 50vw, 100vw"
           }
           preload={priority}
           className={`w-full object-cover transition-transform duration-[1.2s] ease-[var(--ease-soft)] group-hover:scale-[1.03] ${

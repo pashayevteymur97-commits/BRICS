@@ -35,7 +35,7 @@ export default async function PortfolioPage({
   return (
     <>
       <section className="container-page pt-12 pb-20 lg:pt-20">
-        <div className="mx-auto max-w-[760px]">
+        <div className="mx-auto max-w-[1120px]">
           <SectionHeading as="h1" title={dict.portfolio.title}>
             {used.length > 1 ? <p>{dict.portfolio.intro}</p> : null}
           </SectionHeading>
