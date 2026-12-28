@@ -133,7 +133,7 @@ export const projects: Project[] = [
         { name: { az: "Yataq otağı", en: "Bedroom", ru: "Спальня" }, areaM2: 22.1 },
         { name: { az: "Qarderob", en: "Dressing room", ru: "Гардеробная" }, areaM2: 4.2 },
         { name: { az: "Vanna otağı", en: "Bathroom", ru: "Ванная" }, areaM2: 6.2 },
-        { name: { az: "İkinci yataq otağı", en: "Second bedroom", ru: "Вторая спальня" }, areaM2: 20 },
+        { name: { az: "Uşaq otağı", en: "Children's room", ru: "Детская" }, areaM2: 20 },
         { name: { az: "Camaşırxana", en: "Laundry", ru: "Постирочная" }, areaM2: 3 },
         { name: { az: "Duş otağı", en: "Shower room", ru: "Душевая" }, areaM2: 6 },
       ],
