@@ -75,7 +75,7 @@ export function Gallery({ images, labels }: Props) {
               }}
               type="button"
               onClick={() => show(i)}
-              className={`group block w-full cursor-zoom-in overflow-hidden bg-sand ${allPortrait ? "sm:aspect-[6/7]" : ""}`}
+              className={`photo-dim group block w-full cursor-zoom-in overflow-hidden bg-sand ${allPortrait ? "sm:aspect-[6/7]" : ""}`}
             >
               <Image
                 {...image}

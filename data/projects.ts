@@ -37,7 +37,7 @@ export type Project = {
   title: Localized;
   summary: Localized;
   description: Localized;
-  scope: Localized;
+  scope?: Localized;
   cover: ProjectImage;
   images: ProjectImage[];
   beforeAfter?: { before: ProjectImage; after: ProjectImage };
@@ -49,8 +49,8 @@ export type Project = {
 
 const img = (src: string, alt: Localized): ProjectImage => ({ src, alt });
 
-// One entry per file: /images/projects/verde/01.jpg, 02.jpg, ...
-const VERDE_ALTS: Localized[] = [
+// One entry per file: /images/projects/qraf-116/01.jpg, 02.jpg, ...
+const QRAF_ALTS: Localized[] = [
   { az: "Qonaq otağı, yemək masası və yaşıl mərmər mətbəx", en: "Living room, dining table and green marble kitchen", ru: "Гостиная, обеденный стол и кухня из зелёного мрамора" },
   { az: "Yaşıl divan və abstrakt tablo", en: "Green sofa and an abstract painting", ru: "Зелёный диван и абстрактная картина" },
   { az: "Ağac panelli TV divarı və yaşıl mərmər", en: "Wood-panelled TV wall with green marble", ru: "ТВ-стена с деревянными панелями и зелёным мрамором" },
@@ -94,11 +94,11 @@ const LANDAU_IMAGES: ProjectImage[] = [
   img("/images/projects/landau-library/20.jpg", { az: "Tarix bölməsindən ümumi görünüş", en: "Overview from the history section", ru: "Общий вид из раздела истории" }),
 ];
 
-// Verde and Landau Library are real projects. The other entries are PLACEHOLDER samples:
+// QRAF 116 and Landau Library are real projects. The other entries are PLACEHOLDER samples:
 // replace them with your real work.
 export const projects: Project[] = [
   {
-    slug: "verde",
+    slug: "qraf-116",
     category: "residential",
     featured: true,
     year: 2026,
@@ -108,7 +108,7 @@ export const projects: Project[] = [
       en: "Graf Orlov residence, St Petersburg",
       ru: "Резиденция «Граф Орлов», Санкт-Петербург",
     },
-    title: { az: "Verde", en: "Verde", ru: "Verde" },
+    title: { az: "QRAF 116", en: "QRAF 116", ru: "QRAF 116" },
     summary: {
       az: "Yaşıl mərmərli müasir klassika.",
       en: "Modern classic with green marble.",
@@ -119,12 +119,11 @@ export const projects: Project[] = [
       en: "An apartment in a modern classic style. Green marble, warm wood and brass, wall mouldings and chevron parquet.",
       ru: "Квартира в стиле современной классики. Зелёный мрамор, тёплое дерево и латунь, лепнина на стенах и паркет ёлкой.",
     },
-    scope: { az: "Dizayn layihəsi", en: "Interior design", ru: "Дизайн-проект" },
     renders: true,
-    cover: img("/images/projects/verde/01.jpg", VERDE_ALTS[0]),
-    images: VERDE_ALTS.map((alt, i) => img(`/images/projects/verde/${String(i + 1).padStart(2, "0")}.jpg`, alt)),
+    cover: img("/images/projects/qraf-116/01.jpg", QRAF_ALTS[0]),
+    images: QRAF_ALTS.map((alt, i) => img(`/images/projects/qraf-116/${String(i + 1).padStart(2, "0")}.jpg`, alt)),
     plan: {
-      src: "/images/projects/verde/plan.svg",
+      src: "/images/projects/qraf-116/plan.svg",
       width: 734,
       height: 520,
       alt: { az: "116 m² mənzilin mebel planı", en: "Furniture plan of the 116 m² apartment", ru: "План квартиры 116 м² с мебелью" },

@@ -182,6 +182,106 @@ export const imageData: Record<string, ImageData> = {
     "height": 1100,
     "blurDataURL": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAABQAgCdASoQAAsAA4BaJZwC7AERHhK/N0aIxgAA/uukpGJIgfoa3k5bOBfbR0E0SbyqBb5SyLDnAp08Wz1XEE6AIr8Vr8clAAA="
   },
+  "/images/projects/qraf-116/01.jpg": {
+    "width": 2000,
+    "height": 2334,
+    "blurDataURL": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAACwAQCdASoOABAAA4BaJYwCsADaxVN4AO8V2yu93ffRmA1uf+KgdPNXQ3DzAQ/1cgIKoyb3b8D2kbohWAOIGRHGMhGzM8KUqyaAAA=="
+  },
+  "/images/projects/qraf-116/02.jpg": {
+    "width": 2000,
+    "height": 2334,
+    "blurDataURL": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAAAQAgCdASoOABAAA4BaJZQCdADcFjJlCLxAANv2dyhuhpqyy43v2JzLCOYVkiwaGOu84s4uTLIIHWWQiPe1ukgQqKBHAES9H0AAAA=="
+  },
+  "/images/projects/qraf-116/03.jpg": {
+    "width": 2000,
+    "height": 2334,
+    "blurDataURL": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAAAQAgCdASoOABAAA4BaJYwCdAD0SSvM2sgAAP6zj1DVBvOg6iRWE+A7IA08PWHChEaAt1fHOGG0X1mNZqzs2OrlvJwS8LhgAAA="
+  },
+  "/images/projects/qraf-116/04.jpg": {
+    "width": 2000,
+    "height": 2334,
+    "blurDataURL": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADQAQCdASoOABAAA4BaJZQC7ADB5gprOAD+bGdQEQNqJaeXienveZejGQuewb9j47kd8lKGzyADyHNyZYyiZ5wcOro5xtMc3nsmhF3A2+CAAAAA"
+  },
+  "/images/projects/qraf-116/05.jpg": {
+    "width": 2000,
+    "height": 2334,
+    "blurDataURL": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAAAQAgCdASoOABAAA4BaJZwAApA7xs8rGUvAAP6HPEvnHnEHQm/plZfsZWCEOnPGQprbp79xOgX05aeZ3LBSpMb++KLBwxqnmR3FAAAA"
+  },
+  "/images/projects/qraf-116/06.jpg": {
+    "width": 2000,
+    "height": 2334,
+    "blurDataURL": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAABQAgCdASoOABAAA4BaJZQCw7EfUpDI5KUElgAA/uhQQHVyLquoPyxn0y2yNvvTayFpGRJeM+jwZFQuzTyNunIYoF5jIzxKyMhc9wAA"
+  },
+  "/images/projects/qraf-116/07.jpg": {
+    "width": 2000,
+    "height": 2334,
+    "blurDataURL": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAAAQAgCdASoOABAAA4BaJZwCdAC3ZoQM9Vk4AOG2WKsI5jHB7tFv7/YojvVE8wvoTEYInVF/TK7Q1KITiy/mG2RxMvyxnNPfCKMSAAAA"
+  },
+  "/images/projects/qraf-116/08.jpg": {
+    "width": 2000,
+    "height": 2334,
+    "blurDataURL": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAACwAQCdASoOABAAA4BaJZwAAm1E8BDgAP6gpw2BRvdD/HRggGcqhzZZ90hp5fgripC2UB2xsD4+aX0AKORyLmJgzlPU0UnFmw8gAA=="
+  },
+  "/images/projects/qraf-116/09.jpg": {
+    "width": 2000,
+    "height": 2334,
+    "blurDataURL": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADQAQCdASoOABAAA4BaJZwC7ADRAaRhSAD832C3rpCvr/GMbME/yN7dZVxJ5B4p3YZU5LNgfUeyxZ4jMO50VyZOu39wThDTVHWE8r9Fq044IAAA"
+  },
+  "/images/projects/qraf-116/10.jpg": {
+    "width": 2000,
+    "height": 2334,
+    "blurDataURL": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAADQAQCdASoOABAAA4BaJZwAAh6l9JuRiAD+xyskN5QZNnIlBFWmaGaDNDbO2/U+YXGZso/Gv1y85+n01rvywAAA"
+  },
+  "/images/projects/qraf-116/11.jpg": {
+    "width": 2000,
+    "height": 2334,
+    "blurDataURL": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAAAQAgCdASoOABAAA4BaJZwAAxORXnX9vyqIAP7iRwT3cMwhalB51/tda7dQL0K6QJR4gtQbGfmiqzQfPKof2U+AA5ugotw2wDwAAA=="
+  },
+  "/images/projects/qraf-116/12.jpg": {
+    "width": 2000,
+    "height": 2334,
+    "blurDataURL": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAACwAQCdASoOABAAA4BaJZwAAtwhjrAAAP3h2P3/FHrHSKUibDNYozTF3ugu40TW4m0+5oGKv3ay9Kn6SgSNLw/9QcAAAA=="
+  },
+  "/images/projects/qraf-116/13.jpg": {
+    "width": 2000,
+    "height": 2334,
+    "blurDataURL": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADQAQCdASoOABAAA4BaJZwAAlhAdgeLQAD+J1L5kljLEHZxtUarzjYjm6n1n7/j7DjlaDsHoZ/EWu7LVfn80zrEXwADXxQhn7C/Hh/6tP1IDwAA"
+  },
+  "/images/projects/qraf-116/14.jpg": {
+    "width": 1932,
+    "height": 2576,
+    "blurDataURL": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADQAQCdASoMABAAA4BaJQBOgCHYF78nAAD+5gLZIEHGMdW5NlOJT041MP7Q5AYZphex4dgpnkyF5l82QE2shepTrRmz+dsm3eloCpeIoBMsoAAA"
+  },
+  "/images/projects/qraf-116/15.jpg": {
+    "width": 1932,
+    "height": 2576,
+    "blurDataURL": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADQAQCdASoMABAAA4BaJQBOgBt9ejC1QAD+5rCBVKQ9UMn/J63Fs0wF8y3bXvXV0vxiGv1LHRJG/k4cgMbfn+ujzVjJv3chiJ1cO9XWerkAAA=="
+  },
+  "/images/projects/qraf-116/16.jpg": {
+    "width": 1932,
+    "height": 2576,
+    "blurDataURL": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAAAwAgCdASoMABAAA4BaJQBOgCICnCbNmQ74AAD+7Jw4DKK2y2c/coagbk25Vh9Vf23HRdJkdaWr/kR5J2jhkXt/8VcHxz1VgD8K2uiTpNi0AA=="
+  },
+  "/images/projects/qraf-116/17.jpg": {
+    "width": 1932,
+    "height": 2576,
+    "blurDataURL": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAAAwAgCdASoMABAAA4BaJQBOgCKKb2yN2GbhAAD+3JqeDYcRBaKvHlEfjw7vAaiLVRY84j/9fdZg79lLx6UXdT/EmM7UgvrxU1Z+9FJ2kem1hQ4kc8VQtX6mQAA="
+  },
+  "/images/projects/qraf-116/18.jpg": {
+    "width": 1932,
+    "height": 2576,
+    "blurDataURL": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAAAQAgCdASoMABAAA4BaJYwCdAD0iYs6LJaAAP6xAXGTGU1V95EwCzKnqIM/ypH3vtWsX6oLrSj7VsDPJw6CVPa4grKi4KHd6mjljyaW1fbuwGH1WRnwAA=="
+  },
+  "/images/projects/qraf-116/19.jpg": {
+    "width": 1932,
+    "height": 2576,
+    "blurDataURL": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAAAQAgCdASoMABAAA4BaJZQCdADc75rJaGmAAP3bKune3GpsfYq4CCgYbsvWlFGJ7v8gwvXjwCVJRy4NqPdVnY8ugAA="
+  },
+  "/images/projects/qraf-116/20.jpg": {
+    "width": 1932,
+    "height": 2576,
+    "blurDataURL": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAAAwAgCdASoMABAAA4BaJYwCdAELZQLaY+BxgAD+sh3WdPl3TAJXyrDGD81wuWElFutZWRhbhyQUmH087A+wDJLKYhD8AAAA"
+  },
   "/images/projects/sea-breeze-penthouse/1.jpg": {
     "width": 1600,
     "height": 1100,
@@ -201,106 +301,6 @@ export const imageData: Record<string, ImageData> = {
     "width": 1600,
     "height": 1100,
     "blurDataURL": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAADQAQCdASoQAAsAA4BaJQBdgB4lCGCaAAD+6E4m2+9wqo4M2bQi3TJi/Mcxml41q3UErlYzbFpG8Vs40WFMqRwAAAA="
-  },
-  "/images/projects/verde/01.jpg": {
-    "width": 2000,
-    "height": 2334,
-    "blurDataURL": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAACwAQCdASoOABAAA4BaJYwCsADaxVN4AO8V2yu93ffRmA1uf+KgdPNXQ3DzAQ/1cgIKoyb3b8D2kbohWAOIGRHGMhGzM8KUqyaAAA=="
-  },
-  "/images/projects/verde/02.jpg": {
-    "width": 2000,
-    "height": 2334,
-    "blurDataURL": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAAAQAgCdASoOABAAA4BaJZQCdADcFjJlCLxAANv2dyhuhpqyy43v2JzLCOYVkiwaGOu84s4uTLIIHWWQiPe1ukgQqKBHAES9H0AAAA=="
-  },
-  "/images/projects/verde/03.jpg": {
-    "width": 2000,
-    "height": 2334,
-    "blurDataURL": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAAAQAgCdASoOABAAA4BaJYwCdAD0SSvM2sgAAP6zj1DVBvOg6iRWE+A7IA08PWHChEaAt1fHOGG0X1mNZqzs2OrlvJwS8LhgAAA="
-  },
-  "/images/projects/verde/04.jpg": {
-    "width": 2000,
-    "height": 2334,
-    "blurDataURL": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADQAQCdASoOABAAA4BaJZQC7ADB5gprOAD+bGdQEQNqJaeXienveZejGQuewb9j47kd8lKGzyADyHNyZYyiZ5wcOro5xtMc3nsmhF3A2+CAAAAA"
-  },
-  "/images/projects/verde/05.jpg": {
-    "width": 2000,
-    "height": 2334,
-    "blurDataURL": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAAAQAgCdASoOABAAA4BaJZwAApA7xs8rGUvAAP6HPEvnHnEHQm/plZfsZWCEOnPGQprbp79xOgX05aeZ3LBSpMb++KLBwxqnmR3FAAAA"
-  },
-  "/images/projects/verde/06.jpg": {
-    "width": 2000,
-    "height": 2334,
-    "blurDataURL": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAABQAgCdASoOABAAA4BaJZQCw7EfUpDI5KUElgAA/uhQQHVyLquoPyxn0y2yNvvTayFpGRJeM+jwZFQuzTyNunIYoF5jIzxKyMhc9wAA"
-  },
-  "/images/projects/verde/07.jpg": {
-    "width": 2000,
-    "height": 2334,
-    "blurDataURL": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAAAQAgCdASoOABAAA4BaJZwCdAC3ZoQM9Vk4AOG2WKsI5jHB7tFv7/YojvVE8wvoTEYInVF/TK7Q1KITiy/mG2RxMvyxnNPfCKMSAAAA"
-  },
-  "/images/projects/verde/08.jpg": {
-    "width": 2000,
-    "height": 2334,
-    "blurDataURL": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAACwAQCdASoOABAAA4BaJZwAAm1E8BDgAP6gpw2BRvdD/HRggGcqhzZZ90hp5fgripC2UB2xsD4+aX0AKORyLmJgzlPU0UnFmw8gAA=="
-  },
-  "/images/projects/verde/09.jpg": {
-    "width": 2000,
-    "height": 2334,
-    "blurDataURL": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADQAQCdASoOABAAA4BaJZwC7ADRAaRhSAD832C3rpCvr/GMbME/yN7dZVxJ5B4p3YZU5LNgfUeyxZ4jMO50VyZOu39wThDTVHWE8r9Fq044IAAA"
-  },
-  "/images/projects/verde/10.jpg": {
-    "width": 2000,
-    "height": 2334,
-    "blurDataURL": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAADQAQCdASoOABAAA4BaJZwAAh6l9JuRiAD+xyskN5QZNnIlBFWmaGaDNDbO2/U+YXGZso/Gv1y85+n01rvywAAA"
-  },
-  "/images/projects/verde/11.jpg": {
-    "width": 2000,
-    "height": 2334,
-    "blurDataURL": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAAAQAgCdASoOABAAA4BaJZwAAxORXnX9vyqIAP7iRwT3cMwhalB51/tda7dQL0K6QJR4gtQbGfmiqzQfPKof2U+AA5ugotw2wDwAAA=="
-  },
-  "/images/projects/verde/12.jpg": {
-    "width": 2000,
-    "height": 2334,
-    "blurDataURL": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAACwAQCdASoOABAAA4BaJZwAAtwhjrAAAP3h2P3/FHrHSKUibDNYozTF3ugu40TW4m0+5oGKv3ay9Kn6SgSNLw/9QcAAAA=="
-  },
-  "/images/projects/verde/13.jpg": {
-    "width": 2000,
-    "height": 2334,
-    "blurDataURL": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADQAQCdASoOABAAA4BaJZwAAlhAdgeLQAD+J1L5kljLEHZxtUarzjYjm6n1n7/j7DjlaDsHoZ/EWu7LVfn80zrEXwADXxQhn7C/Hh/6tP1IDwAA"
-  },
-  "/images/projects/verde/14.jpg": {
-    "width": 1932,
-    "height": 2576,
-    "blurDataURL": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADQAQCdASoMABAAA4BaJQBOgCHYF78nAAD+5gLZIEHGMdW5NlOJT041MP7Q5AYZphex4dgpnkyF5l82QE2shepTrRmz+dsm3eloCpeIoBMsoAAA"
-  },
-  "/images/projects/verde/15.jpg": {
-    "width": 1932,
-    "height": 2576,
-    "blurDataURL": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADQAQCdASoMABAAA4BaJQBOgBt9ejC1QAD+5rCBVKQ9UMn/J63Fs0wF8y3bXvXV0vxiGv1LHRJG/k4cgMbfn+ujzVjJv3chiJ1cO9XWerkAAA=="
-  },
-  "/images/projects/verde/16.jpg": {
-    "width": 1932,
-    "height": 2576,
-    "blurDataURL": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAAAwAgCdASoMABAAA4BaJQBOgCICnCbNmQ74AAD+7Jw4DKK2y2c/coagbk25Vh9Vf23HRdJkdaWr/kR5J2jhkXt/8VcHxz1VgD8K2uiTpNi0AA=="
-  },
-  "/images/projects/verde/17.jpg": {
-    "width": 1932,
-    "height": 2576,
-    "blurDataURL": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAAAwAgCdASoMABAAA4BaJQBOgCKKb2yN2GbhAAD+3JqeDYcRBaKvHlEfjw7vAaiLVRY84j/9fdZg79lLx6UXdT/EmM7UgvrxU1Z+9FJ2kem1hQ4kc8VQtX6mQAA="
-  },
-  "/images/projects/verde/18.jpg": {
-    "width": 1932,
-    "height": 2576,
-    "blurDataURL": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAAAQAgCdASoMABAAA4BaJYwCdAD0iYs6LJaAAP6xAXGTGU1V95EwCzKnqIM/ypH3vtWsX6oLrSj7VsDPJw6CVPa4grKi4KHd6mjljyaW1fbuwGH1WRnwAA=="
-  },
-  "/images/projects/verde/19.jpg": {
-    "width": 1932,
-    "height": 2576,
-    "blurDataURL": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAAAQAgCdASoMABAAA4BaJZQCdADc75rJaGmAAP3bKune3GpsfYq4CCgYbsvWlFGJ7v8gwvXjwCVJRy4NqPdVnY8ugAA="
-  },
-  "/images/projects/verde/20.jpg": {
-    "width": 1932,
-    "height": 2576,
-    "blurDataURL": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAAAwAgCdASoMABAAA4BaJYwCdAELZQLaY+BxgAD+sh3WdPl3TAJXyrDGD81wuWElFutZWRhbhyQUmH087A+wDJLKYhD8AAAA"
   },
   "/images/projects/villa-mardakan/1.jpg": {
     "width": 1600,

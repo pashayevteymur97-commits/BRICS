@@ -260,6 +260,29 @@
   transform: scale(1);
 }
 
+/* Photos in overviews are darkened and return to their original look under the cursor.
+   Only with a mouse: on touch screens they always look original. */
+@media (hover: hover) and (pointer: fine) {
+  .photo-dim {
+    position: relative;
+  }
+  .photo-dim::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: #000;
+    opacity: 0.5;
+    pointer-events: none;
+    transition: opacity 0.6s var(--ease-soft);
+  }
+  .photo-dim:hover::after,
+  .photo-dim:focus-visible::after,
+  .group:hover .photo-dim::after,
+  .group:focus-within .photo-dim::after {
+    opacity: 0;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;

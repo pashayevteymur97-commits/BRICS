@@ -41,7 +41,7 @@ export function ProjectCard({
 }: Props) {
   return (
     <article className="group relative">
-      <div className="overflow-hidden bg-sand" data-reveal="image">
+      <div className="photo-dim overflow-hidden bg-sand" data-reveal="image">
         <Image
           {...project.image}
           alt={project.image.alt}
