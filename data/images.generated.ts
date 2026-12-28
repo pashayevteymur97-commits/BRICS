@@ -210,7 +210,7 @@ export const imageData: Record<string, ImageData> = {
   "/images/projects/marble-count/sketch.jpg": {
     "width": 2000,
     "height": 1350,
-    "blurDataURL": "data:image/webp;base64,UklGRjoAAABXRUJQVlA4IC4AAAAwAgCdASoQAAsAA4BaJZQCdAERHuPoYvGgAAD+78rJ01q3B6sEaTQE3BDUlQAA"
+    "blurDataURL": "data:image/webp;base64,UklGRjoAAABXRUJQVlA4IC4AAABQAgCdASoQAAsAA4BaJZQCdAERH0Fn1F/c6AAA/u/KydNacRhDaxnVV48hIAAA"
   },
   "/images/projects/old-city-apartment/1.jpg": {
     "width": 1600,
