@@ -54,19 +54,25 @@ export function ProjectCard({
         />
       </div>
       <div className="mt-5 flex items-start justify-between gap-4">
-        <div>
+        <div className="min-w-0">
           <p className="text-xs tracking-[0.18em] text-muted uppercase">
             {project.categoryLabel}
             {project.year ? ` · ${project.year}` : null}
           </p>
-          {project.caption ? <p className="mt-2 text-sm text-ink/80 first-letter:uppercase">{project.caption}</p> : null}
+          {project.caption ? (
+            <p className="mt-2 truncate text-sm text-ink/80 first-letter:uppercase" title={project.caption}>
+              {project.caption}
+            </p>
+          ) : null}
           <Heading className="mt-2 text-2xl sm:text-3xl" lang={project.titleLang}>
             <Link href={project.href} className="after:absolute after:inset-0">
               {project.title}
               <span className="sr-only">, {linkLabel}</span>
             </Link>
           </Heading>
-          <p className="mt-2 text-sm leading-relaxed text-muted">{project.summary}</p>
+          <p className="mt-2 truncate text-sm leading-relaxed text-muted" title={project.summary}>
+            {project.summary}
+          </p>
         </div>
         <ArrowRight className="mt-8 size-5 shrink-0 text-muted transition-transform duration-300 group-hover:translate-x-1 group-hover:text-ink" />
       </div>
