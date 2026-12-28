@@ -283,9 +283,9 @@ export const projects: Project[] = [
       ru: "Светлая неоклассика с мраморным полом.",
     },
     description: {
-      az: "Müasir neoklassika üslubunda, açıq boz-bej tonlarda tərtib olunmuş mənzil. İnteryerdə naxışlı mərmər döşəmə, tünd ağac və latun istifadə olunub, divarlar dekorativ gəc bəzəklərlə tamamlanıb.",
-      en: "An apartment in a modern neoclassical style and pale greige tones. Patterned marble floors, dark wood and brass, with mouldings on the walls.",
-      ru: "Квартира в стиле современной неоклассики в светлых серо-бежевых тонах. Мраморный пол с узором, тёмное дерево и латунь, лепнина на стенах.",
+      az: "Bakıda yerləşən mənzil müasir neoklassika üslubunda tərtib olunub. Simmetriya, dekorativ gəc bəzəklər və açıq rəngli divarlar interyerin klassik əsasını yaradır, sadə formalı mebel və təmkinli xətlər isə ona müasir görünüş verir.\n\nSakit boz-bej tonlar bütün otaqları birləşdirir. Həndəsi naxışlı mərmər döşəmə, tünd ağac və latun interyerə xarakter verir, yaşıl kafel və terrakota rəngli stullar isə rəng qatır. Nəticədə işıqlı, təntənəli və gündəlik həyat üçün rahat bir məkan yaranıb.",
+      en: "An apartment in Baku designed in a modern neoclassical style. Symmetry, wall mouldings and pale walls form the classic base, while simple furniture and restrained lines keep it contemporary.\n\nCalm greige tones connect all the rooms. A marble floor with a geometric pattern, dark wood and brass give the interior its character, and green tiles and terracotta chairs add colour. The result is a bright, elegant space that is comfortable for everyday life.",
+      ru: "Квартира в Баку, оформленная в стиле современной неоклассики. Симметрия, лепнина и светлые стены создают классическую основу, а мебель простых форм и сдержанные линии делают интерьер современным.\n\nСпокойные серо-бежевые тона объединяют все комнаты. Мраморный пол с геометрическим рисунком, тёмное дерево и латунь придают интерьеру характер, а зелёная плитка и терракотовые стулья добавляют цвет. В результате получилось светлое, торжественное пространство, удобное для повседневной жизни.",
     },
     renders: true,
     cover: img("/images/projects/zirve-171/07.jpg", ZIRVE_ALTS[6]),
