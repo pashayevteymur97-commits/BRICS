@@ -49,6 +49,7 @@ export default async function ProjectPage({ params }: PageProps<"/[lang]/portfol
     ...(project.areaM2 ? [{ label: t.area, value: `${project.areaM2.toLocaleString(lang)} m²` }] : []),
     ...(project.year ? [{ label: t.year, value: String(project.year) }] : []),
     { label: t.category, value: dict.portfolio.categories[project.category] },
+    ...(project.style ? [{ label: t.style, value: project.style[lang] }] : []),
     ...(project.scope ? [{ label: t.services, value: project.scope[lang] }] : []),
   ];
 

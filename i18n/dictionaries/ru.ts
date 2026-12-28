@@ -123,6 +123,7 @@ const ru: Dictionary = {
     area: "Площадь",
     year: "Год",
     category: "Категория",
+    style: "Стиль интерьера",
     type: "Объект",
     services: "Объём работ",
     gallery: "Галерея",

@@ -123,6 +123,7 @@ const az: Dictionary = {
     area: "Sahə",
     year: "İl",
     category: "Kateqoriya",
+    style: "İnteryer üslubu",
     type: "Obyekt",
     services: "İşin həcmi",
     gallery: "Qalereya",

@@ -34,6 +34,8 @@ export type Project = {
   location?: Localized;
   /** Optional building type, e.g. "fərdi yaşayış evi". Shown next to the location. */
   kind?: Localized;
+  /** Interior style, shown last in the list of facts. */
+  style?: Localized;
   title: Localized;
   summary: Localized;
   description: Localized;
@@ -56,6 +58,8 @@ export type Project = {
     rooms: { name: Localized; areaM2: number }[];
   };
 };
+
+const MODERN_CLASSIC: Localized = { az: "Müasir klassika", en: "Modern classic", ru: "Современная классика" };
 
 const img = (src: string, alt: Localized): ProjectImage => ({ src, alt });
 
@@ -169,6 +173,7 @@ export const projects: Project[] = [
   {
     slug: "mirvari-151",
     category: "residential",
+    style: MODERN_CLASSIC,
     featured: true,
     year: 2026,
     areaM2: 151,
@@ -216,6 +221,7 @@ export const projects: Project[] = [
   {
     slug: "qraf-116",
     category: "residential",
+    style: MODERN_CLASSIC,
     featured: true,
     year: 2026,
     areaM2: 116,
@@ -259,6 +265,7 @@ export const projects: Project[] = [
   {
     slug: "zirve-171",
     category: "residential",
+    style: MODERN_CLASSIC,
     featured: true,
     year: 2024,
     areaM2: 171.6,
