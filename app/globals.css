@@ -124,6 +124,35 @@
 .hero-zoom {
   animation: hero-zoom 2.8s var(--ease-soft) both;
 }
+/* Hero slideshow: cross-fade with a slow zoom */
+.hero-slide {
+  opacity: 0;
+  transition: opacity 1.8s var(--ease-soft);
+}
+.hero-slide.is-active {
+  opacity: 1;
+}
+.hero-slide-img {
+  transform: scale(1.04);
+}
+.hero-slide.is-active .hero-slide-img {
+  animation: hero-kenburns 9s linear both;
+}
+@keyframes hero-kenburns {
+  from {
+    transform: scale(1.04);
+  }
+  to {
+    transform: scale(1.14);
+  }
+}
+.hero-caption {
+  animation: rise 1s var(--ease-soft) both;
+}
+.intro-on .hero-slide.is-active .hero-slide-img {
+  animation-delay: 3.9s;
+}
+
 .rise {
   animation: rise 1.3s var(--ease-soft) both;
   animation-delay: var(--d, 0ms);
@@ -284,6 +313,9 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
+  .hero-slide.is-active .hero-slide-img {
+    animation: none;
+  }
   html {
     scroll-behavior: auto;
   }

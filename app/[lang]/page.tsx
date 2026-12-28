@@ -1,13 +1,14 @@
 import Image from "next/image";
+import { HeroSlideshow, type HeroSlide } from "@/components/HeroSlideshow";
 import Link from "next/link";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { hasLocale } from "@/i18n/config";
+import { hasLocale, type Locale } from "@/i18n/config";
 import { getDictionary } from "@/i18n/get-dictionary";
 import { pageMetadata } from "@/lib/seo";
 import { imageProps } from "@/lib/images";
 import { toCard } from "@/lib/project-cards";
-import { categories, featuredProjects, projects } from "@/data/projects";
+import { categories, featuredProjects, getProject, projects } from "@/data/projects";
 import { site, instagramUrl } from "@/data/site";
 import { testimonials } from "@/data/testimonials";
 import { SectionHeading } from "@/components/SectionHeading";
@@ -31,6 +32,22 @@ export async function generateMetadata({ params }: PageProps<"/[lang]">): Promis
   };
 }
 
+const HERO_SLIDES = [
+  { slug: "qraf-116", src: "/images/projects/qraf-116/02.jpg", position: "center 62%" },
+  { slug: "zirve-171", src: "/images/projects/zirve-171/07.jpg" },
+  { slug: "mirvari-151", src: "/images/projects/mirvari-151/29.jpg" },
+  { slug: "qraf-116", src: "/images/projects/qraf-116/10.jpg", position: "center 55%" },
+  { slug: "zirve-171", src: "/images/projects/zirve-171/12.jpg" },
+  { slug: "mirvari-151", src: "/images/projects/mirvari-151/11.jpg" },
+];
+
+function heroSlides(lang: Locale): HeroSlide[] {
+  return HERO_SLIDES.flatMap(({ slug, src, position }) => {
+    const project = getProject(slug);
+    return project ? [{ src, position, title: project.title[lang], href: `/${lang}/portfolio/${slug}` }] : [];
+  });
+}
+
 export default async function HomePage({ params }: PageProps<"/[lang]">) {
   const { lang } = await params;
   if (!hasLocale(lang)) notFound();
@@ -40,17 +57,9 @@ export default async function HomePage({ params }: PageProps<"/[lang]">) {
 
   return (
     <>
-      {/* Hero: centred wordmark over a dimmed image */}
+      {/* Hero: centred wordmark over a slideshow of project renders */}
       <section className="relative -mt-16 flex min-h-[100svh] items-center justify-center overflow-hidden lg:-mt-20">
-        <Image
-          {...imageProps("/images/projects/qraf-116/02.jpg")}
-          alt=""
-          preload
-          fetchPriority="high"
-          sizes="100vw"
-          className="hero-zoom absolute inset-0 h-full w-full object-cover object-[center_62%]"
-        />
-        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(10,10,10,0.55),rgba(10,10,10,0.88))]" aria-hidden />
+        <HeroSlideshow slides={heroSlides(lang)} />
         <div className="container-page relative flex flex-col items-center pt-24 pb-28 text-center text-white">
           <p className="rise text-[0.7rem] font-medium tracking-[0.35em] text-bronze uppercase" style={{ "--d": "300ms" } as React.CSSProperties}>
             {t.heroEyebrow}
