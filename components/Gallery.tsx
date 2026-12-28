@@ -57,30 +57,28 @@ export function Gallery({ images, labels }: Props) {
   };
 
   const current = index !== null ? images[index] : null;
-  // Only portrait pictures: two large ones in a row instead of three small ones,
-  // all cut to one shape so that every row lines up (the full picture opens on click).
-  const allPortrait = images.every((image) => image.height > image.width);
 
   return (
     <>
-      <ul className={`grid gap-4 sm:grid-cols-2 lg:gap-6 ${allPortrait ? "" : "lg:grid-cols-3"}`}>
+      <ul className="grid gap-4 sm:grid-cols-2 lg:gap-6">
         {images.map((image, i) => {
-          // Landscape photos span the full row; portrait photos sit side by side.
+          // Landscape pictures span the full row, portrait ones sit two in a row. Each kind is cut
+          // to one shape so that every row lines up (the full picture opens on click).
           const wide = image.width > image.height;
           return (
-          <li key={image.src} className={wide ? "sm:col-span-2 lg:col-span-3" : ""} data-reveal>
+          <li key={image.src} className={wide ? "sm:col-span-2" : ""} data-reveal>
             <button
               ref={(el) => {
                 triggerRefs.current[i] = el;
               }}
               type="button"
               onClick={() => show(i)}
-              className={`photo-dim group block w-full cursor-zoom-in overflow-hidden bg-sand ${allPortrait ? "sm:aspect-[6/7]" : ""}`}
+              className={`photo-dim group block w-full cursor-zoom-in overflow-hidden bg-sand ${wide ? "sm:aspect-[3/2]" : "sm:aspect-[6/7]"}`}
             >
               <Image
                 {...image}
                 alt={image.alt}
-                sizes={wide ? "(min-width: 1440px) 1340px, 100vw" : allPortrait ? "(min-width: 640px) 50vw, 100vw" : "(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"}
+                sizes={wide ? "(min-width: 1440px) 1340px, 100vw" : "(min-width: 640px) 50vw, 100vw"}
                 className="h-full w-full object-cover transition-transform duration-[1.2s] ease-[var(--ease-soft)] group-hover:scale-[1.02]"
               />
               <span className="sr-only">

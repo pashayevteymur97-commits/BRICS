@@ -54,7 +54,7 @@ export function PlanDrawing({ src, alt, width, height, stages }: Props) {
           <img src={src} alt="" width={width} height={height} className="h-auto w-full" />
         </noscript>
       </div>
-      <ol className={`plan-stages mt-6 grid grid-cols-4 gap-2 sm:gap-4 ${svg ? "" : "invisible"}`}>
+      <ol className={`plan-stages mt-6 grid ${stages.length === 3 ? "grid-cols-3" : "grid-cols-4"} gap-2 sm:gap-4 ${svg ? "" : "invisible"}`}>
         {stages.map((stage, i) => (
           <li key={stage} className={`plan-stage-${i + 1} relative border-t border-ink/20 pt-3 text-[0.7rem] leading-snug sm:text-sm`}>
             <i className="absolute inset-x-0 -top-px h-px origin-left bg-bronze" aria-hidden />
