@@ -58,7 +58,6 @@ export function LanguageSwitcher({ current, label, className = "", align = "righ
         onClick={() => setOpen((v) => !v)}
         className="inline-flex min-h-10 items-center gap-2 px-1 text-xs font-medium tracking-[0.15em] text-ink uppercase transition-colors hover:text-bronze"
       >
-        <Flag locale={current} />
         {codes[current]}
         <svg viewBox="0 0 10 6" className={`size-2.5 transition-transform duration-300 ${open ? "rotate-180" : ""}`} aria-hidden>
           <path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" strokeWidth="1.2" />
