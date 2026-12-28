@@ -126,9 +126,9 @@ export const projects: Project[] = [
     year: 2026,
     areaM2: 151,
     location: {
-      az: "«Mirvari Residence» yaşayış kompleksi, Bakı",
-      en: "Mirvari Residence, Baku",
-      ru: "Жилой комплекс Mirvari Residence, Баку",
+      az: "«Mirvari Park» yaşayış kompleksi, Bakı",
+      en: "Mirvari Park, Baku",
+      ru: "Жилой комплекс Mirvari Park, Баку",
     },
     title: { az: "MIRVARI 151", en: "MIRVARI 151", ru: "MIRVARI 151" },
     summary: {

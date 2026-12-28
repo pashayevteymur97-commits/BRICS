@@ -14,7 +14,7 @@ Approved by the owner on 28 Dec 2026 with QRAF 116. New projects follow it.
 
 - The project name is short and the same in Azerbaijani, English and Russian.
 - Pictures in overviews are darkened and return to their original look under the cursor. On phones they always look original.
-- No recognisable family photos in the pictures (frames on shelves and desks): blur them.
+- Photos in frames on shelves and desks: ask whether they are stock pictures. Blur them if they show the client's family.
 - No visible captions on pictures. Alt texts stay in the code for search engines and screen readers.
 - No sketch section.
 - Renders are labelled "3D visualisation" above the gallery (`renders: true`).
