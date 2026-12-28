@@ -1,7 +1,7 @@
 import type { ReactNode } from "react";
 
 type Props = {
-  eyebrow: string;
+  eyebrow?: string;
   title: string;
   as?: "h1" | "h2";
   children?: ReactNode;
@@ -11,7 +11,7 @@ type Props = {
 export function SectionHeading({ eyebrow, title, as: Tag = "h2", children, className = "" }: Props) {
   return (
     <div className={`max-w-2xl ${className}`} data-reveal>
-      <p className="eyebrow">{eyebrow}</p>
+      {eyebrow ? <p className="eyebrow">{eyebrow}</p> : null}
       <Tag className={`mt-4 ${Tag === "h1" ? "text-[2.1rem] sm:text-6xl lg:text-7xl" : "text-3xl sm:text-5xl"} leading-[1.12] break-words`}>
         {title}
       </Tag>

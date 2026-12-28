@@ -106,7 +106,7 @@ const az: Dictionary = {
   },
   portfolio: {
     eyebrow: "Layihələr",
-    title: "Layihələrimiz",
+    title: "Layihələr",
     intro: "Layihələndirdiyimiz və həyata keçirdiyimiz evlər, ofislər və ictimai məkanlardan seçmələr.",
     filterLabel: "Layihələri kateqoriyaya görə süz",
     all: "Hamısı",

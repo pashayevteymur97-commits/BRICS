@@ -104,7 +104,7 @@ const en = {
   },
   portfolio: {
     eyebrow: "Projects",
-    title: "Our projects",
+    title: "Projects",
     intro: "A selection of homes, offices and hospitality interiors we have designed and delivered.",
     filterLabel: "Filter projects by category",
     all: "All",
