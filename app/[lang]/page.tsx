@@ -83,12 +83,6 @@ export default async function HomePage({ params }: PageProps<"/[lang]">) {
             </a>
           </div>
         </div>
-        <span className="absolute bottom-8 left-6 hidden items-center gap-4 text-[0.65rem] tracking-[0.35em] text-white/70 uppercase lg:left-12 lg:flex" aria-hidden>
-          <span className="relative h-12 w-px overflow-hidden bg-white/25">
-            <span className="scroll-cue absolute inset-0 bg-white" />
-          </span>
-          Scroll
-        </span>
       </section>
 
       {/* Manifesto */}
