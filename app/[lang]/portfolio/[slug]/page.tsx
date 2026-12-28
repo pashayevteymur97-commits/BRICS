@@ -136,7 +136,7 @@ export default async function ProjectPage({ params }: PageProps<"/[lang]/portfol
               {t.plan}
             </h2>
             <div className="mt-8 grid gap-10 lg:grid-cols-12 lg:items-start">
-              <div className="lg:col-span-8">
+              <div className={project.plan.height > project.plan.width ? "lg:col-span-6" : "lg:col-span-8"}>
                 <PlanDrawing
                   src={project.plan.src}
                   alt={project.plan.alt[lang]}
@@ -146,9 +146,12 @@ export default async function ProjectPage({ params }: PageProps<"/[lang]/portfol
                 />
               </div>
               {/* The offset puts the first line level with the top of the outer wall in the drawing. */}
-              <ol className="text-sm lg:col-span-4 lg:mt-[calc(5.8%+1px)]">
+              <ol
+                className={`text-sm lg:mt-[calc(var(--list-top)+1px)] ${project.plan.height > project.plan.width ? "lg:col-span-5 lg:col-start-8" : "lg:col-span-4"}`}
+                style={{ "--list-top": project.plan.listTop ?? "0%" } as React.CSSProperties}
+              >
                 {project.plan.rooms.map((room, i) => (
-                  <li key={room.name.en} className="flex items-baseline gap-4 border-t border-ink/15 py-3">
+                  <li key={i} className="flex items-baseline gap-4 border-t border-ink/15 py-3">
                     <span className="w-4 shrink-0 text-bronze">{i + 1}</span>
                     <span className="grow">{room.name[lang]}</span>
                     <span className="shrink-0 text-muted">{room.areaM2.toLocaleString(lang)} m²</span>

@@ -8,12 +8,13 @@ Approved by the owner on 28 Dec 2026 with QRAF 116. New projects follow it.
 2. Facts: location, area, year, category. No scope of work.
 3. One short description: style and materials, two sentences, no history or slogans.
 4. Plan, animated in a loop: before, demolition, new walls, after. Room list on the right, its first line level with the top of the outer wall.
-5. Gallery: all renders, including similar angles, two in a row, ordered by room.
+5. Gallery ordered by room: portrait pictures two in a row, landscape ones across the full width. Give each room an even number of portrait pictures so that rows stay full. Ask whether to keep similar angles.
 
 ## Rules
 
 - The project name is short and the same in Azerbaijani, English and Russian.
 - Pictures in overviews are darkened and return to their original look under the cursor. On phones they always look original.
+- No recognisable family photos in the pictures (frames on shelves and desks): blur them.
 - No visible captions on pictures. Alt texts stay in the code for search engines and screen readers.
 - No sketch section.
 - Renders are labelled "3D visualisation" above the gallery (`renders: true`).
