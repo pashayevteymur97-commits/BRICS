@@ -33,7 +33,7 @@ export default async function PortfolioPage({ params }: PageProps<"/[lang]/portf
     <>
       <section className="container-page pt-12 pb-20 lg:pt-20">
         <SectionHeading as="h1" eyebrow={dict.portfolio.eyebrow} title={dict.portfolio.title}>
-          <p>{dict.portfolio.intro}</p>
+          {used.length > 1 ? <p>{dict.portfolio.intro}</p> : null}
         </SectionHeading>
         <div className="mt-12 lg:mt-16">
           <PortfolioGrid

@@ -17,8 +17,8 @@ import { ScrollWords } from "@/components/ScrollWords";
 import { ArrowRight, InstagramIcon } from "@/components/Icons";
 
 // Square tiles for the Instagram block. Swap for your latest posts' photos.
-const instagramTiles = ["03", "06", "13", "15", "18", "19"].map(
-  (n) => `/images/projects/landau-library/${n}.jpg`,
+const instagramTiles = ["05", "07", "10", "14", "16", "18"].map(
+  (n) => `/images/projects/qraf-116/${n}.jpg`,
 );
 
 export async function generateMetadata({ params }: PageProps<"/[lang]">): Promise<Metadata> {
@@ -36,13 +36,14 @@ export default async function HomePage({ params }: PageProps<"/[lang]">) {
   if (!hasLocale(lang)) notFound();
   const dict = await getDictionary(lang);
   const t = dict.home;
+  const counts = Object.fromEntries(categories.map((c) => [c, projects.filter((p) => p.category === c).length]));
 
   return (
     <>
       {/* Hero: centred wordmark over a dimmed image */}
       <section className="relative -mt-16 flex min-h-[100svh] items-center justify-center overflow-hidden lg:-mt-20">
         <Image
-          {...imageProps("/images/projects/landau-library/15.jpg")}
+          {...imageProps("/images/projects/qraf-116/02.jpg")}
           alt=""
           preload
           fetchPriority="high"
@@ -122,7 +123,7 @@ export default async function HomePage({ params }: PageProps<"/[lang]">) {
                     {dict.portfolio.categories[c]}
                   </span>
                   <span className="flex shrink-0 items-center gap-4 text-sm text-muted">
-                    {String(projects.filter((p) => p.category === c).length).padStart(2, "0")}
+                    {counts[c] ? String(counts[c]).padStart(2, "0") : null}
                     <ArrowRight className="size-5 -translate-x-2 opacity-0 transition-all duration-500 group-hover:translate-x-0 group-hover:opacity-100" />
                   </span>
                 </Link>

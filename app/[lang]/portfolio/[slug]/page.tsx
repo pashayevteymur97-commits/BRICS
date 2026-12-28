@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import type { Metadata } from "next";
-import { notFound } from "next/navigation";
+import { notFound, redirect } from "next/navigation";
 import { hasLocale, locales } from "@/i18n/config";
 import { getDictionary } from "@/i18n/get-dictionary";
 import { localeUrl, pageMetadata } from "@/lib/seo";
@@ -19,8 +19,6 @@ export function generateStaticParams() {
   return locales.flatMap((lang) => projects.map((p) => ({ lang, slug: p.slug })));
 }
 
-export const dynamicParams = false;
-
 export async function generateMetadata({ params }: PageProps<"/[lang]/portfolio/[slug]">): Promise<Metadata> {
   const { lang, slug } = await params;
   const project = getProject(slug);
@@ -37,7 +35,9 @@ export async function generateMetadata({ params }: PageProps<"/[lang]/portfolio/
 export default async function ProjectPage({ params }: PageProps<"/[lang]/portfolio/[slug]">) {
   const { lang, slug } = await params;
   const project = getProject(slug);
-  if (!hasLocale(lang) || !project) notFound();
+  if (!hasLocale(lang)) notFound();
+  // Old links to projects that are not on the site (any more) lead to the list.
+  if (!project) redirect(`/${lang}/portfolio`);
   const dict = await getDictionary(lang);
   const t = dict.project;
 

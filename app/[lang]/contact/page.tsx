@@ -62,7 +62,7 @@ export default async function ContactPage({ params }: PageProps<"/[lang]/contact
         </div>
         <div className="overflow-hidden lg:col-span-6 lg:col-start-7" data-reveal="image">
           <Image
-            {...imageProps("/images/projects/landau-library/06.jpg")}
+            {...imageProps("/images/projects/qraf-116/07.jpg")}
             alt=""
             sizes="(min-width: 1024px) 50vw, 100vw"
             className="aspect-[4/5] w-full object-cover"
