@@ -271,6 +271,11 @@
     fill-opacity 0.35s ease,
     stroke-opacity 0.35s ease;
 }
+/* Hold the drawing (and its stage labels) on the finished layout while a room is chosen */
+.plan-final *:not(.plan-room) {
+  animation-delay: var(--plan-final) !important;
+  animation-play-state: paused !important;
+}
 .plan-room.is-active {
   fill-opacity: 0.28;
   stroke-opacity: 0.9;

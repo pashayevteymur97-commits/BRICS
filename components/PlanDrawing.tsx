@@ -67,9 +67,18 @@ export function PlanDrawing({
   }, [wanted, src]);
 
   const viewBox = svg?.match(/viewBox="([^"]+)"/)?.[1];
+  // Length of one animation cycle, read from the drawing's own styles. While a
+  // room is chosen the drawing holds on the finished layout (80% into the cycle),
+  // so a room only ever lights up on the final stage.
+  const cycle = Number(svg?.match(/animation:plan-\d+ ([\d.]+)s/)?.[1] ?? 0);
+  const holdFinal = active !== null && cycle > 0;
 
   return (
-    <div ref={ref} className={visible ? undefined : "plan-paused"}>
+    <div
+      ref={ref}
+      className={[visible ? "" : "plan-paused", holdFinal ? "plan-final" : ""].join(" ").trim() || undefined}
+      style={holdFinal ? ({ "--plan-final": `-${(cycle * 0.8).toFixed(2)}s` } as React.CSSProperties) : undefined}
+    >
       <div className="relative" style={{ aspectRatio: `${width} / ${height}` }}>
         <div role="img" aria-label={alt} className="h-full">
           {svg ? (
@@ -112,7 +121,7 @@ export function PlanDrawing({
                 d={d}
                 onPointerEnter={() => onSelect?.(i)}
                 onClick={() => onSelect?.(i)}
-                className={`plan-room cursor-pointer ${active === i ? "is-active" : ""}`}
+                className={`plan-room cursor-pointer ${active === i && holdFinal ? "is-active" : ""}`}
               >
                 {roomLabels?.[i] ? <title>{roomLabels[i]}</title> : null}
               </path>
