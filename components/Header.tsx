@@ -45,14 +45,10 @@ export function Header({ locale, dict }: { locale: Locale; dict: Dictionary }) {
           </nav>
         </div>
 
-        {/* Centre: logo */}
-        <Link
-          href={`/${locale}`}
-          className="shrink-0 justify-self-start lg:justify-self-center"
-          aria-label={`${site.name}, ${dict.nav.home}`}
-        >
+        {/* Centre: logo (not a link; the "B" on the left leads home) */}
+        <span className="shrink-0 justify-self-start lg:justify-self-center" role="img" aria-label={site.name}>
           <Logo />
-        </Link>
+        </span>
 
         {/* Right: language and menu */}
         <div className="flex items-center justify-end gap-5">
