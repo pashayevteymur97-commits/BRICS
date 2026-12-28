@@ -43,16 +43,14 @@ export type Project = {
   beforeAfter?: { before: ProjectImage; after: ProjectImage };
   /** Set to true when the pictures are 3D renders, not photos; the gallery is then labelled so. */
   renders?: boolean;
-  /** Optional slider: a drawing and the same view in 3D, both cropped to the same size. */
-  sketch?: { drawing: ProjectImage; render: ProjectImage };
   /** Optional floor plan: an SVG with room numbers, and the rooms in the same order. */
   plan?: { src: string; width: number; height: number; alt: Localized; rooms: { name: Localized; areaM2: number }[] };
 };
 
 const img = (src: string, alt: Localized): ProjectImage => ({ src, alt });
 
-// One entry per file: /images/projects/marble-count/01.jpg, 02.jpg, ...
-const MARBLE_ALTS: Localized[] = [
+// One entry per file: /images/projects/verde/01.jpg, 02.jpg, ...
+const VERDE_ALTS: Localized[] = [
   { az: "Qonaq otağı, yemək masası və yaşıl mərmər mətbəx", en: "Living room, dining table and green marble kitchen", ru: "Гостиная, обеденный стол и кухня из зелёного мрамора" },
   { az: "Yaşıl divan və abstrakt tablo", en: "Green sofa and an abstract painting", ru: "Зелёный диван и абстрактная картина" },
   { az: "Ağac panelli TV divarı və yaşıl mərmər", en: "Wood-panelled TV wall with green marble", ru: "ТВ-стена с деревянными панелями и зелёным мрамором" },
@@ -61,12 +59,18 @@ const MARBLE_ALTS: Localized[] = [
   { az: "Mətbəx adası və istirahət guşəsi", en: "Kitchen island and a lounge corner", ru: "Кухонный остров и уголок для отдыха" },
   { az: "Şahmat mərmər döşəməli hol", en: "Hall with a chequered marble floor", ru: "Холл с мраморным полом в шахматном порядке" },
   { az: "Giriş qapısı, güzgü və konsol", en: "Entrance door, mirror and console", ru: "Входная дверь, зеркало и консоль" },
+  { az: "Hol: giriş və divar şkafı", en: "Hall with the entrance and built-in wardrobe", ru: "Холл: вход и встроенный шкаф" },
   { az: "Meşə təsvirli divar və yumşaq çarpayı", en: "Bedroom with a woodland mural and upholstered bed", ru: "Спальня с фреской и мягкой кроватью" },
   { az: "Pəncərə tərəfdən yataq otağı", en: "Bedroom seen from the window side", ru: "Спальня со стороны окна" },
+  { az: "Yataq otağından holla baxış", en: "Bedroom looking towards the passage", ru: "Спальня, вид в сторону прохода" },
+  { az: "Yataq otağında TV, rəf və tualet masası", en: "Bedroom TV wall with shelving and a dressing table", ru: "ТВ-стена в спальне, стеллаж и туалетный столик" },
   { az: "Bordo vanna otağı və mərmər əlüzyuyan", en: "Burgundy bathroom with a marble double basin", ru: "Бордовая ванная с мраморной раковиной" },
   { az: "Mavi-boz kafelli vanna və latun duş", en: "Bathtub with blue-grey tiles and a brass shower", ru: "Ванна с серо-голубой плиткой и латунным душем" },
+  { az: "Vanna və mərmər əlüzyuyan", en: "Bathtub and marble basin", ru: "Ванна и мраморная раковина" },
+  { az: "Mərmər əlüzyuyan və bordo şkaf", en: "Marble basin and burgundy cabinet", ru: "Мраморная раковина и бордовый шкаф" },
   { az: "Daş duş otağı, ağac tumba və fiqurlu güzgü", en: "Stone shower room with a wooden vanity and shaped mirror", ru: "Душевая в камне с деревянной тумбой и фигурным зеркалом" },
   { az: "Latun çərçivəli şüşə duş", en: "Glass shower in a brass frame", ru: "Душ за стеклом в латунной раме" },
+  { az: "Duş otağının daş divarları", en: "Stone walls of the shower room", ru: "Каменные стены душевой" },
 ];
 
 const LANDAU_IMAGES: ProjectImage[] = [
@@ -90,11 +94,11 @@ const LANDAU_IMAGES: ProjectImage[] = [
   img("/images/projects/landau-library/20.jpg", { az: "Tarix bölməsindən ümumi görünüş", en: "Overview from the history section", ru: "Общий вид из раздела истории" }),
 ];
 
-// The Marble Count and Landau Library are real projects. The other entries are PLACEHOLDER samples:
+// Verde and Landau Library are real projects. The other entries are PLACEHOLDER samples:
 // replace them with your real work.
 export const projects: Project[] = [
   {
-    slug: "marble-count",
+    slug: "verde",
     category: "residential",
     featured: true,
     year: 2026,
@@ -104,31 +108,23 @@ export const projects: Project[] = [
       en: "Graf Orlov residence, St Petersburg",
       ru: "Резиденция «Граф Орлов», Санкт-Петербург",
     },
-    title: { az: "Mərmər Qraf", en: "The Marble Count", ru: "Мраморный граф" },
+    title: { az: "Verde", en: "Verde", ru: "Verde" },
     summary: {
-      az: "Əsas rolu mərmərin oynadığı Peterburq klassikası.",
-      en: "St Petersburg classicism with marble in the leading role.",
-      ru: "Петербургская классика, где главную роль играет мрамор.",
+      az: "Yaşıl mərmərli müasir klassika.",
+      en: "Modern classic with green marble.",
+      ru: "Современная классика с зелёным мрамором.",
     },
     description: {
-      az: "Peterburqdakı Mərmər saray qraf Orlov üçün tikilirdi. «Qraf Orlov» rezidensiyasındakı bu mənzildə də əsas material mərmərdir: mətbəxdə yaşıl, holdakı şahmat döşəmədə və vannada tünd qırmızı-ağ. Divar bəzəkləri, küknar naxışlı parket və latun onları bir məkanda birləşdirir.",
-      en: "The Marble Palace in St Petersburg was built for Count Orlov. In this apartment at the Graf Orlov residence marble leads again: green in the kitchen, burgundy and white in the chequered hall and the bathroom. Mouldings, chevron parquet and brass tie it all together.",
-      ru: "Мраморный дворец в Петербурге строили для графа Орлова. В этой квартире в резиденции «Граф Орлов» мрамор тоже главный: зелёный на кухне, бордово-белый в шахматном полу холла и в ванной. Лепнина, паркет ёлкой и латунь собирают всё в одно целое.",
+      az: "Müasir klassika üslubunda mənzil. Yaşıl mərmər, isti ağac və latun, divarlarda dekorativ haşiyələr, döşəmədə küknar naxışlı parket.",
+      en: "An apartment in a modern classic style. Green marble, warm wood and brass, wall mouldings and chevron parquet.",
+      ru: "Квартира в стиле современной классики. Зелёный мрамор, тёплое дерево и латунь, лепнина на стенах и паркет ёлкой.",
     },
-    scope: {
-      az: "Dizayn layihəsi, işçi layihə, 3D vizualizasiya",
-      en: "Interior design, working drawings, 3D visualisation",
-      ru: "Дизайн-проект, рабочий проект, 3D-визуализация",
-    },
+    scope: { az: "Dizayn layihəsi", en: "Interior design", ru: "Дизайн-проект" },
     renders: true,
-    sketch: {
-      drawing: img("/images/projects/marble-count/sketch.jpg", { az: "Qonaq otağı və mətbəxin eskizi", en: "Drawing of the living room and kitchen", ru: "Рисунок гостиной и кухни" }),
-      render: img("/images/projects/marble-count/sketch-render.jpg", { az: "Həmin məkanın 3D görüntüsü", en: "The same view in 3D", ru: "Тот же вид в 3D" }),
-    },
-    cover: img("/images/projects/marble-count/01.jpg", MARBLE_ALTS[0]),
-    images: MARBLE_ALTS.map((alt, i) => img(`/images/projects/marble-count/${String(i + 1).padStart(2, "0")}.jpg`, alt)),
+    cover: img("/images/projects/verde/01.jpg", VERDE_ALTS[0]),
+    images: VERDE_ALTS.map((alt, i) => img(`/images/projects/verde/${String(i + 1).padStart(2, "0")}.jpg`, alt)),
     plan: {
-      src: "/images/projects/marble-count/plan.svg",
+      src: "/images/projects/verde/plan.svg",
       width: 734,
       height: 520,
       alt: { az: "116 m² mənzilin mebel planı", en: "Furniture plan of the 116 m² apartment", ru: "План квартиры 116 м² с мебелью" },

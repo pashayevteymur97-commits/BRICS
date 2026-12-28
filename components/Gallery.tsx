@@ -57,7 +57,8 @@ export function Gallery({ images, labels }: Props) {
   };
 
   const current = index !== null ? images[index] : null;
-  // Only portrait pictures: two large ones in a row instead of three small ones.
+  // Only portrait pictures: two large ones in a row instead of three small ones,
+  // all cut to one shape so that every row lines up (the full picture opens on click).
   const allPortrait = images.every((image) => image.height > image.width);
 
   return (
@@ -74,7 +75,7 @@ export function Gallery({ images, labels }: Props) {
               }}
               type="button"
               onClick={() => show(i)}
-              className="group block w-full cursor-zoom-in overflow-hidden bg-sand"
+              className={`group block w-full cursor-zoom-in overflow-hidden bg-sand ${allPortrait ? "sm:aspect-[6/7]" : ""}`}
             >
               <Image
                 {...image}

@@ -138,21 +138,6 @@ export default async function ProjectPage({ params }: PageProps<"/[lang]/portfol
           </section>
         ) : null}
 
-        {project.sketch ? (
-          <section className="container-page mt-20 lg:mt-28" aria-labelledby="sketch">
-            <h2 id="sketch" className="text-4xl">
-              {t.sketchTitle}
-            </h2>
-            <div className="mt-8">
-              <BeforeAfter
-                before={localizedImage(project.sketch.drawing, lang)}
-                after={localizedImage(project.sketch.render, lang)}
-                labels={{ before: t.sketch, after: "3D", slider: t.sketchSlider }}
-              />
-            </div>
-          </section>
-        ) : null}
-
         {project.plan ? (
           <section className="container-page mt-20 lg:mt-28" aria-labelledby="plan">
             <h2 id="plan" className="text-4xl">
