@@ -1,4 +1,3 @@
-import Image from "next/image";
 import { HeroSlideshow, type HeroSlide } from "@/components/HeroSlideshow";
 import Link from "next/link";
 import type { Metadata } from "next";
@@ -6,21 +5,12 @@ import { notFound } from "next/navigation";
 import { hasLocale, type Locale } from "@/i18n/config";
 import { getDictionary } from "@/i18n/get-dictionary";
 import { pageMetadata } from "@/lib/seo";
-import { imageProps } from "@/lib/images";
 import { toCard } from "@/lib/project-cards";
-import { categories, featuredProjects, getProject, projects } from "@/data/projects";
+import { getProject, projects } from "@/data/projects";
 import { site, instagramUrl } from "@/data/site";
-import { testimonials } from "@/data/testimonials";
-import { SectionHeading } from "@/components/SectionHeading";
 import { ProjectRows } from "@/components/ProjectRows";
 import { Wordmark } from "@/components/Logo";
-import { ScrollWords } from "@/components/ScrollWords";
-import { ArrowRight, InstagramIcon } from "@/components/Icons";
-
-// Square tiles for the Instagram block. Swap for your latest posts' photos.
-const instagramTiles = ["05", "10", "07", "14", "03", "15"].map(
-  (n) => `/images/projects/qraf-116/${n}.jpg`,
-);
+import { InstagramIcon } from "@/components/Icons";
 
 export async function generateMetadata({ params }: PageProps<"/[lang]">): Promise<Metadata> {
   const { lang } = await params;
@@ -53,7 +43,6 @@ export default async function HomePage({ params }: PageProps<"/[lang]">) {
   if (!hasLocale(lang)) notFound();
   const dict = await getDictionary(lang);
   const t = dict.home;
-  const counts = Object.fromEntries(categories.map((c) => [c, projects.filter((p) => p.category === c).length]));
 
   return (
     <>
@@ -85,110 +74,12 @@ export default async function HomePage({ params }: PageProps<"/[lang]">) {
         </div>
       </section>
 
-      {/* Manifesto */}
-      <section className="py-24 lg:py-40">
-        <div className="container-page">
-          <ScrollWords
-            text={dict.manifesto.text}
-            className="max-w-6xl text-[1.7rem] leading-[1.2] font-light uppercase sm:text-4xl lg:text-[3.4rem]"
-          />
-        </div>
-      </section>
-
-      {/* Featured projects: full-width bands */}
-      <section className="pb-20 lg:pb-32">
+      {/* All projects: full-width bands */}
+      <section className="pt-20 pb-20 lg:pt-28 lg:pb-32">
         <div className="container-page pb-10 lg:pb-14">
-          <SectionHeading eyebrow={t.featuredEyebrow} title={t.featuredTitle} />
+          <h2 className="text-3xl sm:text-5xl">{dict.nav.portfolio}</h2>
         </div>
-        <ProjectRows projects={featuredProjects.map((p) => toCard(p, lang, dict))} />
-        <div className="container-page mt-12 flex justify-center">
-          <Link href={`/${lang}/portfolio`} className="btn-outline">
-            {dict.common.viewAll}
-            <ArrowRight className="size-4" />
-          </Link>
-        </div>
-      </section>
-
-      {/* Directions: large type list, one line per project category */}
-      <section className="pt-20 lg:pt-32">
-        <div className="container-page">
-          <p className="eyebrow" data-reveal>
-            {t.directionsEyebrow}
-          </p>
-          <ul className="mt-8 border-t border-ink/10">
-            {categories.map((c, i) => (
-              <li key={c} data-reveal style={{ "--reveal-delay": `${i * 90}ms` } as React.CSSProperties}>
-                <Link
-                  href={`/${lang}/portfolio`}
-                  className="group flex items-baseline justify-between gap-6 border-b border-ink/10 py-6 transition-colors lg:py-8"
-                >
-                  <span className="min-w-0 text-[1.7rem] font-light tracking-[-0.01em] break-words text-ink/80 uppercase transition-all duration-500 group-hover:translate-x-3 group-hover:text-ink sm:text-5xl lg:text-7xl">
-                    {dict.portfolio.categories[c]}
-                  </span>
-                  <span className="flex shrink-0 items-center gap-4 text-sm text-muted">
-                    {counts[c] ? String(counts[c]).padStart(2, "0") : null}
-                    <ArrowRight className="size-5 -translate-x-2 opacity-0 transition-all duration-500 group-hover:translate-x-0 group-hover:opacity-100" />
-                  </span>
-                </Link>
-              </li>
-            ))}
-          </ul>
-        </div>
-      </section>
-
-
-      {/* Testimonials: shown once data/testimonials.ts holds real client quotes. */}
-      {testimonials.length ? (
-        <section className="py-20 lg:py-32">
-          <div className="container-page">
-            <SectionHeading eyebrow={t.testimonialsEyebrow} title={t.testimonialsTitle} />
-            <ul className="mt-12 grid gap-10 lg:mt-16 lg:grid-cols-3 lg:gap-12">
-              {testimonials.map((item, i) => (
-                <li key={item.name} data-reveal style={{ "--reveal-delay": `${i * 120}ms` } as React.CSSProperties}>
-                  <figure className="flex h-full flex-col border-t border-ink/15 pt-8">
-                    <blockquote className="flex-1 font-light text-2xl leading-snug italic">“{item.quote[lang]}”</blockquote>
-                    <figcaption className="mt-6 text-sm">
-                      <span className="font-medium">{item.name}</span>
-                      <span className="text-muted"> · {item.project[lang]}</span>
-                    </figcaption>
-                  </figure>
-                </li>
-              ))}
-            </ul>
-          </div>
-        </section>
-      ) : null}
-
-      {/* Instagram */}
-      <section className="py-20 lg:py-32">
-        <div className="container-page">
-          <div className="flex flex-wrap items-end justify-between gap-6">
-            <SectionHeading eyebrow={t.instagramEyebrow} title={t.instagramTitle} />
-            <a href={instagramUrl} target="_blank" rel="noopener noreferrer" className="btn-outline" data-reveal>
-              <InstagramIcon className="size-4" />@{site.instagram}
-            </a>
-          </div>
-          <ul className="mt-12 grid grid-cols-2 gap-1 sm:grid-cols-3 lg:mt-16">
-            {instagramTiles.map((src, i) => (
-              <li key={src} data-reveal="image" style={{ "--reveal-delay": `${(i % 3) * 120}ms` } as React.CSSProperties}>
-                <a
-                  href={instagramUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="group relative block overflow-hidden bg-sand"
-                >
-                  <Image
-                    {...imageProps(src)}
-                    alt=""
-                    sizes="(min-width: 1440px) 450px, (min-width: 640px) 33vw, 50vw"
-                    className="aspect-square w-full object-cover transition-transform duration-[1.2s] ease-[var(--ease-soft)] group-hover:scale-[1.04]"
-                  />
-                  <span className="sr-only">{t.instagramCta}</span>
-                </a>
-              </li>
-            ))}
-          </ul>
-        </div>
+        <ProjectRows projects={projects.map((p) => toCard(p, lang, dict))} />
       </section>
 
     </>

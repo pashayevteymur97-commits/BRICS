@@ -17,7 +17,7 @@ export function ProjectRows({ projects }: { projects: ProjectCardData[] }) {
               {...p.image}
               alt={p.image.alt}
               sizes="100vw"
-              className="absolute inset-0 h-full w-full object-cover opacity-55 transition-[opacity,scale] duration-[1.4s] ease-[var(--ease-soft)] group-hover:scale-[1.04] group-hover:opacity-90"
+              className="absolute inset-0 h-full w-full object-cover opacity-80 transition-[opacity,scale] duration-[1.4s] ease-[var(--ease-soft)] group-hover:scale-[1.04] group-hover:opacity-100"
             />
             <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/85 via-black/20 to-black/10" />
             <div className="container-page absolute inset-x-0 bottom-0 flex flex-col gap-3 pb-8 text-white sm:flex-row sm:items-end sm:justify-between lg:pb-12">
