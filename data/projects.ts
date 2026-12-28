@@ -106,7 +106,7 @@ export const projects: Project[] = [
     location: {
       az: "«Qraf Orlov» rezidensiyası, Sankt-Peterburq",
       en: "Graf Orlov residence, St Petersburg",
-      ru: "Резиденция «Граф Орлов», Санкт-Петербург",
+      ru: "Жилой комплекс «Граф Орлов», Санкт-Петербург",
     },
     title: { az: "QRAF 116", en: "QRAF 116", ru: "QRAF 116" },
     summary: {
