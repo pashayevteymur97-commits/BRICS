@@ -12,7 +12,8 @@ export function navItems(locale: Locale, dict: Dictionary) {
     { href: `/${locale}`, label: dict.nav.home, exact: true },
     { href: `/${locale}/portfolio`, label: dict.nav.portfolio },
     { href: `/${locale}/services`, label: dict.nav.services },
-    { href: `/${locale}/about`, label: dict.nav.about },
+    // "About" is hidden for now; put this line back to show it again.
+    // { href: `/${locale}/about`, label: dict.nav.about },
     { href: `/${locale}/contact`, label: dict.nav.contact },
   ];
 }
@@ -25,7 +26,7 @@ export function Header({ locale, dict }: { locale: Locale; dict: Dictionary }) {
         {/* Left: main links (desktop) */}
         <nav aria-label={dict.nav.primary} className="hidden lg:block">
           <ul className="flex items-center gap-8 text-xs tracking-[0.18em] uppercase">
-            {items.slice(1, 4).map((item) => (
+            {items.slice(1, 3).map((item) => (
               <li key={item.href}>
                 <NavLink href={item.href} className="py-2">
                   {item.label}
@@ -40,12 +41,9 @@ export function Header({ locale, dict }: { locale: Locale; dict: Dictionary }) {
           <Logo />
         </Link>
 
-        {/* Right: contact, language, login, menu */}
+        {/* Right: language and menu */}
         <div className="flex items-center justify-end gap-5">
           <div className="hidden items-center gap-5 lg:flex">
-            <Link href={`/${locale}/contact`} className="btn min-h-10 bg-bronze px-5 text-black hover:bg-white">
-              {dict.nav.contact}
-            </Link>
             <LanguageSwitcher current={locale} label={dict.nav.language} />
           </div>
           <MobileMenu

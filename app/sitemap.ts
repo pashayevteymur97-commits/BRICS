@@ -4,7 +4,7 @@ import { projects } from "@/data/projects";
 import { languageAlternates, localeUrl } from "@/lib/seo";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const pages = ["", "/portfolio", "/services", "/about", "/contact", ...projects.map((p) => `/portfolio/${p.slug}`)];
+  const pages = ["", "/portfolio", "/services", "/contact", ...projects.map((p) => `/portfolio/${p.slug}`)];
 
   return pages.flatMap((path) =>
     locales.map((locale) => ({

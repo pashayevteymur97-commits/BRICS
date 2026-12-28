@@ -136,28 +136,6 @@ export default async function HomePage({ params }: PageProps<"/[lang]">) {
         </div>
       </section>
 
-      {/* About */}
-      <section className="bg-sand py-20 lg:py-32">
-        <div className="container-page grid gap-12 lg:grid-cols-12 lg:items-center">
-          <div className="lg:col-span-6">
-            <SectionHeading eyebrow={t.aboutEyebrow} title={t.aboutTitle}>
-              <p>{t.aboutText}</p>
-            </SectionHeading>
-            <Link href={`/${lang}/about`} className="link-underline mt-10 inline-flex items-center gap-2 text-sm">
-              {dict.common.learnMore}
-              <ArrowRight className="size-4" />
-            </Link>
-          </div>
-          <div className="overflow-hidden lg:col-span-5 lg:col-start-8" data-reveal="image">
-            <Image
-              {...imageProps("/images/about.jpg")}
-              alt=""
-              sizes="(min-width: 1024px) 40vw, 100vw"
-              className="aspect-[4/5] w-full object-cover"
-            />
-          </div>
-        </div>
-      </section>
 
       {/* Testimonials: shown once data/testimonials.ts holds real client quotes. */}
       {testimonials.length ? (

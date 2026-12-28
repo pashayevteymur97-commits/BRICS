@@ -11,7 +11,6 @@ import { site } from "@/data/site";
 import { Gallery } from "@/components/Gallery";
 import { BeforeAfter } from "@/components/BeforeAfter";
 import { PlanDrawing } from "@/components/PlanDrawing";
-import { ContactCta } from "@/components/ContactCta";
 import { JsonLd } from "@/components/JsonLd";
 import { ArrowLeft, ArrowRight } from "@/components/Icons";
 
@@ -196,9 +195,6 @@ export default async function ProjectPage({ params }: PageProps<"/[lang]/portfol
         ) : null}
       </article>
 
-      <div className="mt-20 lg:mt-28">
-        <ContactCta locale={lang} dict={dict} title={t.ctaTitle} />
-      </div>
       <JsonLd data={breadcrumbs} />
     </>
   );

@@ -5,7 +5,6 @@ import { getDictionary } from "@/i18n/get-dictionary";
 import { pageMetadata } from "@/lib/seo";
 import { services } from "@/data/services";
 import { SectionHeading } from "@/components/SectionHeading";
-import { ContactCta } from "@/components/ContactCta";
 
 export async function generateMetadata({ params }: PageProps<"/[lang]/services">): Promise<Metadata> {
   const { lang } = await params;
@@ -56,7 +55,6 @@ export default async function ServicesPage({ params }: PageProps<"/[lang]/servic
           ))}
         </ol>
       </section>
-      <ContactCta locale={lang} dict={dict} />
     </>
   );
 }

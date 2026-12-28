@@ -1,13 +1,12 @@
 import Image from "next/image";
 import type { Metadata } from "next";
-import { notFound } from "next/navigation";
+import { notFound, redirect } from "next/navigation";
 import { hasLocale } from "@/i18n/config";
 import { getDictionary } from "@/i18n/get-dictionary";
 import { pageMetadata } from "@/lib/seo";
 import { imageProps } from "@/lib/images";
 import { team } from "@/data/team";
 import { SectionHeading } from "@/components/SectionHeading";
-import { ContactCta } from "@/components/ContactCta";
 
 export async function generateMetadata({ params }: PageProps<"/[lang]/about">): Promise<Metadata> {
   const { lang } = await params;
@@ -16,9 +15,14 @@ export async function generateMetadata({ params }: PageProps<"/[lang]/about">): 
   return pageMetadata({ locale: lang, path: "/about", title: dict.meta.aboutTitle, description: dict.meta.aboutDescription });
 }
 
+// The "About" section is hidden for now: the page sends visitors to the home
+// page. Set this to true to show it again (and restore its menu and sitemap lines).
+const ABOUT_ENABLED = false as boolean;
+
 export default async function AboutPage({ params }: PageProps<"/[lang]/about">) {
   const { lang } = await params;
   if (!hasLocale(lang)) notFound();
+  if (!ABOUT_ENABLED) redirect(`/${lang}`);
   const dict = await getDictionary(lang);
   const t = dict.about;
 
@@ -78,9 +82,6 @@ export default async function AboutPage({ params }: PageProps<"/[lang]/about">) 
         </section>
       ) : null}
 
-      <div className="mt-20 lg:mt-28">
-        <ContactCta locale={lang} dict={dict} />
-      </div>
     </>
   );
 }
