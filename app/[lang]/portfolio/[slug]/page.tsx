@@ -113,7 +113,7 @@ export default async function ProjectPage({ params }: PageProps<"/[lang]/portfol
           </dl>
           <div className="lg:col-span-7 lg:col-start-6">
             {paragraphs.length > 1 ? (
-              <div className="space-y-5 font-light text-lg leading-relaxed sm:text-xl">
+              <div className="space-y-4 text-base leading-relaxed">
                 {paragraphs.map((text) => (
                   <p key={text}>{text}</p>
                 ))}

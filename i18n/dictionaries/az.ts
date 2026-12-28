@@ -68,7 +68,7 @@ const az: Dictionary = {
     processTitle: "İdeyadan açarların təhvilinə qədər aydın proses",
     process: [
       { title: "Konsultasiya", text: "Obyektdə və ya studiyada görüşür, ehtiyaclarınızı, büdcəni və müddəti müzakirə edirik." },
-      { title: "Konsepsiya", text: "Planlaşdırma variantları, mud-bord və istiqaməti müəyyən edən material palitrası." },
+      { title: "Konsepsiya", text: "Planlaşdırma variantları, mudbord və istiqaməti müəyyən edən material palitrası." },
       { title: "3D və layihə sənədləri", text: "Fotoreal vizualizasiyalar və ustaların işləyəcəyi tam çertyoj dəsti." },
       { title: "Həyata keçirmə", text: "Mebel və materialları seçir, işlərə nəzarət edir və məkanı yaşamağa hazır vəziyyətə gətiririk." },
     ],
@@ -99,7 +99,7 @@ const az: Dictionary = {
     call: "Zəng et",
   },
   manifesto: {
-    text: "Evlər, ofislər və ictimai məkanlar üçün sakit, zamansız interyerlər yaradırıq. Hər xətt, material və işıq mənbəyi düşünülür ki, məkan orada yaşayan insanlar üçün işləsin.",
+    text: "Evlər, ofislər və ictimai məkanlar üçün sakit, zamansız interyerlər yaradırıq. Hər xətt, material və işıq mənbəyi məkandan istifadə edən insanların rahatlığı üçün düşünülür.",
     city: "Bakı",
     phone: "T.",
     write: "Bizə yazın",
@@ -146,18 +146,18 @@ const az: Dictionary = {
     eyebrow: "Xidmətlər",
     title: "Sizə necə kömək edə bilərik",
     intro:
-      "Yeni mənzili əşyalandırırsınızsa da, ofisi yenidən qurursunuzsa da, tam dövrü və ya yalnız ehtiyacınız olan mərhələni təklif edirik.",
+      "İstər yeni mənzil, istər ofis layihəsi olsun, işlərin tam dövrünü və ya yalnız ehtiyacınız olan mərhələni təklif edirik.",
     includes: "Daxildir",
   },
   about: {
     eyebrow: "Haqqımızda",
     title: "Dinləməyə əsaslanan studiya",
     intro:
-      "Yaxşı interyer görünməzdən əvvəl hiss olunur. İşlərimiz sakit, materiallara qarşı dürüst və onlardan istifadə edən insanlar üçün qurulub.",
+      "Yaxşı interyer görünməzdən əvvəl hiss olunur. İşlərimiz sakit üslubu, təbii materialları və insanların rahatlığına yönəlmiş həlləri ilə seçilir.",
     valuesTitle: "Dəyərlərimiz",
     values: [
       { title: "Dəb yox, zamansızlıq", text: "Təbii materiallar, düşünülmüş nisbətlər və uzunömürlü əşyalar." },
-      { title: "Aydınlıq", text: "Şəffaf büdcə, dəqiq mərhələlər və bütün proses boyu bir əlaqə şəxsi." },
+      { title: "Aydınlıq", text: "Şəffaf büdcə, dəqiq mərhələlər və bütün proses boyu bir məsul şəxs." },
       { title: "Ustalıq", text: "Etibarlı yerli ustalar, dülgərlər və inşaatçılarla sıx əməkdaşlıq." },
     ],
     teamTitle: "Komanda",
