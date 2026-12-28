@@ -127,7 +127,7 @@ const az: Dictionary = {
     services: "İşin həcmi",
     gallery: "Qalereya",
     plan: "Plan",
-    planStages: ["Əvvəl", "Söküntü", "Yeni divarlar", "Sonra"],
+    planStages: ["Mövcud", "Demontaj", "Montaj", "Final"],
     visualisation: "3D vizualizasiya",
     beforeAfter: "Əvvəl və sonra",
     before: "Əvvəl",
