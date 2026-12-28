@@ -21,5 +21,6 @@ export function toCard(project: Project, locale: Locale, dict: Dictionary): Proj
     caption: [project.location?.[locale], project.kind?.[locale]].filter(Boolean).join(", ") || undefined,
     year: project.year,
     image: localizedImage(project.cover, locale),
+    imagePosition: project.coverPosition,
   };
 }

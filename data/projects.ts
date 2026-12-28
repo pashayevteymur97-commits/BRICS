@@ -42,6 +42,8 @@ export type Project = {
   description: Localized;
   scope?: Localized;
   cover: ProjectImage;
+  /** Which part of the cover stays in view when it is cropped (CSS object-position), e.g. "50% 100%" for the bottom. */
+  coverPosition?: string;
   images: ProjectImage[];
   beforeAfter?: { before: ProjectImage; after: ProjectImage };
   /** Set to true when the pictures are 3D renders, not photos; the gallery is then labelled so. */
@@ -196,6 +198,7 @@ export const projects: Project[] = [
     },
     renders: true,
     cover: img("/images/projects/mirvari-151/29.jpg", MIRVARI_ALTS[28]),
+    coverPosition: "50% 100%",
     images: MIRVARI_ALTS.map((alt, i) => img(`/images/projects/mirvari-151/${String(i + 1).padStart(2, "0")}.jpg`, alt)),
     plan: {
       src: "/images/projects/mirvari-151/plan.svg",

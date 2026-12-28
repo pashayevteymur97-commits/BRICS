@@ -13,6 +13,8 @@ export type ProjectCardData = {
   caption?: string;
   category: string;
   year?: number;
+  /** CSS object-position for the cover when it is cropped. */
+  imagePosition?: string;
   image: {
     src: string;
     alt: string;
@@ -57,6 +59,7 @@ export function ProjectTile({
         <Image
           {...project.image}
           alt={project.image.alt}
+          style={project.imagePosition ? { objectPosition: project.imagePosition } : undefined}
           sizes={
             feature
               ? "(min-width: 1200px) 1120px, 100vw"
@@ -100,6 +103,7 @@ export function ProjectCard({
         <Image
           {...project.image}
           alt={project.image.alt}
+          style={project.imagePosition ? { objectPosition: project.imagePosition } : undefined}
           sizes={
             sizes ??
             (wide

@@ -16,6 +16,7 @@ export function ProjectRows({ projects }: { projects: ProjectCardData[] }) {
             <Image
               {...p.image}
               alt={p.image.alt}
+              style={p.imagePosition ? { objectPosition: p.imagePosition } : undefined}
               sizes="100vw"
               className="absolute inset-0 h-full w-full object-cover opacity-80 transition-[opacity,scale] duration-[1.4s] ease-[var(--ease-soft)] group-hover:scale-[1.04] group-hover:opacity-100"
             />
