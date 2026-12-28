@@ -125,6 +125,7 @@ const en = {
     services: "Scope",
     gallery: "Gallery",
     plan: "Floor plan",
+    planStages: ["Before", "Demolition", "New walls", "After"],
     visualisation: "3D visualisation",
     beforeAfter: "Before & after",
     before: "Before",

@@ -127,6 +127,7 @@ const ru: Dictionary = {
     services: "Объём работ",
     gallery: "Галерея",
     plan: "План",
+    planStages: ["До", "Демонтаж", "Новые стены", "После"],
     visualisation: "3D-визуализация",
     beforeAfter: "До и после",
     before: "До",

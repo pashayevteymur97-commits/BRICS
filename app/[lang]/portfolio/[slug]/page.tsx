@@ -142,6 +142,7 @@ export default async function ProjectPage({ params }: PageProps<"/[lang]/portfol
                   alt={project.plan.alt[lang]}
                   width={project.plan.width}
                   height={project.plan.height}
+                  stages={t.planStages}
                 />
               </div>
               {/* The offset puts the first line level with the top of the outer wall in the drawing. */}
