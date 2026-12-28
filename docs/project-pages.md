@@ -18,6 +18,7 @@ Approved by the owner on 28 Dec 2026 with QRAF 116. New projects follow it.
 - No visible captions on pictures. Alt texts stay in the code for search engines and screen readers.
 - No sketch section.
 - Renders are labelled "3D visualisation" above the gallery (`renders: true`).
+- All balconies share one line and one number in the room list and on the plan.
 - Never publish the client's name, the exact address, staff names or dimensions from the drawings.
 - Show a preview first. Merge into `main` only after the owner approves.
 
