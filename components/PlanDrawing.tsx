@@ -5,7 +5,7 @@ import { useEffect, useRef, useState } from "react";
 type Props = { src: string; alt: string; width: number; height: number };
 
 /**
- * A floor plan that draws itself line by line. The animation lives inside the
+ * A floor plan that draws itself line by line, over and over. The animation lives inside the
  * SVG and starts when the picture loads, so it is only added once in view.
  */
 export function PlanDrawing({ src, alt, width, height }: Props) {
