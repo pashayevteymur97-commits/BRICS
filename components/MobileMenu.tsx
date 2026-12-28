@@ -59,7 +59,7 @@ export function MobileMenu({ locale, items, labels, whatsappUrl }: Props) {
       >
         <div className="container-page flex h-full flex-col pb-8">
           <div className="flex h-16 items-center justify-between lg:h-20">
-            <LanguageSwitcher current={locale} label={labels.language} />
+            <LanguageSwitcher current={locale} label={labels.language} align="left" />
             <button
               type="button"
               onClick={() => setOpen(false)}
