@@ -1,4 +1,5 @@
 import { HeroSlideshow, type HeroSlide } from "@/components/HeroSlideshow";
+import { ScrollWords } from "@/components/ScrollWords";
 import Link from "next/link";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
@@ -71,6 +72,16 @@ export default async function HomePage({ params }: PageProps<"/[lang]">) {
               Instagram
             </a>
           </div>
+        </div>
+      </section>
+
+      {/* Manifesto: the words light up one by one as you scroll */}
+      <section className="py-24 lg:py-40">
+        <div className="container-page">
+          <ScrollWords
+            text={dict.manifesto.text}
+            className="max-w-6xl text-[1.7rem] leading-[1.2] font-light uppercase sm:text-4xl lg:text-[3.4rem]"
+          />
         </div>
       </section>
 
