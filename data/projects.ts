@@ -44,7 +44,17 @@ export type Project = {
   /** Set to true when the pictures are 3D renders, not photos; the gallery is then labelled so. */
   renders?: boolean;
   /** Optional floor plan: an SVG with room numbers, and the rooms in the same order. */
-  plan?: { src: string; width: number; height: number; alt: Localized; rooms: { name: Localized; areaM2: number }[] };
+  plan?: {
+    src: string;
+    width: number;
+    height: number;
+    alt: Localized;
+    /** Puts the first line of the room list level with the top of the outer wall, as a share of the list width. */
+    listTop?: string;
+    /** Nothing was taken down: the animation has three stages (before, new walls, after). */
+    noDemolition?: boolean;
+    rooms: { name: Localized; areaM2: number }[];
+  };
 };
 
 const img = (src: string, alt: Localized): ProjectImage => ({ src, alt });
