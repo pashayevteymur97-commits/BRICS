@@ -111,16 +111,13 @@ export default async function ProjectPage({ params }: PageProps<"/[lang]/portfol
               </div>
             ))}
           </dl>
-          <div className="lg:col-span-7 lg:col-start-6">
-            {paragraphs.length > 1 ? (
-              <div className="space-y-4 text-base leading-relaxed">
-                {paragraphs.map((text) => (
-                  <p key={text}>{text}</p>
-                ))}
-              </div>
-            ) : (
-              <p className="font-light text-2xl leading-snug sm:text-3xl">{project.description[lang]}</p>
-            )}
+          <div className="lg:col-span-7 lg:col-start-6 lg:border-t lg:border-transparent lg:pt-6">
+            <h2 className="mb-1 font-sans text-xs font-normal tracking-[0.18em] text-muted uppercase">{t.description}</h2>
+            <div className="space-y-4 text-base leading-relaxed">
+              {paragraphs.map((text) => (
+                <p key={text}>{text}</p>
+              ))}
+            </div>
           </div>
         </section>
 

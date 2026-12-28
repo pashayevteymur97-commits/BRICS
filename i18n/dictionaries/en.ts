@@ -122,6 +122,7 @@ const en = {
     year: "Year",
     category: "Category",
     style: "Interior style",
+    description: "Description",
     type: "Type",
     services: "Scope",
     gallery: "Gallery",

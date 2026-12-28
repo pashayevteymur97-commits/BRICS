@@ -124,6 +124,7 @@ const ru: Dictionary = {
     year: "Год",
     category: "Категория",
     style: "Стиль интерьера",
+    description: "Описание",
     type: "Объект",
     services: "Объём работ",
     gallery: "Галерея",

@@ -124,6 +124,7 @@ const az: Dictionary = {
     year: "İl",
     category: "Kateqoriya",
     style: "İnteryer üslubu",
+    description: "Təsvir",
     type: "Obyekt",
     services: "İşin həcmi",
     gallery: "Qalereya",
