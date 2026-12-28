@@ -51,8 +51,8 @@ export function Wordmark({ className, letterClassName }: { className?: string; l
  */
 export function Logo() {
   return (
-    <span className="flex items-center gap-3 lg:gap-4">
-      <LogoMark className="h-9 w-auto shrink-0 text-bronze lg:h-11" />
+    // Header logo: the BRICS wordmark alone (the bronze "B" mark is left out here).
+    <span className="flex items-center">
       <Wordmark className="h-5 w-auto lg:h-[1.6rem]" />
     </span>
   );
