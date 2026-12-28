@@ -43,6 +43,7 @@ export default async function ProjectPage({ params }: PageProps<"/[lang]/portfol
   const index = projects.findIndex((p) => p.slug === slug);
   const next = projects[(index + 1) % projects.length];
 
+  const paragraphs = project.description[lang].split("\n\n");
   const facts: { label: string; value: string }[] = [
     ...(project.location ? [{ label: t.location, value: project.location[lang] }] : []),
     ...(project.kind ? [{ label: t.type, value: project.kind[lang] }] : []),
@@ -111,7 +112,15 @@ export default async function ProjectPage({ params }: PageProps<"/[lang]/portfol
             ))}
           </dl>
           <div className="lg:col-span-7 lg:col-start-6">
-            <p className="font-light text-2xl leading-snug sm:text-3xl">{project.description[lang]}</p>
+            {paragraphs.length > 1 ? (
+              <div className="space-y-5 font-light text-lg leading-relaxed sm:text-xl">
+                {paragraphs.map((text) => (
+                  <p key={text}>{text}</p>
+                ))}
+              </div>
+            ) : (
+              <p className="font-light text-2xl leading-snug sm:text-3xl">{project.description[lang]}</p>
+            )}
           </div>
         </section>
 

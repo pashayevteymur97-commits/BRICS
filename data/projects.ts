@@ -38,6 +38,7 @@ export type Project = {
   style?: Localized;
   title: Localized;
   summary: Localized;
+  /** One short paragraph, or a longer text with a blank line between paragraphs. */
   description: Localized;
   scope?: Localized;
   cover: ProjectImage;
@@ -237,9 +238,9 @@ export const projects: Project[] = [
       ru: "Современная эклектика с зелёным мрамором.",
     },
     description: {
-      az: "Müasir eklektika üslubunda mənzil. Yaşıl mərmər, isti ağac və latun, divarlarda dekorativ haşiyələr, döşəmədə küknar naxışlı parket.",
-      en: "An apartment in a modern eclectic style. Green marble, warm wood and brass, wall mouldings and chevron parquet.",
-      ru: "Квартира в стиле современной эклектики. Зелёный мрамор, тёплое дерево и латунь, лепнина на стенах и паркет ёлкой.",
+      az: "Bu mənzildə klassik Peterburqun ruhunu qorumaq və eyni zamanda bugünkü həyat üçün rahat ev yaratmaq istədik. Divar haşiyələri, hündür karnizlər və küknar naxışlı parket xarakter verir, sadə, yumru formalı mebel isə onu yüngülləşdirir.\n\nMətbəx, yemək zonası və qonaq otağı vahid məkandır və onları yaşıl mərmər birləşdirir: o, mətbəx divarında və adada görünür, sonra TV divarında təkrarlanır. İsti ağac və latun daşı yumşaldır, axşamlar isə əhvalı tutqun şüşədən şar formalı işıqlar yaradır.\n\nYataq otağı daha sakitdir, çarpayının arxasındakı divarda dumanlı meşə təsvir olunub. Vanna otağında isə gözlənilməz tünd qırmızı peyda olur: tavanda, mebeldə və mərmərin damarlarında.",
+      en: "We wanted this apartment to keep the spirit of classic St Petersburg and still be a home for life today. Wall mouldings, tall cornices and chevron parquet set the character, while furniture in simple rounded shapes keeps it light.\n\nThe kitchen, dining area and living room share one space, tied together by green marble: it covers the splashback and the island, then returns on the TV wall. Warm wood and brass soften the stone, and in the evening globe lights in frosted glass set the mood.\n\nThe bedroom is quieter, with a misty forest on the wall behind the bed. The bathroom brings an unexpected burgundy: on the ceiling, in the furniture and in the veins of the marble.",
+      ru: "В этой квартире хотелось сохранить дух классического Петербурга и при этом сделать дом для сегодняшней жизни. Лепнина, высокие карнизы и паркет ёлкой задают характер, а мебель простых округлых форм делает его легче.\n\nКухня, столовая и гостиная объединены в одно пространство, и связывает их зелёный мрамор: он появляется на фартуке и острове, а затем возвращается в ТВ-стене. Тёплое дерево и латунь смягчают камень, вечером настроение создают светильники с шарами из матового стекла.\n\nСпальня решена тише, с туманным лесом на стене за изголовьем. Зато в ванной появляется неожиданный бордовый: на потолке, в мебели и в прожилках мрамора.",
     },
     renders: true,
     cover: img("/images/projects/qraf-116/01.jpg", QRAF_ALTS[0]),
