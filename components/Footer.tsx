@@ -4,6 +4,7 @@ import type { Dictionary } from "@/i18n/get-dictionary";
 import { instagramUrl, site, whatsappUrl } from "@/data/site";
 import { navItems } from "./Header";
 import { InstagramIcon, UserIcon, WhatsAppIcon } from "./Icons";
+import { privacyLabel } from "@/data/privacy";
 
 export function Footer({ locale, dict }: { locale: Locale; dict: Dictionary }) {
   const year = new Date().getFullYear();
@@ -80,7 +81,10 @@ export function Footer({ locale, dict }: { locale: Locale; dict: Dictionary }) {
       <div className="border-t border-ink/10">
         <div className="container-page flex items-center justify-between gap-4 py-6 pr-20 text-xs text-ink/60 sm:pr-24">
           <p>
-            © {year} {site.name}. {dict.footer.rights}
+            © {year} {site.name}. {dict.footer.rights}{" "}
+            <Link href={`/${locale}/privacy`} className="underline-offset-4 transition-colors hover:text-ink hover:underline">
+              {privacyLabel[locale]}
+            </Link>
           </p>
           <Link href="/admin" prefetch={false} className="inline-flex min-h-11 items-center gap-2 tracking-[0.16em] uppercase hover:text-ink">
             <UserIcon className="size-4" />
