@@ -339,7 +339,61 @@ const BCR_ALTS: Localized[] = [
   { az: "Camaşırxana, dolabların içi", en: "Laundry, inside the cabinets", ru: "Постирочная, шкафы внутри" },
 ];
 
+// Same for /images/projects/jeff/01.jpg, 02.jpg, ...
+const JEFF_ALTS: Localized[] = [
+  { az: "Sarı divanlı istirahət zonası", en: "Lounge with yellow sofas", ru: "Лаунж с жёлтыми диванами" },
+  { az: "Yaşıl çıraqlar altında qəbul masası", en: "Reception desk under green lamps", ru: "Стойка приёма под зелёными светильниками" },
+  { az: "Qəbul masası və istirahət zonası", en: "Reception desk and lounge", ru: "Стойка приёма и лаунж" },
+  { az: "Qəbul zonası və istiqamət lövhəsi", en: "Reception area with a direction sign", ru: "Зона приёма с указателем" },
+  { az: "Qəbul masasından istirahət zonasına baxış", en: "View from the reception to the lounge", ru: "Вид от стойки приёма на лаунж" },
+  { az: "Qırmızı divar və sarı divanlar", en: "Red wall and yellow sofas", ru: "Красная стена и жёлтые диваны" },
+  { az: "Sarı divanlar və auditoriya qapısı", en: "Yellow sofas and a classroom door", ru: "Жёлтые диваны и дверь аудитории" },
+  { az: "Qəhvə nöqtəsi", en: "Coffee point", ru: "Кофейная стойка" },
+  { az: "Qəhvə nöqtəsi və sarı divan", en: "Coffee point and a yellow sofa", ru: "Кофейная стойка и жёлтый диван" },
+  { az: "İstirahət zonasından qəbula baxış", en: "View from the lounge to the reception", ru: "Вид из лаунжа на стойку приёма" },
+  { az: "Qəbul zonası və dəhliz", en: "Reception area and corridor", ru: "Зона приёма и коридор" },
+  { az: "Bitkili amfiteatr oturacaqları", en: "Tiered seating with plants", ru: "Амфитеатр с живыми растениями" },
+  { az: "Amfiteatr və rəngli puflar", en: "Tiered seating and coloured poufs", ru: "Амфитеатр и цветные пуфы" },
+  { az: "Auditoriyaların qarşısında rəngli puflar", en: "Coloured poufs by the classrooms", ru: "Цветные пуфы у аудиторий" },
+  { az: "Sarı panelli otaq", en: "Room clad in yellow panels", ru: "Объём с жёлтыми панелями" },
+  { az: "Lift holu", en: "Lift lobby", ru: "Лифтовый холл" },
+  { az: "Liftlər və mərmər detallar", en: "Lifts with marble details", ru: "Лифты с мраморными деталями" },
+  { az: "Neon balinalı sanitar qovşaq", en: "Washroom with a neon whale", ru: "Санузел с неоновым китом" },
+  { az: "Mavi sanitar qovşaq", en: "Blue washroom", ru: "Синий санузел" },
+  { az: "Neon pişikli sanitar qovşaq", en: "Washroom with a neon cat", ru: "Санузел с неоновой кошкой" },
+  { az: "Çəhrayı sanitar qovşaq", en: "Pink washroom", ru: "Розовый санузел" },
+];
+
 export const projects: Project[] = [
+  {
+    slug: "jeff",
+    category: "commercial",
+    style: { az: "Loft elementli müasir üslub", en: "Modern with loft accents", ru: "Современный с элементами лофта" },
+    featured: true,
+    year: 2024,
+    location: { az: "Bakı", en: "Baku", ru: "Баку" },
+    title: { az: "JEFF", en: "JEFF", ru: "JEFF" },
+    summary: {
+      az: "21 auditoriyalı təhsil mərkəzi: rəngli zonalar və açıq kommunikasiyalar.",
+      en: "An education centre with 21 classrooms, colour zones and exposed ceilings.",
+      ru: "Образовательный центр на 21 аудиторию: цветные зоны и открытый потолок.",
+    },
+    description: {
+      az: "Təhsil mərkəzi binanın bütöv bir mərtəbəsini tutur və loft elementli müasir üslubda tərtib olunub. 21 auditoriya fasad boyunca yerləşir, mərkəzdə isə qəbul zonası, sarı divanlı istirahət guşəsi, qəhvə nöqtəsi və amfiteatr formalı oturacaqlar var. Auditoriyaları şüşə arakəsmələr ayırır, buna görə gün işığı ümumi məkana da çatır.\n\nBeton tavan, açıq havalandırma boruları və boz döşəmə sakit fon yaradır. Yaşıl, qırmızı, sarı və mavi zonalar məkanı canlandırır, iri nömrələr və lövhələr isə lazımi auditoriyanı tez tapmağa kömək edir. Sanitar qovşaqlar da rəngi və neon fiquru ilə seçilir. Nəticədə tələbələrin dərsdən sonra da qalmaq istədiyi işıqlı və enerjili məkan yaranıb.",
+      en: "The education centre takes up a whole floor and is designed in a modern style with loft accents. Its 21 classrooms run along the facades, while the middle of the floor holds the reception, a lounge with yellow sofas, a coffee point and tiered seating. Glass partitions separate the classrooms, so daylight also reaches the shared areas.\n\nThe concrete ceiling, exposed air ducts and grey floor form a calm background. Green, red, yellow and blue zones bring the space to life, and large numbers and signs make it easy to find the right classroom. The washrooms, too, have their own colours and neon figures. The result is a bright, energetic place where students are happy to stay after class.",
+      ru: "Образовательный центр занимает целый этаж и оформлен в современном стиле с элементами лофта. 21 аудитория расположена вдоль фасадов, а в центре этажа находятся зона приёма, лаунж с жёлтыми диванами, кофейная стойка и места для сидения в форме амфитеатра. Аудитории отделены стеклянными перегородками, поэтому дневной свет попадает и в общие зоны.\n\nБетонный потолок, открытые воздуховоды и серый пол создают спокойный фон. Зелёная, красная, жёлтая и синяя зоны оживляют пространство, а крупные номера и указатели помогают быстро найти нужную аудиторию. Санузлы тоже отличаются цветом и неоновыми фигурами. В результате получилось светлое и энергичное место, где студентам хочется остаться и после занятий.",
+    },
+    renders: true,
+    cover: img("/images/projects/jeff/01.jpg", JEFF_ALTS[0]),
+    images: JEFF_ALTS.map((alt, i) => img(`/images/projects/jeff/${String(i + 1).padStart(2, "0")}.jpg`, alt)),
+    plan: {
+      src: "/images/projects/jeff/plan.svg",
+      width: 853,
+      height: 690,
+      noDemolition: true,
+      alt: { az: "Təhsil mərkəzinin nömrələnmiş auditoriyalarla planı", en: "Floor plan of the education centre with numbered classrooms", ru: "План образовательного центра с номерами аудиторий" },
+    },
+  },
   {
     slug: "bcr-197",
     category: "residential",
