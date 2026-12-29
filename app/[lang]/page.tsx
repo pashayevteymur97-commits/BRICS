@@ -7,11 +7,11 @@ import { hasLocale, type Locale } from "@/i18n/config";
 import { getDictionary } from "@/i18n/get-dictionary";
 import { pageMetadata } from "@/lib/seo";
 import { toCard } from "@/lib/project-cards";
-import { getProject, projects } from "@/data/projects";
+import { categories, getProject, projects } from "@/data/projects";
 import { site, instagramUrl } from "@/data/site";
 import { ProjectRows } from "@/components/ProjectRows";
 import { Wordmark } from "@/components/Logo";
-import { InstagramIcon } from "@/components/Icons";
+import { ArrowRight, InstagramIcon } from "@/components/Icons";
 
 export async function generateMetadata({ params }: PageProps<"/[lang]">): Promise<Metadata> {
   const { lang } = await params;
@@ -44,6 +44,7 @@ export default async function HomePage({ params }: PageProps<"/[lang]">) {
   if (!hasLocale(lang)) notFound();
   const dict = await getDictionary(lang);
   const t = dict.home;
+  const counts = Object.fromEntries(categories.map((c) => [c, projects.filter((p) => p.category === c).length]));
 
   return (
     <>
@@ -85,11 +86,37 @@ export default async function HomePage({ params }: PageProps<"/[lang]">) {
         </div>
       </section>
 
-      {/* All projects: full-width bands */}
-      <section className="pt-20 pb-20 lg:pt-28 lg:pb-32">
-        <div className="container-page pb-10 lg:pb-14">
-          <h2 className="text-3xl sm:text-5xl">{dict.nav.portfolio}</h2>
+      {/* Directions: large type list, one line per project category */}
+      <section>
+        <div className="container-page">
+          <p className="eyebrow" data-reveal>
+            {t.directionsEyebrow}
+          </p>
+          <ul className="mt-8 border-t border-ink/10">
+            {categories.map((c, i) => (
+              <li key={c} data-reveal style={{ "--reveal-delay": `${i * 90}ms` } as React.CSSProperties}>
+                <Link
+                  href={`/${lang}/portfolio`}
+                  className="group flex items-baseline justify-between gap-6 border-b border-ink/10 py-6 transition-colors lg:py-8"
+                >
+                  <span className="min-w-0 text-[1.7rem] font-light tracking-[-0.01em] break-words text-ink/80 uppercase transition-all duration-500 group-hover:translate-x-3 group-hover:text-ink sm:text-5xl lg:text-7xl">
+                    {dict.portfolio.categories[c]}
+                  </span>
+                  <span className="flex shrink-0 items-center gap-4 text-sm text-muted">
+                    {counts[c] ? String(counts[c]).padStart(2, "0") : null}
+                    <ArrowRight className="size-5 -translate-x-2 opacity-0 transition-all duration-500 group-hover:translate-x-0 group-hover:opacity-100" />
+                  </span>
+                </Link>
+              </li>
+            ))}
+          </ul>
         </div>
+      </section>
+
+      {/* All projects: full-width bands */}
+      {/* Same space above and below as between the manifesto and the directions (the footer adds its own top margin). */}
+      <section className="pt-24 pb-8 lg:pt-40 lg:pb-20">
+        <h2 className="sr-only">{dict.nav.portfolio}</h2>
         <ProjectRows projects={projects.map((p) => toCard(p, lang, dict))} />
       </section>
 
