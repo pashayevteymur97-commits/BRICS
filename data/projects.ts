@@ -44,6 +44,8 @@ export type Project = {
   cover: ProjectImage;
   /** Which part of the cover stays in view when it is cropped (CSS object-position), e.g. "50% 100%" for the bottom. */
   coverPosition?: string;
+  /** The same for the large picture at the top of the project page. */
+  headerPosition?: string;
   images: ProjectImage[];
   beforeAfter?: { before: ProjectImage; after: ProjectImage };
   /** Photos from before the works, shown small in one row. They do not open. Use four of one shape. */
@@ -261,7 +263,8 @@ export const projects: Project[] = [
     },
     renders: true,
     cover: img("/images/projects/capital-50/08.jpg", CAPITAL_ALTS[7]),
-    coverPosition: "50% 60%",
+    coverPosition: "50% 80%",
+    headerPosition: "50% 80%",
     images: CAPITAL_ALTS.map((alt, i) => img(`/images/projects/capital-50/${String(i + 1).padStart(2, "0")}.jpg`, alt)),
     plan: {
       src: "/images/projects/capital-50/plan.svg",
