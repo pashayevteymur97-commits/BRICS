@@ -75,6 +75,7 @@ export default async function ProjectPage({ params }: PageProps<"/[lang]/portfol
             preload
             fetchPriority="high"
             sizes="100vw"
+            style={project.headerPosition ? { objectPosition: project.headerPosition } : undefined}
             className="hero-zoom absolute inset-0 h-full w-full object-cover"
           />
           <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/30 to-black/50" aria-hidden />
