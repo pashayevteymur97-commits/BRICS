@@ -441,7 +441,64 @@ const RR_ALTS: Localized[] = [
   { az: "Eyvanda canlı bitkilər", en: "Living plants on the balcony", ru: "Живые растения на балконе" },
 ];
 
+// Same for /images/projects/sahara/01.jpg, 02.jpg, ...
+const SAHARA_ALTS: Localized[] = [
+  { az: "Pərdəli damı olan örtülü terras", en: "Glazed terrace with a folding roof", ru: "Крытая терраса с раздвижной крышей" },
+  { az: "Kafe zalının ümumi görünüşü", en: "The café hall", ru: "Общий вид зала кафе" },
+  { az: "Taclı rəfləri olan bar piştaxtası", en: "Bar counter with arched shelves", ru: "Барная стойка с арочными полками" },
+  { az: "İşıqlı dairəvi güzgülər və oturacaqlar", en: "Round lit mirrors above the seating", ru: "Круглые зеркала с подсветкой над диванами" },
+  { az: "Ağac ətrafında dairəvi divan", en: "Round sofa with a tree", ru: "Круглый диван с деревом" },
+  { az: "Asma kreslo və yaşıl divar", en: "Hanging chair and a green wall", ru: "Подвесное кресло и зелёная стена" },
+  { az: "Bitkilər altında oturacaq", en: "Bench below the plants", ru: "Диван под живыми растениями" },
+  { az: "Dairəvi güzgü və masalar", en: "Round mirror and tables", ru: "Круглое зеркало и столики" },
+  { az: "Zalın bitkili divarı", en: "Hall wall with plants", ru: "Стена зала с растениями" },
+  { az: "Masa və kağız çıraq", en: "Table and a paper lamp", ru: "Столик и бумажный светильник" },
+  { az: "Kərpic taclı divar", en: "Wall with brick arches", ru: "Стена с кирпичными арками" },
+  { az: "Qəhvə masası yuxarıdan", en: "Coffee table from above", ru: "Кофейный столик сверху" },
+  { az: "Zaldan terrasa baxış", en: "View from the hall to the terrace", ru: "Вид из зала на террасу" },
+  { az: "Terrasda masalar", en: "Tables on the terrace", ru: "Столики на террасе" },
+  { az: "Terrasda istirahət guşəsi", en: "Lounge corner on the terrace", ru: "Лаунж-зона на террасе" },
+  { az: "Giriş yanında iki nəfərlik masa", en: "Table for two by the entrance", ru: "Столик у входа" },
+  { az: "Şüşə vitrin qarşısında masa", en: "Table by the glass front", ru: "Столик у витрины" },
+  { az: "Kafenin fasadı", en: "Front of the café", ru: "Фасад кафе" },
+  { az: "Terrasın küçədən görünüşü", en: "The terrace from the street", ru: "Терраса с улицы" },
+];
+
 export const projects: Project[] = [
+  {
+    slug: "sahara",
+    category: "commercial",
+    style: { az: "Vabi-sabi elementli müasir üslub", en: "Modern with wabi-sabi accents", ru: "Современный с элементами ваби-саби" },
+    featured: true,
+    location: { az: "Bakı", en: "Baku", ru: "Баку" },
+    title: { az: "SAHARA", en: "SAHARA", ru: "SAHARA" },
+    summary: {
+      az: "Örtülü terrası və canlı bitkiləri olan kafe.",
+      en: "A café with a glazed terrace and living plants.",
+      ru: "Кафе с крытой террасой и живыми растениями.",
+    },
+    description: {
+      az: "Bakıda yerləşən kafe səhra mövzusundan ilhamlanıb və vabi-sabi elementləri olan müasir üslubda tərtib olunub. Boş məkan üç zonaya bölünüb: bar, oturma zalı və şüşəli terras. Zalın mərkəzində canlı ağacın ətrafında dairəvi divan yerləşir və qonaqların diqqətini ilk baxışdan cəlb edir.\n\nQum rəngli suvaq, köhnə kərpic, təbii ağac və traverten isti fon yaradır. Taclar, işıqlı dairəvi güzgülər və hörmə çıraqlar mövzunu tamamlayır, yaşıllıq isə məkanı canlandırır. Terrasın açılan damı sayəsində oradan ilin istənilən vaxtında istifadə etmək olur. Nəticədə bir fincan qəhvə üçün dayanıb uzun müddət qalmaq istədiyiniz sakit bir yer yaranıb.",
+      en: "The café in Baku takes its inspiration from the desert and is designed in a modern style with wabi-sabi accents. An empty unit was divided into three zones: the bar, the hall and a glazed terrace. In the middle of the hall, a round sofa surrounds a living tree and catches the eye from the door.\n\nSand-coloured plaster, aged brick, natural wood and travertine create a warm background. Arches, round lit mirrors and woven lamps complete the theme, and greenery brings the space to life. The folding roof lets guests use the terrace all year round. The result is a calm place where people come for a cup of coffee and stay for longer.",
+      ru: "Кафе в Баку вдохновлено темой пустыни и оформлено в современном стиле с элементами ваби-саби. Пустое помещение разделено на три зоны: бар, зал и застеклённую террасу. В центре зала круглый диван окружает живое дерево и сразу притягивает взгляд гостей.\n\nШтукатурка песочного цвета, состаренный кирпич, натуральное дерево и травертин создают тёплый фон. Арки, круглые зеркала с подсветкой и плетёные светильники дополняют тему, а зелень оживляет пространство. Благодаря раздвижной крыше террасой можно пользоваться круглый год. В результате получилось спокойное место, куда заходят на чашку кофе и остаются надолго.",
+    },
+    renders: true,
+    cover: img("/images/projects/sahara/01.jpg", SAHARA_ALTS[0]),
+    images: SAHARA_ALTS.map((alt, i) => img(`/images/projects/sahara/${String(i + 1).padStart(2, "0")}.jpg`, alt)),
+    beforePhotos: [
+      img("/images/projects/sahara/before-1.jpg", { az: "İşlərdən əvvəl giriş və vitrin", en: "Entrance and window before the works", ru: "Вход и витрина до работ" }),
+      img("/images/projects/sahara/before-2.jpg", { az: "Boş zal", en: "The empty hall", ru: "Пустой зал" }),
+      img("/images/projects/sahara/before-3.jpg", { az: "Köhnə divar açırımları", en: "Old wall openings", ru: "Старые проёмы в стене" }),
+      img("/images/projects/sahara/before-4.jpg", { az: "Zalın uzununa görünüşü", en: "The hall lengthwise", ru: "Зал вдоль" }),
+    ],
+    plan: {
+      src: "/images/projects/sahara/plan.svg",
+      width: 766,
+      height: 554,
+      noDemolition: true,
+      alt: { az: "Kafenin və terrasın mebel planı", en: "Furniture plan of the café and the terrace", ru: "План кафе и террасы с мебелью" },
+    },
+  },
   {
     slug: "rr-72",
     category: "residential",

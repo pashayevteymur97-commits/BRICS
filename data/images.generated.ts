@@ -1187,6 +1187,121 @@ export const imageData: Record<string, ImageData> = {
     "height": 1750,
     "blurDataURL": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADwAQCdASoKABAAA4BaJZQCdAEQ+lrncNgA/kflhg2AClt63jOK0EjnFiPVPfFFFaxDEry6sm4xRMIprPWeNCmRpeJz3xosp0ua3TUDogAAAA=="
   },
+  "/images/projects/sahara/01.jpg": {
+    "width": 2200,
+    "height": 1373,
+    "blurDataURL": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAACwAQCdASoQAAoAA4BaJYwC7ACYIf90AP4lmK3IB7I9zZzgeDqSE3TWtKp2PKkic7VUkv7mwXA8EMFncytrZaQep15VCQ5+mDwIu1YQAAA="
+  },
+  "/images/projects/sahara/02.jpg": {
+    "width": 1396,
+    "height": 1750,
+    "blurDataURL": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADQAQCdASoNABAAA4BaJZQC7AEOlZxejAD+944+LDnD+SqpPYLsx+grrj4zErcnw8f/Xw2CeDVbtI1KpgBLieuKv0TPM2gA"
+  },
+  "/images/projects/sahara/03.jpg": {
+    "width": 1386,
+    "height": 1750,
+    "blurDataURL": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAACwAQCdASoNABAAA4BaJZQCdAEOq1M0AP75DSI1wrsUauKw6LMEwnf7Q24/jNtNuNpa5N0CGAvjFBR2ULQAAA=="
+  },
+  "/images/projects/sahara/04.jpg": {
+    "width": 2200,
+    "height": 1463,
+    "blurDataURL": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADQAQCdASoQAAsAA4BaJZQCdAEMubnziAD+5gvhHfRShn/tD4Xrvy7TgdbNaMy0SgyzIdo5Mea7IknCKu9tCdu87Gq9leAUMWQ5x4AA"
+  },
+  "/images/projects/sahara/05.jpg": {
+    "width": 1386,
+    "height": 1750,
+    "blurDataURL": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAADwAQCdASoNABAAA4BaJZQCdAEOfCnfTwAA/u8pVT9xfwG01oQ0HNEF43kRq9ooXPQ/KDXnJq1giSABAuWCTKnz0NmXDs6Ea5Jq0hDdZHv51wSbbJfD2rDi0CAaDgAA"
+  },
+  "/images/projects/sahara/06.jpg": {
+    "width": 1393,
+    "height": 1750,
+    "blurDataURL": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAAAwAgCdASoNABAAA4BaJZQCdADcV+yWtRZ0AAD+8aiQupEsNeexiy8iqGaly0XoLI+Aj9FJIuznlrglYV4P/E+NGC7gteeNmgkjV8SJjdE5jSUjFoAAAA=="
+  },
+  "/images/projects/sahara/07.jpg": {
+    "width": 1383,
+    "height": 1750,
+    "blurDataURL": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAAAQAgCdASoNABAAA4BaJZQCdAEPSiyR4NQAAP70rHaTQpVMsK4bAB3O6j+9MCIHkF7E5Lmks2YBGJ9vDwK2AosozO8zjpo9FvlJtzIxt23NaAAA"
+  },
+  "/images/projects/sahara/08.jpg": {
+    "width": 1393,
+    "height": 1750,
+    "blurDataURL": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADwAQCdASoNABAAA4BaJZQCdAD0ioPYNeAA/tvGnnzqaNrtTOtMW2qfY0O73Xwr66zD6zGlf24zCfh4id/1GThwmGcAMyJlQKB8CyAA"
+  },
+  "/images/projects/sahara/09.jpg": {
+    "width": 2200,
+    "height": 1463,
+    "blurDataURL": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAAAwAgCdASoQAAsAA4BaJZQCdAEUpGPj2RNSAAD+9KFOXWCdQBtNxNbRpYYUML6MiV6iNE4J6vlsheW/N63caoKh3d1oTebyD6ywFy76AAA="
+  },
+  "/images/projects/sahara/10.jpg": {
+    "width": 1386,
+    "height": 1750,
+    "blurDataURL": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAACwAQCdASoNABAAA4BaJZQCdADaNsJAAP7s+FVaS7x4TEsP7zcuWUPPvkapiv1IxKYxKWqRS9e6bsi4ZU5aCyujKa0Tx1MCkhK6H5XlHsAAAA=="
+  },
+  "/images/projects/sahara/11.jpg": {
+    "width": 1393,
+    "height": 1750,
+    "blurDataURL": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAAAwAgCdASoNABAAA4BaJYwCdAD1dxvunHjRAAD+0fSd0LaclN05OgyQw/LOplyQ9tU4ZCK7PtrnBudoW9Pm5UIoqNPqDwTN/BmNKWQcHvFNPNfm2AA="
+  },
+  "/images/projects/sahara/12.jpg": {
+    "width": 1383,
+    "height": 1750,
+    "blurDataURL": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAAAQAgCdASoNABAAA4BaJZQCdAEf5sTKxW4AAP7vVRmZErEykaCU9RBElQ3Lqog9vHx8bbN1pUJ0O1pbr/PonNbZI882EZOGLGyWrI5ok7laJTVft2nBYJgIAAA="
+  },
+  "/images/projects/sahara/13.jpg": {
+    "width": 1393,
+    "height": 1750,
+    "blurDataURL": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAACwAQCdASoNABAAA4BaJZQCw7EO5LMAAP7xIyxtYjwM90ePbNL9UtYqNRP09QxdZ3UQibA3DiSUejaK5blyxpKU6PFlL6AF4mrtqo9P1fm4mAAA"
+  },
+  "/images/projects/sahara/14.jpg": {
+    "width": 1383,
+    "height": 1750,
+    "blurDataURL": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAAAwAgCdASoNABAAA4BaJZQAIEAfZmsfChK1AAD+vGR4Fy5pppXmEDBY6PhgeOFa4YWAX5YpG2Dn1X63nMA8RCSWQRQZEtSS8l9qRl1ARvTDMm/LAAA="
+  },
+  "/images/projects/sahara/15.jpg": {
+    "width": 1393,
+    "height": 1750,
+    "blurDataURL": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAADwAQCdASoNABAAA4BaJZQAAlmYl0yYRqAA/vWOLym732V9tJ2VhXFOIbxqxyaSJzeEW0cXE2sP4dQAxaN88r1di+1ET/P5bAT2lCCE6aizj3UPGOJ83KRAAAA="
+  },
+  "/images/projects/sahara/16.jpg": {
+    "width": 1393,
+    "height": 1750,
+    "blurDataURL": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAADwAQCdASoNABAAA4BaJZwAAwAQouHdnSAA/uY82TQlYIt7YrtaUEYY2GzkMkfqgJifrgl2WeT0zkZukA2CaLTGYybhbJVKBs16B5Jtb7yPspbcuDJ13EIAAAA="
+  },
+  "/images/projects/sahara/17.jpg": {
+    "width": 1386,
+    "height": 1750,
+    "blurDataURL": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAADwAQCdASoNABAAA4BaJZwAL4AHHdS15zQA/vbeM6RX+Wg8Irp6PBO9R2I0J9pUSaf3QCpSsBYoUZrYkiESCZZaAXKKaIdHJb/lhH2nYewMAJr+PwAAAA=="
+  },
+  "/images/projects/sahara/18.jpg": {
+    "width": 2200,
+    "height": 1373,
+    "blurDataURL": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADwAQCdASoQAAoAA4BaJZwAAt0NE9K6AAAA/ganO/Dr5pClJjy0gqQCAMOmHyXbd/+VGLhMibIz+a+rx3vPBmHf+yZxahkbuvy5H4AA"
+  },
+  "/images/projects/sahara/19.jpg": {
+    "width": 2200,
+    "height": 1373,
+    "blurDataURL": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAADwAQCdASoQAAoAA4BaJZwAAto85fV0HAAA/tUVDO0L/cBS40OTN83p69psvfZs40glGlFVG8F8n+phA25TvZWxvsrDkCNCqtQAAA=="
+  },
+  "/images/projects/sahara/before-1.jpg": {
+    "width": 1200,
+    "height": 900,
+    "blurDataURL": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAAAwAgCdASoQAAwAA4BaJaACdAEPCDhugKSCNAD+5TNzuGMesG8NBSEjRcFUUZGZk6LHIW0Jcz2q1JzMV56Jc2oXWcRbUWsRQIBcVTk+hHgAAA=="
+  },
+  "/images/projects/sahara/before-2.jpg": {
+    "width": 1200,
+    "height": 900,
+    "blurDataURL": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADwAQCdASoQAAwAA4BaJZACsAD6ASRuVAAAzjvFCSBAXhU3QvTu/bw3hPZtou2U6tg5U4ouN4doFQ/Y2B0fDemCMpmy0H97p+oVKQfAAAA="
+  },
+  "/images/projects/sahara/before-3.jpg": {
+    "width": 1200,
+    "height": 900,
+    "blurDataURL": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADQAQCdASoQAAwAA4BaJQBOgBR9b2JtMAD+NGxvsCjOm9NA/SzNtgHeRVVo6biQ7xqfBgfozOEEIEx4cCxPc8+1D2yvD9y2g84tsAAA"
+  },
+  "/images/projects/sahara/before-4.jpg": {
+    "width": 1200,
+    "height": 900,
+    "blurDataURL": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAABwAQCdASoQAAwAA4BaJQBOgAqhAAD70ZN6mStRxM0mlDot9IRbeDNmDIb8KJYC3Z9kbdqFAOnvOzFhkhdVXniN22y+4zTYRFH/QgAA"
+  },
   "/images/projects/yasam-242/01.jpg": {
     "width": 1992,
     "height": 2200,
