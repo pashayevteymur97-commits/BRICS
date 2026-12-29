@@ -172,7 +172,68 @@ const MIRVARI_ALTS: Localized[] = [
   { az: "Yemək zonası və vitrin", en: "Dining area and display cabinet", ru: "Столовая зона и витрина" },
 ];
 
+// Same for /images/projects/capital-50/01.jpg, 02.jpg, ...
+const CAPITAL_ALTS: Localized[] = [
+  { az: "Giriş, işıqlı yarımdairə güzgü", en: "Entrance with a backlit half-round mirror", ru: "Прихожая и зеркало-полукруг с подсветкой" },
+  { az: "Girişdən mətbəxə baxış", en: "View from the entrance to the kitchen", ru: "Вид из прихожей на кухню" },
+  { az: "Künc mətbəx və işıqlı rəf", en: "Corner kitchen and a backlit shelf unit", ru: "Угловая кухня и стеллаж с подсветкой" },
+  { az: "Mərmər naxışlı işçi divarı olan mətbəx", en: "Kitchen with a marble-look splashback", ru: "Кухня с фартуком под мрамор" },
+  { az: "Mətbəxdən girişə baxış", en: "View from the kitchen to the entrance", ru: "Вид из кухни на прихожую" },
+  { az: "Girişdən qonaq otağına baxış", en: "View from the entrance to the living room", ru: "Вид из прихожей на гостиную" },
+  { az: "Bej divan və abstrakt tablo", en: "Beige sofa and an abstract painting", ru: "Бежевый диван и абстрактная картина" },
+  { az: "Qonaq otağı və yemək masası", en: "Living room and dining table", ru: "Гостиная и обеденный стол" },
+  { az: "Pəncərə önündə yemək zonası", en: "Dining area by the window", ru: "Столовая зона у окна" },
+  { az: "Haşiyəli TV divarı", en: "TV wall with mouldings", ru: "ТВ-стена с молдингами" },
+  { az: "Yataq otağı, öndən görünüş", en: "The bedroom, front view", ru: "Спальня, вид спереди" },
+  { az: "Yumşaq çarpayı və abstrakt tablo", en: "Upholstered bed and an abstract painting", ru: "Мягкая кровать и абстрактная картина" },
+  { az: "İşıqlı güzgülü tualet masası", en: "Dressing table with a backlit mirror", ru: "Туалетный столик и зеркало с подсветкой" },
+  { az: "Yataq otağında şkaf və TV", en: "Wardrobe and TV in the bedroom", ru: "Шкаф и телевизор в спальне" },
+  { az: "Daş əlüzyuyan və işıqlı güzgü", en: "Stone basin and a backlit mirror", ru: "Каменная раковина и зеркало с подсветкой" },
+  { az: "Əlüzyuyan və duş zonası", en: "Basin and shower area", ru: "Раковина и душевая зона" },
+  { az: "Şüşə qapılı duş", en: "Shower behind a glass door", ru: "Душ за стеклянной дверью" },
+  { az: "Sanitar qovşağın daş divarları", en: "Stone walls of the bathroom", ru: "Каменные стены санузла" },
+];
+
 export const projects: Project[] = [
+  {
+    slug: "capital-50",
+    category: "residential",
+    style: MODERN_CLASSIC,
+    featured: true,
+    year: 2026,
+    areaM2: 44,
+    location: { az: "Bakı", en: "Baku", ru: "Баку" },
+    title: { az: "CAPITAL 50", en: "CAPITAL 50", ru: "CAPITAL 50" },
+    summary: {
+      az: "Kiçik mənzildə sakit müasir klassika.",
+      en: "Calm modern classic in a small apartment.",
+      ru: "Спокойная современная классика в небольшой квартире.",
+    },
+    description: {
+      az: "Bakıda yerləşən kiçik mənzil müasir klassika üslubunda tərtib olunub. Divarlardakı nazik haşiyələr və sakit nisbətlər klassikaya istinad edir, hamar fasadlar, gizli işıqlandırma və sadə formalı mebel isə interyerə müasir görünüş verir.\n\nGiriş, mətbəx və qonaq otağı bir-birinə açılır, buna görə mənzil daha geniş və işıqlı görünür. Bej və boz tonlar, daş fakturası və açıq rəngli ağac bütün otaqları birləşdirir, terrakota və qara detallar isə interyerə xarakter verir. Nəticədə hər kvadratmetrin düşünüldüyü sakit və bütöv bir məkan yaranıb.",
+      en: "A small apartment in Baku designed in a modern classic style. Slim wall mouldings and calm proportions refer to the classic, while smooth cabinet fronts, concealed lighting and simple furniture give the interior a contemporary look.\n\nThe entrance, kitchen and living room open onto one another, which makes the apartment feel larger and brighter. Beige and grey tones, stone textures and pale wood connect all the rooms, and terracotta and black details give the interior its character. The result is a calm, coherent space in which every square metre is considered.",
+      ru: "Небольшая квартира в Баку, оформленная в стиле современной классики. Тонкие молдинги на стенах и спокойные пропорции отсылают к классике, а гладкие фасады, скрытая подсветка и мебель простых форм придают интерьеру современный вид.\n\nПрихожая, кухня и гостиная открыты друг другу, поэтому квартира кажется просторнее и светлее. Бежевые и серые тона, фактура камня и светлое дерево объединяют все комнаты, а терракотовые и чёрные детали придают интерьеру характер. В результате получилось спокойное и цельное пространство, в котором продуман каждый квадратный метр.",
+    },
+    renders: true,
+    cover: img("/images/projects/capital-50/08.jpg", CAPITAL_ALTS[7]),
+    coverPosition: "50% 60%",
+    images: CAPITAL_ALTS.map((alt, i) => img(`/images/projects/capital-50/${String(i + 1).padStart(2, "0")}.jpg`, alt)),
+    plan: {
+      src: "/images/projects/capital-50/plan.svg",
+      width: 365,
+      height: 449,
+      listTop: "1.8%",
+      alt: { az: "44 m² mənzilin mebel planı", en: "Furniture plan of the 44 m² apartment", ru: "План квартиры 44 м² с мебелью" },
+      rooms: [
+        { name: { az: "Giriş", en: "Entrance", ru: "Прихожая" }, areaM2: 4.1 },
+        { name: { az: "Mətbəx", en: "Kitchen", ru: "Кухня" }, areaM2: 6.2 },
+        { name: { az: "Qonaq otağı", en: "Living room", ru: "Гостиная" }, areaM2: 13.2 },
+        { name: { az: "Yataq otağı", en: "Bedroom", ru: "Спальня" }, areaM2: 14 },
+        { name: { az: "Sanitar qovşaq", en: "Bathroom", ru: "Санузел" }, areaM2: 3 },
+        { name: { az: "Eyvan", en: "Balcony", ru: "Балкон" }, areaM2: 3.1 },
+      ],
+    },
+  },
   {
     slug: "mirvari-151",
     category: "residential",

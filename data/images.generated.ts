@@ -12,6 +12,96 @@ export const imageData: Record<string, ImageData> = {
     "height": 1229,
     "blurDataURL": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADwAQCdASoQAA0AA4BaJZQCdADGg58Q38AAzc7XbWe1qxbYSEUmymOcs9pltxwGOmFGpJNQLZ0/eVxqqlY0Hx/FtRhYGVmyi2ZMAAAA"
   },
+  "/images/projects/capital-50/01.jpg": {
+    "width": 1500,
+    "height": 1750,
+    "blurDataURL": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADwAQCdASoOABAAA4BaJZQCdADbaNpWqgAA+3JGRWC392ji0c5CqbmInbkIvWWe4X4g0KWtMJsiAfg/ONxdqnxH+mbxbQAA"
+  },
+  "/images/projects/capital-50/02.jpg": {
+    "width": 1500,
+    "height": 1750,
+    "blurDataURL": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAAAQAgCdASoOABAAA4BaJZQCdAEYGEiOQdbAAP2hd7Gc/U6vuCGFhqLI8eJ8weMW/XkLUO9QgVYyf1ID2MAx5EUucaAAAA=="
+  },
+  "/images/projects/capital-50/03.jpg": {
+    "width": 1500,
+    "height": 1750,
+    "blurDataURL": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAAAwAgCdASoOABAAA4BaJZQCdAEDuxwhA0MfgAD+CzLXzks5R+wOMldqZC82f/V3QmkhteNNYwER6UIhFea1HL4DRTuxPPpAhAuX4mHEaAA="
+  },
+  "/images/projects/capital-50/04.jpg": {
+    "width": 1500,
+    "height": 1750,
+    "blurDataURL": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAAAQAgCdASoOABAAA4BaJZQCdADHpWXm3aQAAPhXgH+jTAwV67sTeXrVCRz5xjNa90/o7mMaYtkMvZfKqqscXiKcF6HQfKv/GdWbDLFHsSdkAAAA"
+  },
+  "/images/projects/capital-50/05.jpg": {
+    "width": 1500,
+    "height": 1750,
+    "blurDataURL": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAADwAQCdASoOABAAA4BaJZwCdAC3fiaLaYAA/gclc6dufg57CzRmUiQowxo0cZQJ2WH5RquyRQbyBEbo4w5v3g5SSoAAAA=="
+  },
+  "/images/projects/capital-50/06.jpg": {
+    "width": 1500,
+    "height": 1750,
+    "blurDataURL": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAABQAgCdASoOABAAA4BaJZQCdAEXw8qG6OXvVgAA/U+GvlsrlkTckrfN6qoMfrTYDNTb43E2urROZav5hhj1sl82RG41lWRzyGKjNiAA"
+  },
+  "/images/projects/capital-50/07.jpg": {
+    "width": 1500,
+    "height": 1750,
+    "blurDataURL": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAAAwAgCdASoOABAAA4BaJZQCdAERHztmXR4wAAD765QWsuDGbM3qd+Bm+kuJ0LHdK8LyOXS2fIBzPPCUydcMQVxHPxYAAA=="
+  },
+  "/images/projects/capital-50/08.jpg": {
+    "width": 1500,
+    "height": 1750,
+    "blurDataURL": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAADwAQCdASoOABAAA4BaJZQAA2tIoUm/mwAAzYX8C+FSCZcGbLFxri3H4r4ZA9+66yOHB5x3MEb7B+4mBbpG01vfHKFMR/eqQ4AAAA=="
+  },
+  "/images/projects/capital-50/09.jpg": {
+    "width": 1500,
+    "height": 1750,
+    "blurDataURL": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAACwAQCdASoOABAAA4BaJZwAAt9rR4MAAPynOYT0xoWFLOscqdPgRJBqjQGP/rQ9tvqIEd0BtFB9f0dAYchOhQvCT6yHMuhXxSwFIYjDAXr6ZQUAAAA="
+  },
+  "/images/projects/capital-50/10.jpg": {
+    "width": 1500,
+    "height": 1750,
+    "blurDataURL": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAAAwAgCdASoOABAAA4BaJZQC7ADD2V1xGkJAAAD94PMKa6cpLv9uRSjStbm5y0WR6Yos/p2/TvomEIwKjLpeZBZm1uNiBBTha+AAAA=="
+  },
+  "/images/projects/capital-50/11.jpg": {
+    "width": 1500,
+    "height": 1750,
+    "blurDataURL": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADQAQCdASoOABAAA4BaJZwAAVWL2WmyAAD+js5/7nuht4JbOUUpYUWnqkp7hjhD2ApzrtJLXjzxzJ0Y65eeSUo+ymd/JUnMDkbxcAAA"
+  },
+  "/images/projects/capital-50/12.jpg": {
+    "width": 1500,
+    "height": 1750,
+    "blurDataURL": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADwAQCdASoOABAAA4BaJZwAApMH98bOpRAA/mAGJyySOU70DqNeQsJ8HSL42i50ZJEZtYRY/1c4+oRyw6TmrlfUlFaXb2gXfKPXrTsnwAA="
+  },
+  "/images/projects/capital-50/13.jpg": {
+    "width": 1500,
+    "height": 1750,
+    "blurDataURL": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADQAQCdASoOABAAA4BaJZwAAh/UNeagAAD+4nX+xq4Dfu6P+71v2I1lPkka4BoloOOOZxrlC2zGpW50NKWeqO9Fu/aYr9rNhiJa45s+EAA="
+  },
+  "/images/projects/capital-50/14.jpg": {
+    "width": 1500,
+    "height": 1750,
+    "blurDataURL": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADwAQCdASoOABAAA4BaJZwAAxPsdvva9AAA2+Nh2lc0c2WHulU8oorUQzKPw1PoiDd/wGZ/Dztw/bCibm9FHRCOfWofiDku0vD/BU/wAAA="
+  },
+  "/images/projects/capital-50/15.jpg": {
+    "width": 1400,
+    "height": 1960,
+    "blurDataURL": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADQAQCdASoLABAAA4BaJZQCdADaO3S4AAD+ov+80vLiOzWuI5KoaK+s1pRwyNKWBN2G+DELFeHr+sOj69T7Wbc9657XUjugioRYnuOXLtPEwEAA"
+  },
+  "/images/projects/capital-50/16.jpg": {
+    "width": 1400,
+    "height": 1960,
+    "blurDataURL": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAADwAQCdASoLABAAA4BaJZQCdAEWX7fkOkAA/ZsVLeAmiwNJBCsqcELMKUD+hFJikTwDAOYVzSp5+GsO2uv2GJxRXOKJPINrDBouYD5KRoA+6xuDgPAAAA=="
+  },
+  "/images/projects/capital-50/17.jpg": {
+    "width": 1400,
+    "height": 1960,
+    "blurDataURL": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAADwAQCdASoLABAAA4BaJZQCdADbgR/oRTAA/biVrNet1mYGd6Ka6XXkih7GueIjj4k+b6aXXYfcoPc2fCwF7FV0Ms9gAA=="
+  },
+  "/images/projects/capital-50/18.jpg": {
+    "width": 1400,
+    "height": 1960,
+    "blurDataURL": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAAAwAgCdASoLABAAA4BaJYwCdAEQ/JdwxbIQAAD+vb+cAfIJjRbX8UqttbElVLI70tAAobd9peQXAgc6sLQUy0mjovSXYxmVAAA="
+  },
   "/images/projects/mirvari-151/01.jpg": {
     "width": 1546,
     "height": 2576,
