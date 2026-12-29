@@ -54,6 +54,16 @@ export default async function ProjectPage({ params }: PageProps<"/[lang]/portfol
     ...(project.scope ? [{ label: t.services, value: project.scope[lang] }] : []),
   ];
 
+  // The room list, split by floor when the project has more than one.
+  const rooms = project.plan?.rooms ?? [];
+  const floors = project.plan?.floors;
+  const roomGroups = floors
+    ? floors.map((floor, i) => {
+        const start = floors.slice(0, i).reduce((sum, f) => sum + f.rooms, 0);
+        return { name: floor.name[lang], start, rooms: rooms.slice(start, start + floor.rooms) };
+      })
+    : [{ name: null, start: 0, rooms }];
+
   const breadcrumbs = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
@@ -126,12 +136,16 @@ export default async function ProjectPage({ params }: PageProps<"/[lang]/portfol
             <h2 id="before-after" className="text-4xl">
               {t.beforeAfter}
             </h2>
-            <div className="mt-8">
-              <BeforeAfter
-                before={localizedImage(project.beforeAfter.before, lang)}
-                after={localizedImage(project.beforeAfter.after, lang)}
-                labels={{ before: t.before, after: t.after, slider: t.sliderLabel }}
-              />
+            <div className="mt-8 grid gap-4 lg:grid-cols-2 lg:gap-6">
+              {project.beforeAfter.map((pair, i) => (
+                <div key={pair.before.src} className={i === 0 ? "lg:col-span-2" : ""}>
+                  <BeforeAfter
+                    before={localizedImage(pair.before, lang)}
+                    after={localizedImage(pair.after, lang)}
+                    labels={{ before: t.before, after: t.after, slider: t.sliderLabel }}
+                  />
+                </div>
+              ))}
             </div>
           </section>
         ) : null}
@@ -148,22 +162,29 @@ export default async function ProjectPage({ params }: PageProps<"/[lang]/portfol
                   alt={project.plan.alt[lang]}
                   width={project.plan.width}
                   height={project.plan.height}
-                  stages={project.plan.noDemolition ? t.planStages.filter((_, i) => i !== 1) : t.planStages}
+                  stages={project.plan.stages ? project.plan.stages.map((s) => s[lang]) : project.plan.noDemolition ? t.planStages.filter((_, i) => i !== 1) : t.planStages}
                 />
               </div>
               {/* The offset puts the first line level with the top of the outer wall in the drawing. */}
-              <ol
+              <div
                 className={`text-sm lg:mt-[calc(var(--list-top)+1px)] ${project.plan.height > project.plan.width ? "lg:col-span-5 lg:col-start-8" : "lg:col-span-4"}`}
                 style={{ "--list-top": project.plan.listTop ?? "0%" } as React.CSSProperties}
               >
-                {project.plan.rooms.map((room, i) => (
-                  <li key={i} className="flex items-baseline gap-4 border-t border-ink/15 py-3">
-                    <span className="w-4 shrink-0 text-bronze">{i + 1}</span>
-                    <span className="grow">{room.name[lang]}</span>
-                    <span className="shrink-0 text-muted">{room.areaM2.toLocaleString(lang)} m²</span>
-                  </li>
+                {roomGroups.map((group) => (
+                  <div key={group.start} className="not-first:mt-8">
+                    {group.name ? <h3 className="mb-3 font-sans text-xs font-normal tracking-[0.18em] text-muted uppercase">{group.name}</h3> : null}
+                    <ol start={group.start + 1}>
+                      {group.rooms.map((room, i) => (
+                        <li key={i} className={`flex items-baseline gap-4 border-t border-ink/15 ${group.name ? "py-2" : "py-3"}`}>
+                          <span className="w-4 shrink-0 text-bronze">{group.start + i + 1}</span>
+                          <span className="grow">{room.name[lang]}</span>
+                          <span className="shrink-0 text-muted">{room.areaM2.toLocaleString(lang)} m²</span>
+                        </li>
+                      ))}
+                    </ol>
+                  </div>
                 ))}
-              </ol>
+              </div>
             </div>
           </section>
         ) : null}

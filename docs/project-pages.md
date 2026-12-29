@@ -8,7 +8,9 @@ Approved by the owner on 28 Dec 2026 with QRAF 116. New projects follow it.
 2. Facts: location, area, year, category, interior style (`style`). No scope of work.
 3. Description under the label "Описание" (same look as the fact labels), 16 px, formal tone: about the style and the project as a whole, one or two short paragraphs. No history or slogans, and no project name in the text.
 4. Plan, animated in a loop: before, demolition, new walls, after. If nothing is taken down, set `noDemolition: true` and leave that stage out of the SVG. Room list on the right, its first line level with the top of the outer wall.
-5. Gallery ordered by room: portrait pictures two in a row, landscape ones across the full width. Give each room an even number of portrait pictures so that rows stay full. Ask whether to keep similar angles.
+   Two floors: the plan is drawn as a volume and the room list is split by floor (`stages`, `floors`); see `admitt`.
+5. If there are photos from before the works, `beforeAfter` pairs taken from nearly the same spot, above the plan. Blur shop signs, people and number plates.
+6. Gallery ordered by room: portrait pictures two in a row, landscape ones across the full width. Give each room an even number of portrait pictures so that rows stay full. Ask whether to keep similar angles.
 
 ## Rules
 

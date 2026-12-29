@@ -45,7 +45,8 @@ export type Project = {
   /** Which part of the cover stays in view when it is cropped (CSS object-position), e.g. "50% 100%" for the bottom. */
   coverPosition?: string;
   images: ProjectImage[];
-  beforeAfter?: { before: ProjectImage; after: ProjectImage };
+  /** Pairs taken from nearly the same spot: the first one is shown large, the others two in a row. */
+  beforeAfter?: { before: ProjectImage; after: ProjectImage }[];
   /** Set to true when the pictures are 3D renders, not photos; the gallery is then labelled so. */
   renders?: boolean;
   /** Optional floor plan: an SVG with room numbers, and the rooms in the same order. */
@@ -58,6 +59,10 @@ export type Project = {
     listTop?: string;
     /** Nothing was taken down: the animation has three stages (before, new walls, after). */
     noDemolition?: boolean;
+    /** Own names for the four stages of the animation, when the usual ones do not fit. */
+    stages?: Localized[];
+    /** Splits the room list by floor: the name of each floor and how many rooms it takes from the list. */
+    floors?: { name: Localized; rooms: number }[];
     rooms: { name: Localized; areaM2: number }[];
   };
 };
@@ -65,6 +70,46 @@ export type Project = {
 const MODERN_CLASSIC: Localized = { az: "Müasir klassika", en: "Modern classic", ru: "Современная классика" };
 
 const img = (src: string, alt: Localized): ProjectImage => ({ src, alt });
+
+// Same for /images/projects/admitt/01.jpg, 02.jpg, ...
+const ADMITT_ALTS: Localized[] = [
+  { az: "Resepsiya, daş divar və şüşə qapı", en: "Reception desk, stone wall and glass door", ru: "Стойка ресепшен, каменная стена и стеклянная дверь" },
+  { az: "İkinci mərtəbənin açıq qalereyası olan qəbul zonası", en: "Reception area below the open second floor", ru: "Зона приёма с открытым вторым этажом" },
+  { az: "Divarda taxta dünya xəritəsi", en: "Wooden world map on the wall", ru: "Деревянная карта мира на стене" },
+  { az: "Giriş qapısı və gözləmə yeri", en: "Entrance door and waiting area", ru: "Входная дверь и зона ожидания" },
+  { az: "Dəhliz və şüşə qapılar", en: "Corridor with glass doors", ru: "Коридор со стеклянными дверями" },
+  { az: "Dəhlizdən girişə baxış", en: "View down the corridor to the entrance", ru: "Вид из коридора на вход" },
+  { az: "İclas otağı, uzun masa və terrakota rəngli kreslolar", en: "Meeting room with a long table and terracotta chairs", ru: "Переговорная с длинным столом и терракотовыми креслами" },
+  { az: "İclas otağından pəncərəyə baxış", en: "Meeting room towards the window", ru: "Переговорная с видом на окно" },
+  { az: "İclas otağı və ikinci mərtəbənin şüşəli otağı", en: "Meeting room below the glazed office", ru: "Переговорная под застеклённым кабинетом" },
+  { az: "Yaşıl görüş otağı", en: "Green meeting room", ru: "Зелёная переговорная" },
+  { az: "Qum rəngli görüş otağı", en: "Sand-coloured meeting room", ru: "Песочная переговорная" },
+  { az: "Mavi görüş otağı", en: "Blue meeting room", ru: "Синяя переговорная" },
+  { az: "Fasad boyunca iş yerləri", en: "Desks along the glazed facade", ru: "Рабочие места вдоль фасада" },
+  { az: "Metal karkaslı rəf", en: "Shelving with a steel frame", ru: "Стеллаж на металлическом каркасе" },
+  { az: "İkiqat hündürlüklü iş zonası", en: "Double-height work area", ru: "Рабочая зона с двойной высотой" },
+  { az: "Açıq iş zonası, kərpic sütunlar və rəf", en: "Open work area with brick columns and shelving", ru: "Открытая рабочая зона с кирпичными колоннами и стеллажом" },
+  { az: "Tünd mavi divarlı iş zonası", en: "Work area with dark blue walls", ru: "Рабочая зона с тёмно-синими стенами" },
+  { az: "Səs keçirməyən danışıq kabinəsi", en: "Soundproof meeting booth", ru: "Звукоизолированная кабина для встреч" },
+  { az: "Lövhə və iki sıra iş masası", en: "Whiteboard and two rows of desks", ru: "Доска и два ряда рабочих столов" },
+  { az: "Spiral pilləkən və rəf", en: "Spiral staircase and shelving", ru: "Винтовая лестница и стеллаж" },
+  { az: "Spiral pilləkənin yaxından görünüşü", en: "Close view of the spiral staircase", ru: "Винтовая лестница крупным планом" },
+  { az: "Yemək masası olan mətbəx", en: "Kitchen with a dining table", ru: "Кухня с обеденным столом" },
+  { az: "Mətbəx mebeli və iki uzun masa", en: "Kitchen units and two long tables", ru: "Кухонный гарнитур и два длинных стола" },
+  { az: "Mətbəxdən iş zonasına baxış", en: "View from the kitchen to the work area", ru: "Вид из кухни на рабочую зону" },
+  { az: "Geyinmə otağı", en: "Locker room", ru: "Гардеробная" },
+  { az: "Geyinmə otağında skamya və şkaflar", en: "Bench and lockers in the locker room", ru: "Скамья и шкафчики в гардеробной" },
+  { az: "Dairəvi güzgülü sanitar qovşaq", en: "Washroom with a round mirror", ru: "Санузел с круглым зеркалом" },
+  { az: "Mavi divarlı sanitar qovşaq", en: "Washroom with blue walls", ru: "Санузел с синими стенами" },
+  { az: "İkinci mərtəbədə iş zonası", en: "Work area on the second floor", ru: "Рабочая зона на втором этаже" },
+  { az: "İkinci mərtəbədə pilləkən və iş yerləri", en: "Staircase and desks on the second floor", ru: "Лестница и рабочие места на втором этаже" },
+  { az: "İkinci mərtəbədə mavi divar yazısı", en: "Blue wall lettering on the second floor", ru: "Надпись на синей стене второго этажа" },
+  { az: "İkinci mərtəbədə pəncərə boyunca iş yerləri", en: "Desks along the windows on the second floor", ru: "Рабочие места вдоль окон на втором этаже" },
+  { az: "İkinci mərtəbədə iş masaları və rəflər", en: "Desks and shelving on the second floor", ru: "Рабочие столы и стеллажи на втором этаже" },
+  { az: "Rəhbər otağı", en: "Executive office", ru: "Кабинет руководителя" },
+  { az: "Rəhbər otağında kərpic divar və dəyirmi masa", en: "Brick wall and round table in an executive office", ru: "Кирпичная стена и круглый стол в кабинете" },
+  { az: "Rəhbər otağından pəncərəyə baxış", en: "Executive office towards the window", ru: "Кабинет руководителя с видом на окно" },
+];
 
 // Same for /images/projects/zirve-171/01.jpg, 02.jpg, ...
 const ZIRVE_ALTS: Localized[] = [
@@ -309,6 +354,79 @@ export const projects: Project[] = [
         { name: { az: "Duş otağı", en: "Shower room", ru: "Душевая" }, areaM2: 5.6 },
         { name: { az: "Camaşırxana", en: "Laundry", ru: "Постирочная" }, areaM2: 3.4 },
         { name: { az: "Eyvanlar", en: "Balconies", ru: "Балконы" }, areaM2: 11.6 },
+      ],
+    },
+  },
+  {
+    slug: "admitt",
+    category: "commercial",
+    style: { az: "Loft elementli müasir üslub", en: "Modern with loft accents", ru: "Современный с элементами лофта" },
+    featured: true,
+    year: 2026,
+    areaM2: 462.2,
+    location: { az: "Ağ Şəhər, Bakı", en: "White City, Baku", ru: "Белый город, Баку" },
+    title: { az: "ADMITT", en: "ADMITT", ru: "ADMITT" },
+    summary: {
+      az: "Birmərtəbəli obyektdən yaradılmış ikimərtəbəli ofis.",
+      en: "A two-storey office made from a single-storey unit.",
+      ru: "Двухэтажный офис, созданный из одноэтажного помещения.",
+    },
+    description: {
+      az: "Xaricdə təhsil sahəsində çalışan şirkətin ofisi loft elementli müasir üslubda tərtib olunub. Hündür tavanlı birmərtəbəli obyekt ikimərtəbəli məkana çevrilib: ikinci mərtəbə metal karkas üzərində qurulub, mərtəbələri spiral pilləkən birləşdirir. Fasad boyunca ikiqat hündürlük saxlanılıb, buna görə iri pəncərələrdən gələn gün işığı hər iki mərtəbəyə çatır.\n\nSakit boz-bej tonları qara metal, ağ kərpic, təbii daş fakturası və ağac tamamlayır. Görüş otaqları rənginə görə fərqlənir: terrakota, yaşıl, qum rəngi və mavi ofisdə istiqaməti asanlaşdırır. Qəbul zonasındakı dünya xəritəsi və müxtəlif şəhərlərin vaxtını göstərən saatlar şirkətin fəaliyyətini xatırladır. Nəticədə həm komanda, həm də qonaqlar üçün işıqlı və rahat iş məkanı yaranıb.",
+      en: "An office for a company that works in education abroad, designed in a modern style with loft accents. A single-storey unit with high ceilings has become a two-storey space: the second floor stands on a steel frame, and a spiral staircase connects the levels. The full height is kept along the facade, so daylight from the large windows reaches both floors.\n\nCalm greige tones are combined with black metal, white brick, stone texture and wood. The meeting rooms differ in colour: terracotta, green, sand and blue make it easy to find the way around. A world map and clocks set to different cities in the reception area recall what the company does. The result is a bright, well-organised workspace that is comfortable for the team and for visitors.",
+      ru: "Офис компании, которая работает в сфере образования за рубежом, оформлен в современном стиле с элементами лофта. Одноэтажное помещение с высокими потолками превращено в двухэтажное пространство: второй этаж опирается на металлический каркас, а уровни соединяет винтовая лестница. Вдоль фасада сохранена полная высота, поэтому дневной свет из больших окон попадает на оба этажа.\n\nСпокойные серо-бежевые тона дополняют чёрный металл, белый кирпич, фактура камня и дерево. Переговорные различаются по цвету: терракотовый, зелёный, песочный и синий помогают ориентироваться в офисе. Карта мира и часы с временем разных городов в зоне приёма напоминают о деятельности компании. В результате получилось светлое рабочее пространство, удобное для команды и посетителей.",
+    },
+    renders: true,
+    cover: img("/images/projects/admitt/01.jpg", ADMITT_ALTS[0]),
+    images: ADMITT_ALTS.map((alt, i) => img(`/images/projects/admitt/${String(i + 1).padStart(2, "0")}.jpg`, alt)),
+    beforeAfter: [
+      {
+        before: img("/images/projects/admitt/before-1.jpg", { az: "İşlərdən əvvəl giriş", en: "Entrance before the works", ru: "Вход до начала работ" }),
+        after: img("/images/projects/admitt/after-1.jpg", { az: "Giriş və gözləmə yeri", en: "Entrance and waiting area", ru: "Вход и зона ожидания" }),
+      },
+      {
+        before: img("/images/projects/admitt/before-2.jpg", { az: "İşlərdən əvvəl iclas otağının yeri", en: "Future meeting room before the works", ru: "Будущая переговорная до начала работ" }),
+        after: img("/images/projects/admitt/after-2.jpg", { az: "İclas otağı", en: "Meeting room", ru: "Переговорная" }),
+      },
+      {
+        before: img("/images/projects/admitt/before-3.jpg", { az: "İşlərdən əvvəl iş zonasının yeri", en: "Future work area before the works", ru: "Будущая рабочая зона до начала работ" }),
+        after: img("/images/projects/admitt/after-3.jpg", { az: "Açıq iş zonası", en: "Open work area", ru: "Открытая рабочая зона" }),
+      },
+    ],
+    plan: {
+      src: "/images/projects/admitt/plan.svg",
+      width: 806,
+      height: 646,
+      stages: [
+        { az: "Mövcud", en: "Existing", ru: "До" },
+        { az: "Metal karkas", en: "Steel frame", ru: "Каркас" },
+        { az: "İki mərtəbə", en: "Two floors", ru: "Два этажа" },
+        { az: "Final", en: "Final", ru: "Финал" },
+      ],
+      floors: [
+        { name: { az: "Birinci mərtəbə", en: "First floor", ru: "Первый этаж" }, rooms: 14 },
+        { name: { az: "İkinci mərtəbə", en: "Second floor", ru: "Второй этаж" }, rooms: 4 },
+      ],
+      alt: { az: "Ofisin iki mərtəbəsinin mebel planı", en: "Furniture plan of both office floors", ru: "План двух этажей офиса с мебелью" },
+      rooms: [
+        { name: { az: "Qəbul zonası", en: "Reception", ru: "Зона приёма" }, areaM2: 28.5 },
+        { name: { az: "Dəhliz", en: "Corridor", ru: "Коридор" }, areaM2: 10.6 },
+        { name: { az: "Görüş otağı", en: "Small meeting room", ru: "Малая переговорная" }, areaM2: 8.8 },
+        { name: { az: "Görüş otağı", en: "Small meeting room", ru: "Малая переговорная" }, areaM2: 9.6 },
+        { name: { az: "Görüş otağı", en: "Small meeting room", ru: "Малая переговорная" }, areaM2: 10 },
+        { name: { az: "İclas otağı", en: "Meeting room", ru: "Переговорная" }, areaM2: 25 },
+        { name: { az: "Geyinmə otağı", en: "Locker room", ru: "Гардеробная" }, areaM2: 12.5 },
+        { name: { az: "Sanitar qovşaq", en: "Washroom", ru: "Санузел" }, areaM2: 3 },
+        { name: { az: "Sanitar qovşaq", en: "Washroom", ru: "Санузел" }, areaM2: 4.4 },
+        { name: { az: "Sanitar qovşaq", en: "Washroom", ru: "Санузел" }, areaM2: 4.4 },
+        { name: { az: "Açıq iş zonası", en: "Open work area", ru: "Открытая рабочая зона" }, areaM2: 126.5 },
+        { name: { az: "Görüş otağı", en: "Small meeting room", ru: "Малая переговорная" }, areaM2: 9.1 },
+        { name: { az: "Mətbəx", en: "Kitchen", ru: "Кухня" }, areaM2: 20 },
+        { name: { az: "Texniki otaq", en: "Utility room", ru: "Техническое помещение" }, areaM2: 8.7 },
+        { name: { az: "Açıq iş zonası", en: "Open work area", ru: "Открытая рабочая зона" }, areaM2: 117 },
+        { name: { az: "Rəhbər otağı", en: "Executive office", ru: "Кабинет руководителя" }, areaM2: 23.3 },
+        { name: { az: "Rəhbər otağı", en: "Executive office", ru: "Кабинет руководителя" }, areaM2: 20.3 },
+        { name: { az: "Rəhbər otağı", en: "Executive office", ru: "Кабинет руководителя" }, areaM2: 20.5 },
       ],
     },
   },
