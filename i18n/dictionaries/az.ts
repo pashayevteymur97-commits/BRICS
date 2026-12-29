@@ -132,6 +132,7 @@ const az: Dictionary = {
     planStages: ["Mövcud", "Demontaj", "Montaj", "Final"],
     visualisation: "3D vizualizasiya",
     beforeAfter: "Əvvəl və sonra",
+    beforePhotos: "Təmirdən əvvəl",
     before: "Əvvəl",
     after: "Sonra",
     sliderLabel: "Əvvəl və sonranı müqayisə etmək üçün sürüşdürün",

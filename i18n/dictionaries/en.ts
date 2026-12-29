@@ -130,6 +130,7 @@ const en = {
     planStages: ["Existing", "Demolition", "Construction", "Final"],
     visualisation: "3D visualisation",
     beforeAfter: "Before & after",
+    beforePhotos: "Before the works",
     before: "Before",
     after: "After",
     sliderLabel: "Drag to compare before and after",

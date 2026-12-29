@@ -85,7 +85,6 @@ tr=''.join('M'+f'{f1(px)} {f1(py-i/40*SEP)}'+'L'+'{} {}'.format(*map(f1,hp(i/40,
 low.append(f'<g stroke="{BR}"><path class="{draw(t2+.2,t2+2.2,op((off,1),(off+.9,0)))}" pathLength="1" stroke-width="1.8" d="{hel}"/><path class="{cl(vis(t2+1.2,t2+2.4))}" stroke-width=".6" stroke-opacity=".7" d="{tr}M{f1(px)} {f1(py)}v-{SEP}"/></g>')
 def num(NP,a):
     d=nums(NP,19);return f'<g class="{cl(vis(a))}"><path stroke="{BG}" stroke-width="5" d="{d}"/><path fill="{BR}" d="{d}"/></g>'
-low.append(num(NP1,t2+2.4))
 # ---- upper floor
 bm=pth(chain(prs(main)));bs=pth(chain(prs(beams)))
 S_=t1
@@ -95,7 +94,7 @@ up=[f'<path class="{draw(t0+.9,t0+2.6,op((S_+.3,1),(S_+1,0)))}" opacity="0" path
  f'<path class="{draw(t2+.5,t2+3.4,op((off,1),(off+.9,0)))}" pathLength="1" stroke="{IV}" stroke-width=".55" stroke-opacity=".75" d="{F2}"/>',
  rise('plan-w3',None,A2,B2,faces(sh2),None,None),rise('plan-w4',None,A2+.2,B2+.2,faces(n2),None,None),
  top(sh2,A2,B2,None,op((A2,0),(A2+.3,1),(off,1),(off+.9,0))),top(n2,A2+.2,B2+.2,bronze(),op((A2+.2,0),(A2+.5,1),(off,1),(off+.9,0))),
- f'<path class="{cl(vis(B2))}" fill="{BR}" fill-opacity=".1" stroke="{BR}" stroke-width=".6" stroke-opacity=".9" d="{quads([[VOID[1],VOID[2],(711,455.5)],[(714,456),VOID[3]]],11)}"/>',num(NP2,t2+2.8)]
+ f'<path class="{cl(vis(B2))}" fill="{BR}" fill-opacity=".1" stroke="{BR}" stroke-width=".6" stroke-opacity=".9" d="{quads([[VOID[1],VOID[2],(711,455.5)],[(714,456),VOID[3]]],11)}"/>']
 M=[0,t0,t1,t2,off]
 for i in range(4):
     a,zz=M[i],M[i+1]

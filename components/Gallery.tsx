@@ -79,7 +79,7 @@ export function Gallery({ images, labels }: Props) {
                 {...image}
                 alt={image.alt}
                 sizes={wide ? "(min-width: 1440px) 1340px, 100vw" : "(min-width: 640px) 50vw, 100vw"}
-                className="h-full w-full object-cover transition-transform duration-[1.2s] ease-[var(--ease-soft)] group-hover:scale-[1.02]"
+                className="h-full w-full object-cover text-transparent transition-transform duration-[1.2s] ease-[var(--ease-soft)] group-hover:scale-[1.02]"
               />
               <span className="sr-only">
                 {format(labels.open, { n: i + 1, total })}: {image.alt}
@@ -116,7 +116,7 @@ export function Gallery({ images, labels }: Props) {
                 {...current}
                 alt={current.alt}
                 sizes="100vw"
-                className="max-h-full w-auto max-w-full object-contain"
+                className="max-h-full w-auto max-w-full object-contain text-transparent"
               />
               {total > 1 ? (
                 <>

@@ -132,6 +132,7 @@ const ru: Dictionary = {
     planStages: ["До", "Демонтаж", "Монтаж", "Финал"],
     visualisation: "3D-визуализация",
     beforeAfter: "До и после",
+    beforePhotos: "До ремонта",
     before: "До",
     after: "После",
     sliderLabel: "Перетащите, чтобы сравнить «до» и «после»",

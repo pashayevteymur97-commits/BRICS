@@ -45,8 +45,9 @@ export type Project = {
   /** Which part of the cover stays in view when it is cropped (CSS object-position), e.g. "50% 100%" for the bottom. */
   coverPosition?: string;
   images: ProjectImage[];
-  /** Pairs taken from nearly the same spot: the first one is shown large, the others two in a row. */
-  beforeAfter?: { before: ProjectImage; after: ProjectImage }[];
+  beforeAfter?: { before: ProjectImage; after: ProjectImage };
+  /** Photos from before the works, shown small in one row. They do not open. Use four of one shape. */
+  beforePhotos?: ProjectImage[];
   /** Set to true when the pictures are 3D renders, not photos; the gallery is then labelled so. */
   renders?: boolean;
   /** Optional floor plan: an SVG with room numbers, and the rooms in the same order. */
@@ -61,9 +62,8 @@ export type Project = {
     noDemolition?: boolean;
     /** Own names for the four stages of the animation, when the usual ones do not fit. */
     stages?: Localized[];
-    /** Splits the room list by floor: the name of each floor and how many rooms it takes from the list. */
-    floors?: { name: Localized; rooms: number }[];
-    rooms: { name: Localized; areaM2: number }[];
+    /** Leave out to show the plan alone, in the middle of the page. */
+    rooms?: { name: Localized; areaM2: number }[];
   };
 };
 
@@ -379,19 +379,11 @@ export const projects: Project[] = [
     renders: true,
     cover: img("/images/projects/admitt/01.jpg", ADMITT_ALTS[0]),
     images: ADMITT_ALTS.map((alt, i) => img(`/images/projects/admitt/${String(i + 1).padStart(2, "0")}.jpg`, alt)),
-    beforeAfter: [
-      {
-        before: img("/images/projects/admitt/before-1.jpg", { az: "İşlərdən əvvəl giriş", en: "Entrance before the works", ru: "Вход до начала работ" }),
-        after: img("/images/projects/admitt/after-1.jpg", { az: "Giriş və gözləmə yeri", en: "Entrance and waiting area", ru: "Вход и зона ожидания" }),
-      },
-      {
-        before: img("/images/projects/admitt/before-2.jpg", { az: "İşlərdən əvvəl iclas otağının yeri", en: "Future meeting room before the works", ru: "Будущая переговорная до начала работ" }),
-        after: img("/images/projects/admitt/after-2.jpg", { az: "İclas otağı", en: "Meeting room", ru: "Переговорная" }),
-      },
-      {
-        before: img("/images/projects/admitt/before-3.jpg", { az: "İşlərdən əvvəl iş zonasının yeri", en: "Future work area before the works", ru: "Будущая рабочая зона до начала работ" }),
-        after: img("/images/projects/admitt/after-3.jpg", { az: "Açıq iş zonası", en: "Open work area", ru: "Открытая рабочая зона" }),
-      },
+    beforePhotos: [
+      img("/images/projects/admitt/before-1.jpg", { az: "Giriş və fasad pəncərələri", en: "Entrance and facade windows", ru: "Вход и окна фасада" }),
+      img("/images/projects/admitt/before-2.jpg", { az: "Gələcək iclas otağının yeri", en: "Site of the future meeting room", ru: "Место будущей переговорной" }),
+      img("/images/projects/admitt/before-3.jpg", { az: "Beton sütunlar və tirlər", en: "Concrete columns and beams", ru: "Бетонные колонны и балки" }),
+      img("/images/projects/admitt/before-4.jpg", { az: "Hündür tavanlı boş məkan", en: "Empty space with a high ceiling", ru: "Пустое помещение с высоким потолком" }),
     ],
     plan: {
       src: "/images/projects/admitt/plan.svg",
@@ -403,31 +395,7 @@ export const projects: Project[] = [
         { az: "İki mərtəbə", en: "Two floors", ru: "Два этажа" },
         { az: "Final", en: "Final", ru: "Финал" },
       ],
-      floors: [
-        { name: { az: "Birinci mərtəbə", en: "First floor", ru: "Первый этаж" }, rooms: 14 },
-        { name: { az: "İkinci mərtəbə", en: "Second floor", ru: "Второй этаж" }, rooms: 4 },
-      ],
       alt: { az: "Ofisin iki mərtəbəsinin mebel planı", en: "Furniture plan of both office floors", ru: "План двух этажей офиса с мебелью" },
-      rooms: [
-        { name: { az: "Qəbul zonası", en: "Reception", ru: "Зона приёма" }, areaM2: 28.5 },
-        { name: { az: "Dəhliz", en: "Corridor", ru: "Коридор" }, areaM2: 10.6 },
-        { name: { az: "Görüş otağı", en: "Small meeting room", ru: "Малая переговорная" }, areaM2: 8.8 },
-        { name: { az: "Görüş otağı", en: "Small meeting room", ru: "Малая переговорная" }, areaM2: 9.6 },
-        { name: { az: "Görüş otağı", en: "Small meeting room", ru: "Малая переговорная" }, areaM2: 10 },
-        { name: { az: "İclas otağı", en: "Meeting room", ru: "Переговорная" }, areaM2: 25 },
-        { name: { az: "Geyinmə otağı", en: "Locker room", ru: "Гардеробная" }, areaM2: 12.5 },
-        { name: { az: "Sanitar qovşaq", en: "Washroom", ru: "Санузел" }, areaM2: 3 },
-        { name: { az: "Sanitar qovşaq", en: "Washroom", ru: "Санузел" }, areaM2: 4.4 },
-        { name: { az: "Sanitar qovşaq", en: "Washroom", ru: "Санузел" }, areaM2: 4.4 },
-        { name: { az: "Açıq iş zonası", en: "Open work area", ru: "Открытая рабочая зона" }, areaM2: 126.5 },
-        { name: { az: "Görüş otağı", en: "Small meeting room", ru: "Малая переговорная" }, areaM2: 9.1 },
-        { name: { az: "Mətbəx", en: "Kitchen", ru: "Кухня" }, areaM2: 20 },
-        { name: { az: "Texniki otaq", en: "Utility room", ru: "Техническое помещение" }, areaM2: 8.7 },
-        { name: { az: "Açıq iş zonası", en: "Open work area", ru: "Открытая рабочая зона" }, areaM2: 117 },
-        { name: { az: "Rəhbər otağı", en: "Executive office", ru: "Кабинет руководителя" }, areaM2: 23.3 },
-        { name: { az: "Rəhbər otağı", en: "Executive office", ru: "Кабинет руководителя" }, areaM2: 20.3 },
-        { name: { az: "Rəhbər otağı", en: "Executive office", ru: "Кабинет руководителя" }, areaM2: 20.5 },
-      ],
     },
   },
 ];
