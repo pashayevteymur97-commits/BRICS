@@ -567,6 +567,256 @@ export const imageData: Record<string, ImageData> = {
     "height": 2576,
     "blurDataURL": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAAAwAgCdASoMABAAA4BaJYwCdAELZQLaY+BxgAD+sh3WdPl3TAJXyrDGD81wuWElFutZWRhbhyQUmH087A+wDJLKYhD8AAAA"
   },
+  "/images/projects/yasam-242/01.jpg": {
+    "width": 1992,
+    "height": 2200,
+    "blurDataURL": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAAAQAgCdASoOABAAA4BaJZQCdADzxw7VU60gAP6vjGrq/ZFMI8FdKTRqjE8UdNO94fwpUblMuGzKxiQ6uIUE6JHonYhwC+s2y6II1tq/9ZXfLjo+o+OPZLiMgAA="
+  },
+  "/images/projects/yasam-242/02.jpg": {
+    "width": 1992,
+    "height": 2200,
+    "blurDataURL": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAADwAQCdASoOABAAA4BaJZQCdACXtu9/+uAA/o2waO78uGXPCYGj6zNe4HIRrlbpelLPvLp0jznAquF8NCKP5iL2R0kcktFxZ7CiZQ40ntaWJDe6c7pnOrTJ4qNiAAAA"
+  },
+  "/images/projects/yasam-242/03.jpg": {
+    "width": 1992,
+    "height": 2200,
+    "blurDataURL": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAADQAQCdASoOABAAA4BaJQBOgCE2GXRYbAD+kYuCRHsrfPcGtjcIX4Lej0P/o9A5y+b1m08UA/9C+hdpoSNMlbbmD0CEd31tulujFP7zPKpHacI+lTsAAA=="
+  },
+  "/images/projects/yasam-242/04.jpg": {
+    "width": 1992,
+    "height": 2200,
+    "blurDataURL": "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAAAQAgCdASoOABAAA4BaJZQCdADDIdC0922AAP5b2ghKwTYBjkZtnznzHuwH1nhYivDmsK6wr9cclgLYvsxRccb+qvhVAUWKvCgBblLvOvl+4UsL3CNX6ORjtScK8hshFYT6QC6LWx9s4DuBbXIAAA=="
+  },
+  "/images/projects/yasam-242/05.jpg": {
+    "width": 2000,
+    "height": 2175,
+    "blurDataURL": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAADQAQCdASoPABAAA4BaJZQC7AENwjVLUAD33pchlysjbJ43lS8A/tSb3Izf1G+que3w0rNO+PzCUdXeK/2nYwprljtCONGpH7mCZQmNc+V5S8BoKroT/03AELq+OkAA"
+  },
+  "/images/projects/yasam-242/06.jpg": {
+    "width": 1992,
+    "height": 2200,
+    "blurDataURL": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAABQAgCdASoOABAAA4BaJYwCdAEe4RlDv3jnd4AA/eMikNvX5c4FT0NXs3v95eh5+D8cP3RIKvyxtYWQIdvvQolSlfxIzF5owD1CS4IXoaMz7oKpz203BGM7x6xeONqytIiw0E5kVa6E3SqAAAA="
+  },
+  "/images/projects/yasam-242/07.jpg": {
+    "width": 1948,
+    "height": 2200,
+    "blurDataURL": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAAAwAgCdASoOABAAA4BaJQBOgCPdXzPn0rwOGAD+kXW5zbe6uQ4ufsqeWwYza8xdtNELW04zis8+4W4gf77Wj4Kg7sZbvVw9Ma7Vml3QcSfyJ5Mnr4+uU+LoaXmSs6flOXVHvem5+MEDYAAA"
+  },
+  "/images/projects/yasam-242/08.jpg": {
+    "width": 1938,
+    "height": 2200,
+    "blurDataURL": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAABQAgCdASoOABAAA4BaJYwCdAYwTvWALsA1hAAA9q9/htk8idtD83kaIbYvEl7Nr2CPkMrP41xt/uWNWfIPogEZdplGZ4LItxiLiuUONePE8rUihhGiizl4nWRObG5tTiAAAA=="
+  },
+  "/images/projects/yasam-242/09.jpg": {
+    "width": 1711,
+    "height": 2200,
+    "blurDataURL": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAAAwAgCdASoMABAAA4BaJZQCw7ELMb0pLff6AAD+3yJP9Osbk6N6w1aULVQazf1thzY38Mb9rt3UUfNL/YSIJTq9/tT9bQfCTqyGV6HKaNe1AAAA"
+  },
+  "/images/projects/yasam-242/10.jpg": {
+    "width": 1691,
+    "height": 2200,
+    "blurDataURL": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAAAwAgCdASoMABAAA4BaJYwCdAD1dvPB6e5+oAD+q+UDFlXO9xgtjInikQ13zKjgbbT7QvzwdrnoM933Q7jmjiTlLiwSUayvUPlNo/FhU+GvO7jnRWIR4VEjWzY/tCWSteAQAA=="
+  },
+  "/images/projects/yasam-242/11.jpg": {
+    "width": 1641,
+    "height": 2200,
+    "blurDataURL": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADwAQCdASoMABAAA4BaJYwCdADcpx/uDQAA/pQbnHG6Lg0TTN+Y2jSZ1x6GrL+X8L5rbfqgWqjNqJ+LDowRtTsvcmMnHkFNbES0PJlQtbC06BQA"
+  },
+  "/images/projects/yasam-242/12.jpg": {
+    "width": 1641,
+    "height": 2200,
+    "blurDataURL": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAAAwAgCdASoMABAAA4BaJZQCw7EOcxw93ssFQAD33qIsyOhVAuqnVL+RiM6a2/Iu+Mw5DQIL936vGJfT7FYz9Q2gQa5xi5oJhsimeaV990AAAA=="
+  },
+  "/images/projects/yasam-242/13.jpg": {
+    "width": 1641,
+    "height": 2200,
+    "blurDataURL": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAAAQAgCdASoMABAAA4BaJYwCdAEekn5vnkNQAOIHrjLfd6d9qCSFFVfl2Ti4Im4ksFw7MYSmH8fjGN8bJFbZ/c7JsUFmlNfa6AKIGh30vH243sdnqDPmBLAA"
+  },
+  "/images/projects/yasam-242/14.jpg": {
+    "width": 1641,
+    "height": 2200,
+    "blurDataURL": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAAAwAgCdASoMABAAA4BaJYwCdAD7FogkOYOoQAD+scpZJhnYF/f6lr+6cHxYuT5ZGnbUdLjdsuYJLDWKf1AOjWCiTxnYExpotWAxgrUILPCmcoBdgAA="
+  },
+  "/images/projects/yasam-242/15.jpg": {
+    "width": 1641,
+    "height": 2200,
+    "blurDataURL": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAAAQAgCdASoMABAAA4BaJYwCdAD0PRyON9OAAPzhzWd78QV49IhzNfEc2diStQiVTeEl5an/uStgWiirvlSv9dR5gllhg/IBJTuVodZK2+JjcDyLAAA="
+  },
+  "/images/projects/yasam-242/16.jpg": {
+    "width": 1641,
+    "height": 2200,
+    "blurDataURL": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAADwAQCdASoMABAAA4BaJYwCdADaPEOJXoAA/ptTVJROwIeJcWJZEj2z9mLRF66niISYBnII97e5YEl/VQ7N8bewROIVqrSEMNlLpUCXzu+VPHIYlXroAA=="
+  },
+  "/images/projects/yasam-242/17.jpg": {
+    "width": 1711,
+    "height": 2200,
+    "blurDataURL": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAAAQAgCdASoMABAAA4BaJQBOgCFXjuFSEM2AAMyhVx2m3ChHLh+Ju+5fWPxtss7O45vIKICGAb3TIsfYYiXy18KyZMPRNBvMSUtKn/kXRq5PzOIxwAA="
+  },
+  "/images/projects/yasam-242/18.jpg": {
+    "width": 1706,
+    "height": 2200,
+    "blurDataURL": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAAAwAgCdASoMABAAA4BaJQBOgCK3nFBQ5ngwAADMGAyTeatFB/J513Tybod4usd+mN+4jFdIgpl6UrLpTXLMtCdqd+8mTC9W0WSMDTum5CpinJ1uKG2AAA=="
+  },
+  "/images/projects/yasam-242/19.jpg": {
+    "width": 1711,
+    "height": 2200,
+    "blurDataURL": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAAAQAgCdASoMABAAA4BaJYwCdAELXbCSqAxAAP7xni9dOxfQWsJ5u31fDD9/aKefKg26DMpBjLvfMKB2O44bUER6yaoAGh9CW2u7BT4YuZ72YygeqL6QAA=="
+  },
+  "/images/projects/yasam-242/20.jpg": {
+    "width": 1711,
+    "height": 2200,
+    "blurDataURL": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAAAQAgCdASoMABAAA4BaJYwCdAEDfVSYQjoAAP6GAHl7U0X56wEDx9WmsBqL5OCs9cw6B8OFHEs0A9CstArZpvSASfitR/fvjoLqWYaAAAA="
+  },
+  "/images/projects/yasam-242/21.jpg": {
+    "width": 1711,
+    "height": 2200,
+    "blurDataURL": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAADwAQCdASoMABAAA4BaJYwCdAERAxKOZigA+50y5ksaCGbbLuFKmo5smQl53dBRHl33U1GxUX3u3pNjzhky5aytd5QKswqr4rb2AE15ca16R6SYIp3Jy74VAAA="
+  },
+  "/images/projects/yasam-242/22.jpg": {
+    "width": 1748,
+    "height": 2200,
+    "blurDataURL": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADwAQCdASoNABAAA4BaJQBOgCG/EiPKDYAA/LGNUcN/MC2J94wHeUTev1ZvVTLBPrTd/NkUhzGcGZfo7xA04+YphdMLpcFM1zzp92hGGQOwCwAA"
+  },
+  "/images/projects/yasam-242/23.jpg": {
+    "width": 2000,
+    "height": 2067,
+    "blurDataURL": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAAAQAgCdASoQABAAA4BaJYwCdAEQ11gt6p0AAP7iRwMtadFqtC1WggaT2mrUMF+J4z++lCgcWq5nI1xkd0vzd6kNaHCo18r2zR1KKuKmCZkYy6CSmBZEENg6Fzp+XxEc1ioUhIZ+QVMtcwAA"
+  },
+  "/images/projects/yasam-242/24.jpg": {
+    "width": 2000,
+    "height": 2160,
+    "blurDataURL": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAABQAgCdASoPABAAA4BaJYwCdBpgA8eCx/gK0AAA+NtdED6msAyoK9evBtrkIHiqKPj1ODPQgzj6lUXLgrBKbmEwimqUifP11Cvs1pQprPK0pLeessxXuoVjiImxjNjFKongdbmRVgC7xGOAAAA="
+  },
+  "/images/projects/yasam-242/25.jpg": {
+    "width": 1825,
+    "height": 2200,
+    "blurDataURL": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAADwAQCdASoNABAAA4BaJZQCdAD7FhdncIAA+XCG9PDfQ7zr1fwHjWTBR2dp6Jdfdp+TJFDvNRAuOzbuAD0Kmub/tuHcqe+U9BZguPLUzt75CX72GUxiDF08TlwAAA=="
+  },
+  "/images/projects/yasam-242/26.jpg": {
+    "width": 1830,
+    "height": 2200,
+    "blurDataURL": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAAAwAgCdASoNABAAA4BaJYwCdAEQXf/F9Ck2AAD8j+PVVDywX7/OyF38gJn2oRymv1YDIUDCr/EUXExM7gnq3arayt6aRRqGeeqL/sKQU7jCaNU8kmFW71sAAAA="
+  },
+  "/images/projects/yasam-242/27.jpg": {
+    "width": 1633,
+    "height": 2200,
+    "blurDataURL": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAAAwAgCdASoMABAAA4BaJZQCdAD6I9gHHJmpAAD5Tzq/tDJakZ2Nl0ylrah3OzLrSVMXBXHP9Op67IbkdGz8UdQGnQOqAy5HTQIfX2K6YAPfO9xVxQN90YFG0PNE7EVv+glLef5/XY10AAAA"
+  },
+  "/images/projects/yasam-242/28.jpg": {
+    "width": 1639,
+    "height": 2200,
+    "blurDataURL": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAADQAQCdASoMABAAA4BaJZQCdAD0G0XgAAD+V10iev2O+dBeXkDG3493dg/NOxe+oRSl/GUzTXpK/zkWrRvdO4BQcRqMa3y+9vYzzAL/jWuhELsFP2N59lNWKewAAA=="
+  },
+  "/images/projects/yasam-242/29.jpg": {
+    "width": 1625,
+    "height": 2200,
+    "blurDataURL": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAADwAQCdASoMABAAA4BaJQBOgB6uqcFhfAAA/u+G2eSPkRgbBqdmsjwrKk/UVT5ilBfxsS/vUB3eCKEzEY+hSzP1Oa5P0uux7XAAAA=="
+  },
+  "/images/projects/yasam-242/30.jpg": {
+    "width": 1625,
+    "height": 2200,
+    "blurDataURL": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAAAwAgCdASoMABAAA4BaJQBOgBuuXC7kUiFagAD+2h5JS2NUTPMoF2GSsQLPRFzPMx3zACHe4tVg1QU4tleBtzzu1VBpLcWS7XTbvn3We/YcCMNbqVemuYAA"
+  },
+  "/images/projects/yasam-242/31.jpg": {
+    "width": 1548,
+    "height": 2200,
+    "blurDataURL": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAAAQAgCdASoLABAAA4BaJYwCdADdbOJk8EwAAOGSK6VVZBSiggR0ptnZnR+/7KHoed6E6y14bDdfhgXCGB6/4EYaM7J2GAAA"
+  },
+  "/images/projects/yasam-242/32.jpg": {
+    "width": 1548,
+    "height": 2200,
+    "blurDataURL": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAAAQAgCdASoLABAAA4BaJQBOgB6RrOwKy1QAAP6v8lpkegM8ClfcGoULIXhPTGbOYy5yczfMMZNnETY8nN6ZP5PImO2QWTvEAAA="
+  },
+  "/images/projects/yasam-242/33.jpg": {
+    "width": 1548,
+    "height": 2200,
+    "blurDataURL": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAADwAQCdASoLABAAA4BaJQBOgCL9XKreMsAA/ta/eFltTAwfho3nACf5IceMQ7KHlGIO2ToI1D1iKPqOsOMCtIhBCZ8gAA=="
+  },
+  "/images/projects/yasam-242/34.jpg": {
+    "width": 1548,
+    "height": 2200,
+    "blurDataURL": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAACwAQCdASoLABAAA4BaJYwCdADdA0AAAM49twDxCEC301gVfw+qVFpS0Ivva45dKzV37Z2Rsfvb4iMg+LlCbpwAAAA="
+  },
+  "/images/projects/yasam-242/35.jpg": {
+    "width": 1788,
+    "height": 2200,
+    "blurDataURL": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAACwAQCdASoNABAAA4BaJZQCdACIKFqwAP5fZcUVwdhtI1v2onxW7WeYN/XgNo0zLsaqk1jUIGjdwyv3ypCCE6NPsCZqB2nsAAA="
+  },
+  "/images/projects/yasam-242/36.jpg": {
+    "width": 1788,
+    "height": 2200,
+    "blurDataURL": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAADwAQCdASoNABAAA4BaJQBOgCKltT9+vwAA/mp5QLfajmYblhH5sGHqXJuAvI2HOeXyD0TQOoj/NDZPKJWYCfqu5fGOr08nZSgmKe8r88ElqMhD6jngAA=="
+  },
+  "/images/projects/yasam-242/37.jpg": {
+    "width": 2000,
+    "height": 2106,
+    "blurDataURL": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAADwAQCdASoPABAAA4BaJQBOgBujJHMPkaAA/sbl0tyhfEXxClGZILibRZyo9uLCQAQ71kWJjK754yA0sBMCDgnLllFnjmf1NOfpBJ4MpVV04ba75+j6VOwAAAA="
+  },
+  "/images/projects/yasam-242/38.jpg": {
+    "width": 1835,
+    "height": 2200,
+    "blurDataURL": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAADwAQCdASoNABAAA4BaJYwCdADC9i9c+oAA/puTtZHfZGHFXCCRvLnDErLsp8QqupoA5ML1eXr4p2UqSvs9chS+JZrFgn9mt3OMRxU3ZM13XfNBP2BQAA=="
+  },
+  "/images/projects/yasam-242/39.jpg": {
+    "width": 1355,
+    "height": 2200,
+    "blurDataURL": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAADQAQCdASoKABAAA4BaJZgCdADZTkWzQAD+lOBiMcbBFHnLP9JxVDE+ZBEgzmlrFtO1tEACxWKQlFt7qxT1RD/a7kpXFgvYfVhyaj/8QraX3F+QAAA="
+  },
+  "/images/projects/yasam-242/40.jpg": {
+    "width": 1333,
+    "height": 2200,
+    "blurDataURL": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAAAQAgCdASoKABAAA4BaJYgCdADbPpsyIy0AAPjPTwjtFz96y7CIJubYA5iUNvvqY3mZnU4DvWiyKPG7AwAAAA=="
+  },
+  "/images/projects/yasam-242/41.jpg": {
+    "width": 1796,
+    "height": 2200,
+    "blurDataURL": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADwAQCdASoNABAAA4BaJQBOgCFlO/y0VYgA/IiB6wsnZ/80wGPtON0COvvda8Amwisea/+o9Lx9qh2HJFoA1Xb9WleRzc+XsQ64EqwAAAA="
+  },
+  "/images/projects/yasam-242/42.jpg": {
+    "width": 1796,
+    "height": 2200,
+    "blurDataURL": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAACwAQCdASoNABAAA4BaJQBOgBuZEXCAAP6b780PxBVrIzaV24F7+pM6nWF4gEK2/wzZou3nxevbLCkVSKbTwAorLqPvF6CP2BQAAA=="
+  },
+  "/images/projects/yasam-242/43.jpg": {
+    "width": 1796,
+    "height": 2200,
+    "blurDataURL": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADwAQCdASoNABAAA4BaJQBOgBtsEhVfJAAA/IsoTQOi8rx1sTGq8er8w6rf0YLOCJrT5wiXeo5vqVDPncLFXxpC8EB3XgzcW8dQSgAA"
+  },
+  "/images/projects/yasam-242/44.jpg": {
+    "width": 1796,
+    "height": 2200,
+    "blurDataURL": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAADwAQCdASoNABAAA4BaJYwCdACvjiS2iYAA90gZft8IFO9VaDO9hIxZ1uDjt2/CGMWl3aloOiNANeEiBr+dw26jJbxwAA=="
+  },
+  "/images/projects/yasam-242/45.jpg": {
+    "width": 1591,
+    "height": 2200,
+    "blurDataURL": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAAAwAgCdASoMABAAA4BaJYwCdAEO3PdXaRmAAAD8eSeudmrEJiUHJ45mUyqghnmdCJMHC138JwefoKk2xTTZqNd2FaVT1i6wftdtF89kXhmyHsAA"
+  },
+  "/images/projects/yasam-242/46.jpg": {
+    "width": 1591,
+    "height": 2200,
+    "blurDataURL": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADQAQCdASoMABAAA4BaJYwCdADhgzpL8ADOJWaFC4XMYOep6qSlKv7p1CRZVvN5Dj74c96iu2aAy76Iye87PTuCmGKUk1y2ALN0/ydbihtgAA=="
+  },
+  "/images/projects/yasam-242/47.jpg": {
+    "width": 1309,
+    "height": 2200,
+    "blurDataURL": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAADQAQCdASoJABAAA4BaJYwCdADdK9P4AADOMXCPuutSf6BGmfR9h+GQ49Yh8hwwxdPFdz1U+h7Dc9Gzk63FD0QAAAA="
+  },
+  "/images/projects/yasam-242/48.jpg": {
+    "width": 1309,
+    "height": 2200,
+    "blurDataURL": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAADwAQCdASoJABAAA4BaJYwCdADdIVnT8AAA/AiGwBAj17aDS5W6q6OqllwkAwhlei0bzOqREVcdKsIwnSuHqoDS8fJ1uKG2AAA="
+  },
+  "/images/projects/yasam-242/49.jpg": {
+    "width": 1650,
+    "height": 2200,
+    "blurDataURL": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAAAwAgCdASoMABAAA4BaJQBdgMXrtRu0Bv7ihAD+uEW5OJy3CYn3QDD1BGGEgGR8lvhUmXA/PlH+hp9Sv+FlF1m+K4ta13oBCp0uK/jo6yukzIEaiCQMbr4vcXqBNCOv3tpawNNwsuaAAA=="
+  },
+  "/images/projects/yasam-242/50.jpg": {
+    "width": 1650,
+    "height": 2200,
+    "blurDataURL": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAAAwAgCdASoMABAAA4BaJYgC7AD7K5Y2XLbrAAD+idVucEL7dooKNsNx+ksXC1/IrDhzMuyv1sVskCDXMJJte+1//fMBxLSIiUY4VCD6yUrfkiyHipVmfCnXux8vo3H2kmra8147UlXnUkdpAAA="
+  },
   "/images/projects/zirve-171/01.jpg": {
     "width": 1875,
     "height": 2500,
