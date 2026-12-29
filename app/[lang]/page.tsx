@@ -87,7 +87,7 @@ export default async function HomePage({ params }: PageProps<"/[lang]">) {
       </section>
 
       {/* Directions: large type list, one line per project category */}
-      <section className="pb-8">
+      <section>
         <div className="container-page">
           <p className="eyebrow" data-reveal>
             {t.directionsEyebrow}
@@ -114,10 +114,9 @@ export default async function HomePage({ params }: PageProps<"/[lang]">) {
       </section>
 
       {/* All projects: full-width bands */}
-      <section className="pt-20 pb-20 lg:pt-28 lg:pb-32">
-        <div className="container-page pb-10 lg:pb-14">
-          <h2 className="text-3xl sm:text-5xl">{dict.nav.portfolio}</h2>
-        </div>
+      {/* Same space above and below as between the manifesto and the directions (the footer adds its own top margin). */}
+      <section className="pt-24 pb-8 lg:pt-40 lg:pb-20">
+        <h2 className="sr-only">{dict.nav.portfolio}</h2>
         <ProjectRows projects={projects.map((p) => toCard(p, lang, dict))} />
       </section>
 
