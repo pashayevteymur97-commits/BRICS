@@ -219,7 +219,7 @@ const MIRVARI_ALTS: Localized[] = [
   { az: "Yemək zonası və vitrin", en: "Dining area and display cabinet", ru: "Столовая зона и витрина" },
 ];
 
-// Same for /images/projects/capital-50/01.jpg, 02.jpg, ...
+// Same for /images/projects/capital-44/01.jpg, 02.jpg, ...
 const CAPITAL_ALTS: Localized[] = [
   { az: "Giriş, işıqlı yarımdairə güzgü", en: "Entrance with a backlit half-round mirror", ru: "Прихожая и зеркало-полукруг с подсветкой" },
   { az: "Girişdən mətbəxə baxış", en: "View from the entrance to the kitchen", ru: "Вид из прихожей на кухню" },
@@ -243,14 +243,14 @@ const CAPITAL_ALTS: Localized[] = [
 
 export const projects: Project[] = [
   {
-    slug: "capital-50",
+    slug: "capital-44",
     category: "residential",
     style: MODERN_CLASSIC,
     featured: true,
     year: 2026,
     areaM2: 44,
     location: { az: "Bakı", en: "Baku", ru: "Баку" },
-    title: { az: "CAPITAL 50", en: "CAPITAL 50", ru: "CAPITAL 50" },
+    title: { az: "CAPITAL 44", en: "CAPITAL 44", ru: "CAPITAL 44" },
     summary: {
       az: "Kiçik mənzildə sakit müasir klassika.",
       en: "Calm modern classic in a small apartment.",
@@ -262,12 +262,12 @@ export const projects: Project[] = [
       ru: "Небольшая квартира в Баку, оформленная в стиле современной классики. Тонкие молдинги на стенах и спокойные пропорции отсылают к классике, а гладкие фасады, скрытая подсветка и мебель простых форм придают интерьеру современный вид.\n\nПрихожая, кухня и гостиная открыты друг другу, поэтому квартира кажется просторнее и светлее. Бежевые и серые тона, фактура камня и светлое дерево объединяют все комнаты, а терракотовые и чёрные детали придают интерьеру характер. В результате получилось спокойное и цельное пространство, в котором продуман каждый квадратный метр.",
     },
     renders: true,
-    cover: img("/images/projects/capital-50/08.jpg", CAPITAL_ALTS[7]),
+    cover: img("/images/projects/capital-44/08.jpg", CAPITAL_ALTS[7]),
     coverPosition: "50% 80%",
     headerPosition: "50% 80%",
-    images: CAPITAL_ALTS.map((alt, i) => img(`/images/projects/capital-50/${String(i + 1).padStart(2, "0")}.jpg`, alt)),
+    images: CAPITAL_ALTS.map((alt, i) => img(`/images/projects/capital-44/${String(i + 1).padStart(2, "0")}.jpg`, alt)),
     plan: {
-      src: "/images/projects/capital-50/plan.svg",
+      src: "/images/projects/capital-44/plan.svg",
       width: 365,
       height: 449,
       listTop: "1.8%",
