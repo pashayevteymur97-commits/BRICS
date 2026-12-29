@@ -160,7 +160,7 @@ export default async function ProjectPage({ params }: PageProps<"/[lang]/portfol
         {project.plan ? (
           <section className="container-page mt-20 lg:mt-28" aria-labelledby="plan">
             <h2 id="plan" className="text-4xl">
-              {t.plan}
+              {project.plan.title?.[lang] ?? t.plan}
             </h2>
             <div className="mt-8 grid gap-10 lg:grid-cols-12 lg:items-start">
               <div

@@ -54,6 +54,8 @@ export type Project = {
   renders?: boolean;
   /** Optional floor plan: an SVG with room numbers, and the rooms in the same order. */
   plan?: {
+    /** Replaces the usual heading "Plan", e.g. for the drawing of a trade stand. */
+    title?: Localized;
     src: string;
     width: number;
     height: number;
@@ -364,7 +366,54 @@ const JEFF_ALTS: Localized[] = [
   { az: "Çəhrayı sanitar qovşaq", en: "Pink washroom", ru: "Розовый санузел" },
 ];
 
+// Same for /images/projects/oukitel/01.jpg, 02.jpg, ...
+const OUKITEL_ALTS: Localized[] = [
+  { az: "İşıqlı dalğa xətti olan piştaxta", en: "Counter with a glowing wave", ru: "Стойка со светящейся волной" },
+  { az: "Piştaxtanın ön görünüşü", en: "Front view of the counter", ru: "Стойка, вид спереди" },
+  { az: "Piştaxta və uzun ekran", en: "Counter with a long screen", ru: "Стойка с длинным экраном" },
+  { az: "Piştaxtada telefonların düzülüşü", en: "Phones displayed on the counter", ru: "Выкладка телефонов на стойке" },
+  { az: "Dairəvi stend və silindrik ekran", en: "Round stand with a cylinder screen", ru: "Круглый стенд с цилиндрическим экраном" },
+  { az: "Dairəvi stenddə planşetlər və saatlar", en: "Tablets and watches on the round stand", ru: "Планшеты и часы на круглом стенде" },
+  { az: "Dairəvi stendin ön görünüşü", en: "Front view of the round stand", ru: "Круглый стенд, вид спереди" },
+  { az: "Dairəvi stendin yuxarıdan görünüşü", en: "Round stand from above", ru: "Круглый стенд, вид сверху" },
+];
+
 export const projects: Project[] = [
+  {
+    slug: "oukitel",
+    category: "commercial",
+    style: { az: "Müasir üslub", en: "Modern", ru: "Современный" },
+    featured: true,
+    year: 2024,
+    title: { az: "OUKITEL", en: "OUKITEL", ru: "OUKITEL" },
+    summary: {
+      az: "Elektronika brendi üçün iki satış stendi.",
+      en: "Two display stands for an electronics brand.",
+      ru: "Два торговых стенда для бренда электроники.",
+    },
+    description: {
+      az: "Smartfon brendi üçün iki satış stendi vahid üslubda hazırlanıb. Uzun piştaxtanın fasadını ağ və narıncı səthləri ayıran işıqlı dalğa bəzəyir, üstündə isə telefonlar hər iki tərəfdən ekran boyunca düzülür. İkinci stend dairəvidir: planşetlər və saatlar silindrik ekranın ətrafında yerləşir və alıcı onlara istənilən tərəfdən yaxınlaşa bilir.\n\nBrendin narıncı rəngi ağ səthlər və isti işıqla tarazlaşdırılıb. Dairəvi stendin şaquli reykaları formaya ritm verir, gizli işıqlandırma isə stendləri uzaqdan seçilən edir. Nəticədə məhsulu ön plana çıxaran və brendi dərhal tanıdan ticarət avadanlığı yaranıb.",
+      en: "The two display stands for a smartphone brand share one design. A glowing wave separates the white and orange surfaces on the front of the long counter, and phones line both sides of the screen on top. The second stand is round: tablets and watches sit around a cylinder screen, so customers can approach from any side.\n\nThe brand's orange is balanced by white surfaces and warm light. Vertical slats give rhythm to the round stand, and concealed lighting makes both pieces stand out from a distance. The result is retail furniture that puts the product first and makes the brand easy to recognise.",
+      ru: "Два торговых стенда для бренда смартфонов выполнены в едином стиле. Фасад длинной стойки украшает светящаяся волна, которая разделяет белую и оранжевую поверхности, а телефоны расположены с двух сторон вдоль экрана. Второй стенд круглый: планшеты и часы стоят вокруг цилиндрического экрана, и подойти к ним можно с любой стороны.\n\nФирменный оранжевый цвет уравновешивают белые поверхности и тёплый свет. Вертикальные рейки задают ритм круглому стенду, а скрытая подсветка делает оба стенда заметными издалека. В результате получилось торговое оборудование, которое выводит товар на первый план и делает бренд узнаваемым.",
+    },
+    renders: true,
+    coverPosition: "50% 68%",
+    headerPosition: "50% 66%",
+    cover: img("/images/projects/oukitel/01.jpg", OUKITEL_ALTS[0]),
+    images: OUKITEL_ALTS.map((alt, i) => img(`/images/projects/oukitel/${String(i + 1).padStart(2, "0")}.jpg`, alt)),
+    plan: {
+      title: { az: "Çertyoj", en: "Drawing", ru: "Чертёж" },
+      src: "/images/projects/oukitel/drawing.svg",
+      width: 906,
+      height: 609,
+      stages: [
+        { az: "Kontur", en: "Outline", ru: "Контур" },
+        { az: "Materiallar", en: "Materials", ru: "Материалы" },
+        { az: "İşıqlandırma", en: "Lighting", ru: "Подсветка" },
+      ],
+      alt: { az: "İki stendin ön və yuxarıdan görünüşü", en: "Front and top views of the two stands", ru: "Вид двух стендов спереди и сверху" },
+    },
+  },
   {
     slug: "jeff",
     category: "commercial",

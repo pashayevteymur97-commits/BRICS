@@ -772,6 +772,46 @@ export const imageData: Record<string, ImageData> = {
     "height": 2291,
     "blurDataURL": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAAAQAgCdASoOABAAA4BaJYwCdAD0kHmVIh4AAP7rMryteZcIy4Es0MAt5dQ6s+wQ4E7uDRX9Flw6FvqveLJCNSQMuMjmw7Fzf4lZ9uEFqHfd5XSOVI0D0IAA"
   },
+  "/images/projects/oukitel/01.jpg": {
+    "width": 1910,
+    "height": 2300,
+    "blurDataURL": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAADwAQCdASoNABAAA4BaJQBOgCIBI/c+3oAA/kCBVWCot62nhYzEQUpdOdhuR9difmhaxDnjAHBvxSlWc0bPTwgA"
+  },
+  "/images/projects/oukitel/02.jpg": {
+    "width": 1910,
+    "height": 2300,
+    "blurDataURL": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAADwAQCdASoNABAAA4BaJYgCdAD0H+gIKwAA/uXqdwDDVi1HDvWtvRSuF8fLq1HGVnk4LZKlGFzIsEM+faBPOtCHAAA="
+  },
+  "/images/projects/oukitel/03.jpg": {
+    "width": 1910,
+    "height": 2300,
+    "blurDataURL": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAADQAQCdASoNABAAA4BaJQBOgB6EnBPzgAD9dtm2kswgPlbtuG9zjHPUM+5HXr8ARphNMwZbG5X4ZzEksTtLZTjZG/ZAAA=="
+  },
+  "/images/projects/oukitel/04.jpg": {
+    "width": 1910,
+    "height": 2300,
+    "blurDataURL": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAADQAQCdASoNABAAA4BaJQBOgB5QgSuIIAD+6fVd8kHhv+Urfd/0pMnFNhlwuAEY1E14Det5u3iCZCHJIIf1rsBi/AAAAA=="
+  },
+  "/images/projects/oukitel/05.jpg": {
+    "width": 1910,
+    "height": 2300,
+    "blurDataURL": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAAAQAgCdASoNABAAA4BaJYwCdAD0qlrBJOYAAP6DzU2szHzSHdQ2IhXI0lySmnPJdt8hnCvRgAP6t5x/pNxFSt6/N9jbfKU98kMLIuVTmmTtFYMoAAA="
+  },
+  "/images/projects/oukitel/06.jpg": {
+    "width": 1910,
+    "height": 2300,
+    "blurDataURL": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAAAQAgCdASoNABAAA4BaJQAAW6HG3qM5OmgAAP7H4DAZZMSHp3N9OIYvhaD+56mq69tzbWpNbECOgbMSjw8rbj/a+ctQDjtvZ+SWei5UHhUC+IHJGUAAAA=="
+  },
+  "/images/projects/oukitel/07.jpg": {
+    "width": 1910,
+    "height": 2300,
+    "blurDataURL": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAACwAQCdASoNABAAA4BaJQBOgB5GkQNAAMqR1QCF2IEcX4rdt9W2Bed5OGrsKQCH1SwlOuVw/mO/vniFkTGw67K84wGAAA=="
+  },
+  "/images/projects/oukitel/08.jpg": {
+    "width": 1910,
+    "height": 2300,
+    "blurDataURL": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADQAQCdASoNABAAA4BaJYwCsAEOJi3ygAD+04TVsIf89B+t29FsnMBEkxh3E60DCfMxnBKjnf2PwV3ePxB+saHBr5KVHTALnbAO2gbhMAA="
+  },
   "/images/projects/qraf-116/01.jpg": {
     "width": 2000,
     "height": 2334,
