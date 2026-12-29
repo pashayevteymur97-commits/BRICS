@@ -10,7 +10,6 @@ import {
   privacySections,
   privacyUpdated,
 } from "@/data/privacy";
-import { SectionHeading } from "@/components/SectionHeading";
 
 export async function generateMetadata({ params }: PageProps<"/[lang]/privacy">): Promise<Metadata> {
   const { lang } = await params;
@@ -29,9 +28,12 @@ export default async function PrivacyPage({ params }: PageProps<"/[lang]/privacy
 
   return (
     <section className="container-page pt-12 pb-20 lg:pt-20 lg:pb-28">
-      <SectionHeading as="h1" eyebrow={privacyUpdated[lang]} title={privacyLabel[lang]}>
-        <p>{privacyIntro[lang]}</p>
-      </SectionHeading>
+      <div className="max-w-3xl" data-reveal>
+        <p className="eyebrow">{privacyUpdated[lang]}</p>
+        {/* Smaller than other page titles: "КОНФИДЕНЦИАЛЬНОСТИ" is one long word. */}
+        <h1 className="mt-4 text-[1.7rem] leading-[1.15] hyphens-auto sm:text-4xl lg:text-5xl">{privacyLabel[lang]}</h1>
+        <p className="mt-6 text-base leading-relaxed text-muted sm:text-lg">{privacyIntro[lang]}</p>
+      </div>
 
       <div className="mt-16 max-w-3xl border-t border-ink/15 lg:mt-20">
         {privacySections.map((s) => (
