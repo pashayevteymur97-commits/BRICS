@@ -18,7 +18,7 @@ export async function generateMetadata({ params }: PageProps<"/[lang]/privacy">)
   return pageMetadata({
     locale: lang,
     path: "/privacy",
-    title: `${privacyLabel[lang]} | ${site.name}`,
+    title: privacyLabel[lang],
     description: privacyIntro[lang],
   });
 }
