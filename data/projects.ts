@@ -522,6 +522,7 @@ export const projects: Project[] = [
     },
     renders: true,
     cover: img("/images/projects/badamdar-159/01.jpg", BADAMDAR_ALTS[0]),
+    headerPosition: "50% 65%",
     images: BADAMDAR_ALTS.map((alt, i) => img(`/images/projects/badamdar-159/${String(i + 1).padStart(2, "0")}.jpg`, alt)),
     plan: {
       src: "/images/projects/badamdar-159/plan.svg",
