@@ -348,21 +348,10 @@
   }
 }
 
-/* Contact page: the bronze B draws itself, then the door and the words appear */
-.contact-mark-line {
-  stroke-dasharray: 1;
-  stroke-dashoffset: 1;
-  animation: contact-draw 2.6s var(--ease-soft) 0.3s forwards;
-}
-.contact-mark-door,
+/* Contact page: the words under the 3D B appear once it has drawn itself */
 .contact-mark-words {
   opacity: 0;
   animation: contact-fade 1.2s ease 2.4s forwards;
-}
-@keyframes contact-draw {
-  to {
-    stroke-dashoffset: 0;
-  }
 }
 @keyframes contact-fade {
   to {
@@ -370,11 +359,8 @@
   }
 }
 @media (prefers-reduced-motion: reduce) {
-  .contact-mark-line,
-  .contact-mark-door,
   .contact-mark-words {
     animation: none;
-    stroke-dashoffset: 0;
     opacity: 1;
   }
 }
