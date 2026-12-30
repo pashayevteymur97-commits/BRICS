@@ -44,7 +44,6 @@ export default async function HomePage({ params }: PageProps<"/[lang]">) {
   if (!hasLocale(lang)) notFound();
   const dict = await getDictionary(lang);
   const t = dict.home;
-  const counts = Object.fromEntries(categories.map((c) => [c, projects.filter((p) => p.category === c).length]));
 
   return (
     <>
@@ -95,18 +94,22 @@ export default async function HomePage({ params }: PageProps<"/[lang]">) {
           <ul className="mt-8 border-t border-ink/10">
             {categories.map((c, i) => (
               <li key={c} data-reveal style={{ "--reveal-delay": `${i * 90}ms` } as React.CSSProperties}>
-                <Link
-                  href={`/${lang}/portfolio`}
-                  className="group flex items-baseline justify-between gap-6 border-b border-ink/10 py-6 transition-colors lg:py-8"
-                >
-                  <span className="min-w-0 text-[1.7rem] font-light tracking-[-0.01em] break-words text-ink/80 uppercase transition-all duration-500 group-hover:translate-x-3 group-hover:text-ink sm:text-5xl lg:text-7xl">
+                {/* A category with no projects yet is shown, but leads nowhere. */}
+                {projects.some((p) => p.category === c) ? (
+                  <Link
+                    href={`/${lang}/portfolio?category=${c}`}
+                    className="group flex items-baseline justify-between gap-6 border-b border-ink/10 py-6 transition-colors lg:py-8"
+                  >
+                    <span className="min-w-0 text-[1.7rem] font-light tracking-[-0.01em] break-words text-ink/80 uppercase transition-all duration-500 group-hover:translate-x-3 group-hover:text-ink sm:text-5xl lg:text-7xl">
+                      {dict.portfolio.categories[c]}
+                    </span>
+                    <ArrowRight className="size-5 shrink-0 -translate-x-2 text-muted opacity-0 transition-all duration-500 group-hover:translate-x-0 group-hover:opacity-100" />
+                  </Link>
+                ) : (
+                  <span className="block border-b border-ink/10 py-6 text-[1.7rem] font-light tracking-[-0.01em] break-words text-ink/80 uppercase sm:text-5xl lg:py-8 lg:text-7xl">
                     {dict.portfolio.categories[c]}
                   </span>
-                  <span className="flex shrink-0 items-center gap-4 text-sm text-muted">
-                    {counts[c] ? String(counts[c]).padStart(2, "0") : null}
-                    <ArrowRight className="size-5 -translate-x-2 opacity-0 transition-all duration-500 group-hover:translate-x-0 group-hover:opacity-100" />
-                  </span>
-                </Link>
+                )}
               </li>
             ))}
           </ul>
