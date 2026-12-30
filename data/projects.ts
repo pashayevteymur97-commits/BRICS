@@ -463,7 +463,7 @@ const SAHARA_ALTS: Localized[] = [
 export const projects: Project[] = [
   {
     slug: "sahara",
-    category: "commercial",
+    category: "hospitality",
     style: { az: "Vabi-sabi elementli müasir üslub", en: "Modern with wabi-sabi accents", ru: "Современный с элементами ваби-саби" },
     featured: true,
     year: 2024,

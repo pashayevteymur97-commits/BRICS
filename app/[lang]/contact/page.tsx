@@ -5,8 +5,7 @@ import { getDictionary } from "@/i18n/get-dictionary";
 import { pageMetadata } from "@/lib/seo";
 import { instagramUrl, site, whatsappUrl } from "@/data/site";
 import { SectionHeading } from "@/components/SectionHeading";
-import Image from "next/image";
-import { imageProps } from "@/lib/images";
+import { ContactMark } from "@/components/ContactMark";
 import { ClockIcon, InstagramIcon, MailIcon, PhoneIcon, WhatsAppIcon } from "@/components/Icons";
 
 export async function generateMetadata({ params }: PageProps<"/[lang]/contact">): Promise<Metadata> {
@@ -60,13 +59,8 @@ export default async function ContactPage({ params }: PageProps<"/[lang]/contact
             ))}
           </ul>
         </div>
-        <div className="overflow-hidden lg:col-span-6 lg:col-start-7" data-reveal="image">
-          <Image
-            {...imageProps("/images/projects/qraf-116/07.jpg")}
-            alt=""
-            sizes="(min-width: 1024px) 50vw, 100vw"
-            className="aspect-[4/5] w-full object-cover"
-          />
+        <div className="lg:col-span-6 lg:col-start-7">
+          <ContactMark />
         </div>
       </section>
     </>

@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "images": "node scripts/generate-image-data.mjs",
+    "images": "node scripts/watermark-images.mjs && node scripts/generate-image-data.mjs",
     "predev": "npm run images",
     "dev": "next dev",
     "prebuild": "npm run images",
