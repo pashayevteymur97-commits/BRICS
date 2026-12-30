@@ -7,8 +7,8 @@ Approved by the owner on 28 Dec 2026 with QRAF 116. New projects follow it.
 1. Main picture with the category and the project name. No description on the picture.
 2. Facts: location, area, year, category, interior style (`style`). No scope of work.
 3. Description under the label "Описание" (same look as the fact labels), 16 px, formal tone: about the style and the project as a whole, one or two short paragraphs. No history or slogans, and no project name in the text.
-4. Plan, animated in a loop: before, demolition, new walls, after. If nothing is taken down, set `noDemolition: true` and leave that stage out of the SVG. Room list on the right, its first line level with the top of the outer wall.
-   Two floors: the plan is drawn as a volume, alone in the middle of the page, without a room list or numbers (`stages`, no `rooms`); see `admitt`.
+4. Plan, animated in a loop: before, demolition, new walls, after. If nothing is taken down, set `noDemolition: true` and leave that stage out of the SVG. The plan stands alone in the middle: no room list and no room numbers. Turn a tall plan a quarter so that it lies wide.
+   Two floors: the plan is drawn as a volume, with its own stage names (`stages`); see `admitt`.
 5. If there are photos from before the works: four of them, small, in one row above the plan (`beforePhotos`). They do not open. No before/after slider. Blur shop signs, people and number plates.
 6. Gallery ordered by room: portrait pictures two in a row, landscape ones across the full width. Give each room an even number of portrait pictures so that rows stay full. Ask whether to keep similar angles.
 
@@ -20,7 +20,6 @@ Approved by the owner on 28 Dec 2026 with QRAF 116. New projects follow it.
 - No visible captions on pictures. Alt texts stay in the code for search engines and screen readers.
 - No sketch section.
 - Renders are labelled "3D visualisation" above the gallery (`renders: true`).
-- All balconies share one line and one number in the room list and on the plan.
 - Never publish the client's name, the exact address, staff names or dimensions from the drawings.
 - Show a preview first. Merge into `main` only after the owner approves.
 

@@ -52,7 +52,7 @@ export type Project = {
   beforePhotos?: ProjectImage[];
   /** Set to true when the pictures are 3D renders, not photos; the gallery is then labelled so. */
   renders?: boolean;
-  /** Optional floor plan: an SVG with room numbers, and the rooms in the same order. */
+  /** Optional floor plan: an animated SVG, shown alone in the middle of the page. */
   plan?: {
     /** Replaces the usual heading "Plan", e.g. for the drawing of a trade stand. */
     title?: Localized;
@@ -60,14 +60,10 @@ export type Project = {
     width: number;
     height: number;
     alt: Localized;
-    /** Puts the first line of the room list level with the top of the outer wall, as a share of the list width. */
-    listTop?: string;
     /** Nothing was taken down: the animation has three stages (before, new walls, after). */
     noDemolition?: boolean;
     /** Own names for the four stages of the animation, when the usual ones do not fit. */
     stages?: Localized[];
-    /** Leave out to show the plan alone, in the middle of the page. */
-    rooms?: { name: Localized; areaM2: number }[];
   };
 };
 
@@ -526,17 +522,7 @@ export const projects: Project[] = [
       src: "/images/projects/rr-72/plan.svg",
       width: 682,
       height: 416,
-      listTop: "0.5%",
       alt: { az: "72,6 m² mənzilin mebel planı", en: "Furniture plan of the 72.6 m² apartment", ru: "План квартиры 72,6 м² с мебелью" },
-      rooms: [
-        { name: { az: "Dəhliz", en: "Hall", ru: "Холл" }, areaM2: 6.5 },
-        { name: { az: "Qonaq otağı və mətbəx", en: "Living room and kitchen", ru: "Гостиная и кухня" }, areaM2: 33.6 },
-        { name: { az: "Yataq otağı", en: "Bedroom", ru: "Спальня" }, areaM2: 10.7 },
-        { name: { az: "Qarderob", en: "Dressing room", ru: "Гардеробная" }, areaM2: 6.6 },
-        { name: { az: "Hamam otağı", en: "Bathroom", ru: "Ванная" }, areaM2: 6.6 },
-        { name: { az: "Camaşırxana", en: "Laundry", ru: "Постирочная" }, areaM2: 2.7 },
-        { name: { az: "Eyvan", en: "Balcony", ru: "Балкон" }, areaM2: 3.4 },
-      ],
     },
   },
   {
@@ -565,21 +551,7 @@ export const projects: Project[] = [
       src: "/images/projects/badamdar-159/plan.svg",
       width: 491,
       height: 419,
-      listTop: "0.5%",
       alt: { az: "159,3 m² mənzilin mebel planı", en: "Furniture plan of the 159.3 m² apartment", ru: "План квартиры 159,3 м² с мебелью" },
-      rooms: [
-        { name: { az: "Dəhliz", en: "Hall", ru: "Холл" }, areaM2: 15.3 },
-        { name: { az: "Qonaq otağı", en: "Living room", ru: "Гостиная" }, areaM2: 42 },
-        { name: { az: "Mətbəx", en: "Kitchen", ru: "Кухня" }, areaM2: 19.5 },
-        { name: { az: "Yataq otağı", en: "Bedroom", ru: "Спальня" }, areaM2: 25.3 },
-        { name: { az: "Qarderob", en: "Dressing room", ru: "Гардеробная" }, areaM2: 5 },
-        { name: { az: "Duş otağı", en: "Shower room", ru: "Душевая" }, areaM2: 3.5 },
-        { name: { az: "Uşaq otağı", en: "Children's room", ru: "Детская" }, areaM2: 22.4 },
-        { name: { az: "Hamam otağı", en: "Bathroom", ru: "Ванная" }, areaM2: 5.9 },
-        { name: { az: "Qarderob", en: "Dressing room", ru: "Гардеробная" }, areaM2: 3.7 },
-        { name: { az: "Camaşırxana", en: "Laundry", ru: "Постирочная" }, areaM2: 2.8 },
-        { name: { az: "Eyvanlar", en: "Balconies", ru: "Балконы" }, areaM2: 10.4 },
-      ],
     },
   },
   {
@@ -672,23 +644,8 @@ export const projects: Project[] = [
       src: "/images/projects/bcr-197/plan.svg",
       width: 853,
       height: 535,
-      listTop: "0.9%",
       noDemolition: true,
       alt: { az: "197,3 m² mənzilin mebel planı", en: "Furniture plan of the 197.3 m² apartment", ru: "План квартиры 197,3 м² с мебелью" },
-      rooms: [
-        { name: { az: "Dəhliz", en: "Hall", ru: "Холл" }, areaM2: 25.5 },
-        { name: { az: "Qonaq otağı", en: "Living room", ru: "Гостиная" }, areaM2: 42 },
-        { name: { az: "Mətbəx", en: "Kitchen", ru: "Кухня" }, areaM2: 23 },
-        { name: { az: "Yataq otağı", en: "Bedroom", ru: "Спальня" }, areaM2: 21.5 },
-        { name: { az: "Qarderob", en: "Dressing room", ru: "Гардеробная" }, areaM2: 7.7 },
-        { name: { az: "Uşaq otağı", en: "Children's room", ru: "Детская" }, areaM2: 20.3 },
-        { name: { az: "Qarderob", en: "Dressing room", ru: "Гардеробная" }, areaM2: 3.4 },
-        { name: { az: "Uşaq otağı", en: "Children's room", ru: "Детская" }, areaM2: 18.5 },
-        { name: { az: "Camaşırxana", en: "Laundry", ru: "Постирочная" }, areaM2: 3 },
-        { name: { az: "Duş otağı", en: "Shower room", ru: "Душевая" }, areaM2: 5.7 },
-        { name: { az: "Duş otağı", en: "Shower room", ru: "Душевая" }, areaM2: 4.1 },
-        { name: { az: "Eyvanlar", en: "Balconies", ru: "Балконы" }, areaM2: 22.6 },
-      ],
     },
   },
   {
@@ -723,22 +680,7 @@ export const projects: Project[] = [
       src: "/images/projects/yasam-242/plan.svg",
       width: 884,
       height: 398,
-      listTop: "1.4%",
       alt: { az: "242,5 m² mənzilin mebel planı", en: "Furniture plan of the 242.5 m² apartment", ru: "План квартиры 242,5 м² с мебелью" },
-      rooms: [
-        { name: { az: "Giriş və dəhliz", en: "Hall and corridor", ru: "Холл и коридор" }, areaM2: 30.8 },
-        { name: { az: "Qonaq otağı", en: "Living room", ru: "Гостиная" }, areaM2: 63 },
-        { name: { az: "Mətbəx", en: "Kitchen", ru: "Кухня" }, areaM2: 28.8 },
-        { name: { az: "Yataq otağı", en: "Bedroom", ru: "Спальня" }, areaM2: 18.7 },
-        { name: { az: "Qarderob", en: "Dressing room", ru: "Гардеробная" }, areaM2: 12.8 },
-        { name: { az: "Sanitar qovşaq", en: "Bathroom", ru: "Санузел" }, areaM2: 6.8 },
-        { name: { az: "Uşaq otağı", en: "Children's room", ru: "Детская" }, areaM2: 16.3 },
-        { name: { az: "Sanitar qovşaq", en: "Bathroom", ru: "Санузел" }, areaM2: 3.5 },
-        { name: { az: "Uşaq otağı", en: "Children's room", ru: "Детская" }, areaM2: 20.1 },
-        { name: { az: "Sanitar qovşaq", en: "Bathroom", ru: "Санузел" }, areaM2: 6 },
-        { name: { az: "Camaşırxana", en: "Laundry", ru: "Постирочная" }, areaM2: 5.5 },
-        { name: { az: "Eyvanlar", en: "Balconies", ru: "Балконы" }, areaM2: 30.2 },
-      ],
     },
   },
   {
@@ -767,18 +709,9 @@ export const projects: Project[] = [
     images: CAPITAL_ALTS.map((alt, i) => img(`/images/projects/capital-44/${String(i + 1).padStart(2, "0")}.jpg`, alt)),
     plan: {
       src: "/images/projects/capital-44/plan.svg",
-      width: 365,
-      height: 449,
-      listTop: "1.8%",
+      width: 449,
+      height: 365,
       alt: { az: "44 m² mənzilin mebel planı", en: "Furniture plan of the 44 m² apartment", ru: "План квартиры 44 м² с мебелью" },
-      rooms: [
-        { name: { az: "Giriş", en: "Entrance", ru: "Прихожая" }, areaM2: 4.1 },
-        { name: { az: "Mətbəx", en: "Kitchen", ru: "Кухня" }, areaM2: 6.2 },
-        { name: { az: "Qonaq otağı", en: "Living room", ru: "Гостиная" }, areaM2: 13.2 },
-        { name: { az: "Yataq otağı", en: "Bedroom", ru: "Спальня" }, areaM2: 14 },
-        { name: { az: "Sanitar qovşaq", en: "Bathroom", ru: "Санузел" }, areaM2: 3 },
-        { name: { az: "Eyvan", en: "Balcony", ru: "Балкон" }, areaM2: 3.1 },
-      ],
     },
   },
   {
@@ -809,22 +742,9 @@ export const projects: Project[] = [
     images: MIRVARI_ALTS.map((alt, i) => img(`/images/projects/mirvari-151/${String(i + 1).padStart(2, "0")}.jpg`, alt)),
     plan: {
       src: "/images/projects/mirvari-151/plan.svg",
-      width: 493,
-      height: 572,
-      listTop: "1.7%",
+      width: 572,
+      height: 493,
       alt: { az: "151 m² mənzilin mebel planı", en: "Furniture plan of the 151 m² apartment", ru: "План квартиры 151 м² с мебелью" },
-      rooms: [
-        { name: { az: "Hol", en: "Hall", ru: "Холл" }, areaM2: 23 },
-        { name: { az: "Qonaq otağı", en: "Living room", ru: "Гостиная" }, areaM2: 41.1 },
-        { name: { az: "Mətbəx", en: "Kitchen", ru: "Кухня" }, areaM2: 20.4 },
-        { name: { az: "İş otağı", en: "Study", ru: "Кабинет" }, areaM2: 16 },
-        { name: { az: "Qarderob", en: "Dressing room", ru: "Гардеробная" }, areaM2: 5.6 },
-        { name: { az: "Yataq otağı", en: "Bedroom", ru: "Спальня" }, areaM2: 21.1 },
-        { name: { az: "Vanna otağı", en: "Bathroom", ru: "Ванная" }, areaM2: 7.4 },
-        { name: { az: "Sanitar qovşaq", en: "WC", ru: "Санузел" }, areaM2: 2.6 },
-        { name: { az: "Camaşırxana", en: "Laundry", ru: "Постирочная" }, areaM2: 4.1 },
-        { name: { az: "Eyvanlar", en: "Balconies", ru: "Балконы" }, areaM2: 9 },
-      ],
     },
   },
   {
@@ -857,18 +777,7 @@ export const projects: Project[] = [
       src: "/images/projects/qraf-116/plan.svg",
       width: 734,
       height: 520,
-      listTop: "5.8%",
       alt: { az: "116 m² mənzilin mebel planı", en: "Furniture plan of the 116 m² apartment", ru: "План квартиры 116 м² с мебелью" },
-      rooms: [
-        { name: { az: "Hol", en: "Hall", ru: "Холл" }, areaM2: 12.4 },
-        { name: { az: "Qonaq otağı, mətbəx, yemək zonası", en: "Living room, kitchen, dining", ru: "Гостиная, кухня, столовая" }, areaM2: 42 },
-        { name: { az: "Yataq otağı", en: "Bedroom", ru: "Спальня" }, areaM2: 22.1 },
-        { name: { az: "Qarderob", en: "Dressing room", ru: "Гардеробная" }, areaM2: 4.2 },
-        { name: { az: "Vanna otağı", en: "Bathroom", ru: "Ванная" }, areaM2: 6.2 },
-        { name: { az: "Uşaq otağı", en: "Children's room", ru: "Детская" }, areaM2: 20 },
-        { name: { az: "Camaşırxana", en: "Laundry", ru: "Постирочная" }, areaM2: 3 },
-        { name: { az: "Duş otağı", en: "Shower room", ru: "Душевая" }, areaM2: 6 },
-      ],
     },
   },
   {
@@ -899,25 +808,10 @@ export const projects: Project[] = [
     images: ZIRVE_ALTS.map((alt, i) => img(`/images/projects/zirve-171/${String(i + 1).padStart(2, "0")}.jpg`, alt)),
     plan: {
       src: "/images/projects/zirve-171/plan.svg",
-      width: 471,
-      height: 557,
-      listTop: "2.5%",
+      width: 557,
+      height: 471,
       noDemolition: true,
       alt: { az: "171,6 m² mənzilin mebel planı", en: "Furniture plan of the 171.6 m² apartment", ru: "План квартиры 171,6 м² с мебелью" },
-      rooms: [
-        { name: { az: "Hol", en: "Hall", ru: "Холл" }, areaM2: 16.1 },
-        { name: { az: "Qonaq otağı", en: "Living room", ru: "Гостиная" }, areaM2: 33.2 },
-        { name: { az: "Mətbəx", en: "Kitchen", ru: "Кухня" }, areaM2: 16.6 },
-        { name: { az: "Yataq otağı", en: "Bedroom", ru: "Спальня" }, areaM2: 23 },
-        { name: { az: "Qarderob", en: "Dressing room", ru: "Гардеробная" }, areaM2: 6.2 },
-        { name: { az: "Vanna otağı", en: "Bathroom", ru: "Ванная" }, areaM2: 6.2 },
-        { name: { az: "Yataq otağı", en: "Bedroom", ru: "Спальня" }, areaM2: 17.1 },
-        { name: { az: "Qarderob", en: "Dressing room", ru: "Гардеробная" }, areaM2: 4 },
-        { name: { az: "Yataq otağı", en: "Bedroom", ru: "Спальня" }, areaM2: 21.3 },
-        { name: { az: "Duş otağı", en: "Shower room", ru: "Душевая" }, areaM2: 5.6 },
-        { name: { az: "Camaşırxana", en: "Laundry", ru: "Постирочная" }, areaM2: 3.4 },
-        { name: { az: "Eyvanlar", en: "Balconies", ru: "Балконы" }, areaM2: 11.6 },
-      ],
     },
   },
   {
