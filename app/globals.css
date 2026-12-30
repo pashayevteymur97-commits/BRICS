@@ -378,3 +378,30 @@
     opacity: 1;
   }
 }
+
+/* TEST contact page 1: endless columns of renders, paused on hover */
+.marquee-col {
+  will-change: transform;
+}
+.marquee-up {
+  animation: marquee-up 60s linear infinite;
+}
+.marquee-down {
+  animation: marquee-up 70s linear infinite reverse;
+}
+.marquee-wrap:hover .marquee-col {
+  animation-play-state: paused;
+}
+@keyframes marquee-up {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(-50%);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .marquee-col {
+    animation: none;
+  }
+}
