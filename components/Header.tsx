@@ -45,8 +45,12 @@ export function Header({ locale, dict }: { locale: Locale; dict: Dictionary }) {
           </nav>
         </div>
 
-        {/* Centre: logo (not a link; the "B" on the left leads home) */}
-        <span className="shrink-0 justify-self-start lg:justify-self-center" role="img" aria-label={site.name}>
+        {/* Logo. On phones (no "B" there) it leads home; on desktop it is not a
+            link, as the "B" on the left leads home. */}
+        <Link href={`/${locale}`} aria-label={site.name} className="shrink-0 justify-self-start lg:hidden">
+          <Logo />
+        </Link>
+        <span className="hidden shrink-0 justify-self-center lg:block" role="img" aria-label={site.name}>
           <Logo />
         </span>
 
