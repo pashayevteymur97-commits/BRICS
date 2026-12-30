@@ -615,7 +615,7 @@ export const projects: Project[] = [
       width: 853,
       height: 690,
       noDemolition: true,
-      alt: { az: "Təhsil mərkəzinin nömrələnmiş auditoriyalarla planı", en: "Floor plan of the education centre with numbered classrooms", ru: "План образовательного центра с номерами аудиторий" },
+      alt: { az: "Təhsil mərkəzinin planı", en: "Floor plan of the education centre", ru: "План образовательного центра" },
     },
   },
   {
