@@ -32,7 +32,7 @@ export async function generateMetadata({ params }: LayoutProps<"/[lang]">): Prom
     title: { default: `${dict.meta.homeTitle} | ${site.shortName}`, template: `%s | ${site.shortName}` },
     description: dict.meta.homeDescription,
     applicationName: site.name,
-    formatDetection: { telephone: false },
+    formatDetection: { telephone: false, address: false, date: false, email: false },
   };
 }
 
