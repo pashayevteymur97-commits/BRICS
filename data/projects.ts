@@ -632,11 +632,11 @@ export const projects: Project[] = [
     year: 2025,
     areaM2: 242.5,
     location: {
-      az: "«Yaşam Boulevard» yaşayış kompleksi, Bakı",
-      en: "Yaşam Boulevard, Baku",
-      ru: "Жилой комплекс Yaşam Boulevard, Баку",
+      az: "«Yasham Boulevard» yaşayış kompleksi, Bakı",
+      en: "Yasham Boulevard, Baku",
+      ru: "Жилой комплекс Yasham Boulevard, Баку",
     },
-    title: { az: "YAŞAM 242", en: "YAŞAM 242", ru: "YAŞAM 242" },
+    title: { az: "YASHAM 242", en: "YASHAM 242", ru: "YASHAM 242" },
     summary: {
       az: "Mərmər, bürünc və tünd şüşə ilə müasir lüks üslubunda ailə mənzili.",
       en: "A modern luxury family apartment in marble, bronze and dark glass.",
@@ -649,8 +649,8 @@ export const projects: Project[] = [
     },
     renders: true,
     cover: img("/images/projects/yasam-242/r01.jpg", YASAM_ALTS[0]),
-    coverPosition: "50% 85%",
-    headerPosition: "50% 75%",
+    coverPosition: "50% 95%",
+    headerPosition: "50% 62%",
     images: YASAM_ALTS.map((alt, i) => img(`/images/projects/yasam-242/r${String(i + 1).padStart(2, "0")}.jpg`, alt)),
     plan: {
       src: "/images/projects/yasam-242/plan.svg",
