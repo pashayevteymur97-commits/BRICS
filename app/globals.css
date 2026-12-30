@@ -348,10 +348,63 @@
   }
 }
 
-/* Contact page: the words under the 3D B appear once it has drawn itself */
+/* Contact page: the B draws itself (0-2.2s), the door appears closed and then
+   swings open; every 9s it closes and opens again. */
+.b-line {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  animation: b-draw 2.2s var(--ease-soft) 0.2s forwards;
+}
+.door-leaf {
+  transform-box: view-box;
+  transform-origin: 56.62px 119.7px;
+  transform: rotate(-90deg);
+  opacity: 0;
+  animation:
+    contact-fade 0.5s ease 1.9s forwards,
+    door-swing 9s ease-in-out 2.6s infinite;
+}
+.door-swing-mask {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  animation: door-trace 9s ease-in-out 2.6s infinite;
+}
 .contact-mark-words {
   opacity: 0;
-  animation: contact-fade 1.2s ease 2.4s forwards;
+  animation: contact-fade 1.2s ease 3.4s forwards;
+}
+@keyframes b-draw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+@keyframes door-swing {
+  0%,
+  4% {
+    transform: rotate(-90deg);
+  }
+  20%,
+  80% {
+    transform: rotate(0deg);
+  }
+  96%,
+  100% {
+    transform: rotate(-90deg);
+  }
+}
+@keyframes door-trace {
+  0%,
+  4% {
+    stroke-dashoffset: 1;
+  }
+  20%,
+  80% {
+    stroke-dashoffset: 0;
+  }
+  96%,
+  100% {
+    stroke-dashoffset: 1;
+  }
 }
 @keyframes contact-fade {
   to {
@@ -359,8 +412,13 @@
   }
 }
 @media (prefers-reduced-motion: reduce) {
+  .b-line,
+  .door-leaf,
+  .door-swing-mask,
   .contact-mark-words {
     animation: none;
     opacity: 1;
+    stroke-dashoffset: 0;
+    transform: none;
   }
 }
