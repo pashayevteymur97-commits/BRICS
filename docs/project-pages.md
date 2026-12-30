@@ -32,6 +32,7 @@ Approved by the owner on 28 Dec 2026 with QRAF 116. New projects follow it.
 ## Adding a project
 
 1. Pictures go to `public/images/projects/<slug>/01.jpg, 02.jpg, ...` (2000 px wide), the plan to `plan.svg` in the same folder.
+   When the pictures of a published project are replaced or reordered, give the files new names (as in `yasam-242/r01.jpg`): old names stay in the image cache.
 2. Add the entry to `data/projects.ts`; copy QRAF 116 as the pattern.
 3. Run `node scripts/generate-image-data.mjs`, `npm run typecheck`, `npx eslint .`.
 
