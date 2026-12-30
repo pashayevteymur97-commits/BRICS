@@ -8,7 +8,7 @@
  */
 export function ContactMark() {
   return (
-    <div className="contact-mark relative flex aspect-[4/5] w-full flex-col items-center justify-center gap-10 border border-ink/10 bg-white/[0.02]">
+    <div className="contact-mark relative flex aspect-[4/5] w-full flex-col items-center justify-center gap-10">
       <svg viewBox="5 5 93 120" fill="none" stroke="currentColor" className="h-[56%] w-auto overflow-visible text-bronze" aria-hidden="true">
         <defs>
           <mask id="door-swing" maskUnits="userSpaceOnUse" x="0" y="80" width="70" height="50">
