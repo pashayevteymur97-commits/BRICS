@@ -8,8 +8,8 @@
  */
 export function ContactMark() {
   return (
-    <div className="contact-mark relative flex aspect-[4/5] w-full flex-col items-center justify-center gap-10">
-      <svg viewBox="5 5 93 120" fill="none" stroke="currentColor" className="h-[56%] w-auto overflow-visible text-bronze" aria-hidden="true">
+    <div className="contact-mark relative flex w-full flex-col items-center justify-center gap-8 py-4">
+      <svg viewBox="5 5 93 120" fill="none" stroke="currentColor" className="h-[300px] w-auto overflow-visible text-bronze sm:h-[380px] lg:h-[440px]" aria-hidden="true">
         <defs>
           <mask id="door-swing" maskUnits="userSpaceOnUse" x="0" y="80" width="70" height="50">
             <path pathLength={1} className="door-swing-mask" stroke="#fff" strokeWidth={4} d="M29.54 119.7 A27.08 27.08 0 0 1 56.62 92.62" />

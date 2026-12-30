@@ -32,7 +32,7 @@ export default async function ContactPage({ params }: PageProps<"/[lang]/contact
 
   return (
     <>
-      <section className="container-page grid gap-16 pt-12 pb-8 lg:grid-cols-12 lg:items-center lg:pt-20">
+      <section className="container-page grid gap-12 pt-10 pb-8 lg:grid-cols-12 lg:items-start lg:pt-14">
         <div className="lg:col-span-5">
           <SectionHeading as="h1" eyebrow={t.eyebrow} title={t.title}>
             <p>{t.intro}</p>
