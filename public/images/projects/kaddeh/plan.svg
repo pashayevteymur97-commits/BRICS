@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="119 182 767 382" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><style>
+@media (prefers-reduced-motion:reduce){.plan-stages{display:none}.plan-low{display:none}image{opacity:1}}
+@media (prefers-reduced-motion:no-preference){
+@keyframes plan-0{0.00%{opacity:0}46.74%{opacity:0}57.61%{opacity:1}90.22%{opacity:1}97.83%{opacity:0}100.00%{opacity:0}}
+.plan-e0{animation:plan-0 18.4s cubic-bezier(.45,.05,.3,1) infinite}
+@keyframes plan-1{0.00%{opacity:0}28.26%{opacity:0}35.87%{opacity:1}51.09%{opacity:1}59.78%{opacity:0}100.00%{opacity:0}}
+.plan-e1{animation:plan-1 18.4s cubic-bezier(.45,.05,.3,1) infinite}
+@keyframes plan-2{0.00%{opacity:0}28.26%{opacity:0}35.87%{opacity:1}51.09%{opacity:1}59.78%{opacity:0}100.00%{opacity:0}}
+.plan-e2{animation:plan-2 18.4s cubic-bezier(.45,.05,.3,1) infinite}
+@keyframes plan-3{0.00%{opacity:0}28.26%{opacity:0}35.87%{opacity:1}51.09%{opacity:1}59.78%{opacity:0}100.00%{opacity:0}}
+.plan-e3{animation:plan-3 18.4s cubic-bezier(.45,.05,.3,1) infinite}
+@keyframes plan-4{0.00%{opacity:0}28.26%{opacity:0}35.87%{opacity:1}51.09%{opacity:1}59.78%{opacity:0}100.00%{opacity:0}}
+.plan-e4{animation:plan-4 18.4s cubic-bezier(.45,.05,.3,1) infinite}
+@keyframes plan-5{0.00%{opacity:0}28.26%{opacity:0}35.87%{opacity:1}51.09%{opacity:1}59.78%{opacity:0}100.00%{opacity:0}}
+.plan-e5{animation:plan-5 18.4s cubic-bezier(.45,.05,.3,1) infinite}
+@keyframes plan-6{0.00%{opacity:0}28.26%{opacity:0}35.87%{opacity:1}51.09%{opacity:1}59.78%{opacity:0}100.00%{opacity:0}}
+.plan-e6{animation:plan-6 18.4s cubic-bezier(.45,.05,.3,1) infinite}
+@keyframes plan-7{0.00%{opacity:0}28.26%{opacity:0}35.87%{opacity:1}51.09%{opacity:1}59.78%{opacity:0}100.00%{opacity:0}}
+.plan-e7{animation:plan-7 18.4s cubic-bezier(.45,.05,.3,1) infinite}
+@keyframes plan-8{0.00%{stroke-dashoffset:1.005}3.26%{stroke-dashoffset:1.005}15.22%{stroke-dashoffset:0}90.22%{stroke-dashoffset:0}98.91%{stroke-dashoffset:1.005}100.00%{stroke-dashoffset:1.005}}
+@keyframes plan-9{0.00%{opacity:1}51.09%{opacity:1}59.78%{opacity:0}100.00%{opacity:0}}
+.plan-e8{stroke-dasharray:1 1.01;animation:plan-8 18.4s cubic-bezier(.45,.05,.3,1) infinite,plan-9 18.4s cubic-bezier(.45,.05,.3,1) infinite}
+@keyframes plan-10{0.00%{stroke-dashoffset:1.005}25.00%{stroke-dashoffset:1.005}38.04%{stroke-dashoffset:0}90.22%{stroke-dashoffset:0}98.91%{stroke-dashoffset:1.005}100.00%{stroke-dashoffset:1.005}}
+@keyframes plan-11{0.00%{stroke:#C4A273}47.83%{stroke:#C4A273}55.43%{stroke:#C4A273}100.00%{stroke:#C4A273}}
+@keyframes plan-12{0.00%{opacity:1}51.09%{opacity:1}59.78%{opacity:0}100.00%{opacity:0}}
+.plan-e9{stroke-dasharray:1 1.01;animation:plan-10 18.4s cubic-bezier(.45,.05,.3,1) infinite,plan-11 18.4s cubic-bezier(.45,.05,.3,1) infinite,plan-12 18.4s cubic-bezier(.45,.05,.3,1) infinite}
+@keyframes plan-13{0.00%{opacity:0.4}1.63%{opacity:1}25.00%{opacity:1}26.63%{opacity:0.4}100.00%{opacity:0.4}}
+.plan-stage-1{animation:plan-13 18.4s cubic-bezier(.45,.05,.3,1) infinite}
+@keyframes plan-14{0%,0.00%{transform:scaleX(0)}25.00%,93.48%{transform:scaleX(1);opacity:1}98.37%,to{transform:scaleX(1);opacity:0}}.plan-stage-1 i{animation:plan-14 18.4s linear infinite}
+@keyframes plan-15{0.00%{opacity:0.4}25.00%{opacity:0.4}26.63%{opacity:1}46.74%{opacity:1}48.37%{opacity:0.4}100.00%{opacity:0.4}}
+.plan-stage-2{animation:plan-15 18.4s cubic-bezier(.45,.05,.3,1) infinite}
+@keyframes plan-16{0%,25.00%{transform:scaleX(0)}46.74%,93.48%{transform:scaleX(1);opacity:1}98.37%,to{transform:scaleX(1);opacity:0}}.plan-stage-2 i{animation:plan-16 18.4s linear infinite}
+@keyframes plan-17{0.00%{opacity:0.4}46.74%{opacity:0.4}48.37%{opacity:1}94.57%{opacity:1}98.37%{opacity:0.4}100.00%{opacity:0.4}}
+.plan-stage-3{animation:plan-17 18.4s cubic-bezier(.45,.05,.3,1) infinite}
+@keyframes plan-18{0%,46.74%{transform:scaleX(0)}90.22%,93.48%{transform:scaleX(1);opacity:1}98.37%,to{transform:scaleX(1);opacity:0}}.plan-stage-3 i{animation:plan-18 18.4s linear infinite}
+}
+.plan-paused *{animation-play-state:paused!important}
+</style>
+<image class="plan-e0" href="/images/projects/kaddeh/plan.webp" x="120.0" y="182.0" width="765.0" height="381.0" opacity="0"/>
+<g class="plan-low">
+<path class="plan-e1" fill="#8FA88A" fill-opacity="0.22" d="M426.50 320.00L645.00 400.00L674.00 445.00L651.00 517.50L554.00 483.00L506.00 440.00L471.50 443.00L400.00 400.00L413.00 371.00Z"/>
+<path class="plan-e2" fill="#7F93B0" fill-opacity="0.22" d="M452.50 325.00L467.50 312.50L596.00 361.00L589.00 379.00Z"/>
+<path class="plan-e3" fill="#C98A54" fill-opacity="0.22" d="M407.50 330.50L425.00 337.00L412.00 372.00L395.50 365.50Z"/>
+<path class="plan-e4" fill="#F1EEE8" fill-opacity="0.22" d="M471.50 444.00L480.00 441.00L495.00 439.50L510.00 442.00L525.00 447.50L539.00 459.00L549.00 472.50L554.00 483.00Z"/>
+<path class="plan-e5" fill="#B0706A" fill-opacity="0.22" d="M718.00 336.00L756.00 350.00L720.00 452.50L690.00 444.00Z"/>
+<path class="plan-e6" fill="#C98A54" fill-opacity="0.22" d="M765.50 365.00L783.50 371.00L756.00 442.50L740.00 436.00Z"/>
+<path class="plan-e7" fill="#7F93B0" fill-opacity="0.22" d="M670.50 447.50L685.50 453.50L659.00 521.00L644.00 515.00Z"/>
+<path class="plan-e8" pathLength="1" stroke="#F1EEE8" stroke-width="0.58" stroke-opacity=".75" d="M170.5 313.5L470 239L484.5 243.5L713.5 334L651 537.5L550 496L468 455ZM484.5 243.5L634 303.5L631 313.5L700.5 342L680 395.5L608.5 369L604.5 379L595 375.5L591 373.5L589 379L452.5 325ZM268.5 314L364.5 295L345.5 346ZM302 313L347 303.5L350 307L341 334L336 336L306 325L301.5 320ZM471.5 443L554 483L537 511L460 473ZM670.5 448.5L685.5 454.5L656 524L642.5 518ZM720 443.5L751.5 348.5L803 369L762.5 461ZM284 131L750 312.5M131.5 296L315 250.5L278.5 164M340.5 244.5L427.5 221.5L310.5 175L340.5 244.5M119 324L625 562.5"/>
+<path class="plan-e9" pathLength="1" stroke="#C4A273" stroke-width="0.82" d="M426.5 320L645 400L674 445L651 517.5L554 483L506 440L471.5 443L400 400L413 371ZM452.5 325L467.5 312.5L596 361L589 379ZM407.5 330.5L425 337L412 372L395.5 365.5ZM471.5 444L480 441L495 439.5L510 442L525 447.5L539 459L549 472.5L554 483ZM718 336L756 350L720 452.5L690 444ZM765.5 365L783.5 371L756 442.5L740 436ZM670.5 447.5L685.5 453.5L659 521L644 515Z"/>
+</g></svg>

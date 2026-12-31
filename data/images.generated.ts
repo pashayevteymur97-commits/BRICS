@@ -552,6 +552,91 @@ export const imageData: Record<string, ImageData> = {
     "height": 2000,
     "blurDataURL": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAAAQAgCdASoNABAAA4BaJZQCdAEUiRkguxIAAP6+F2YVsNQhd5OjpMXEnCr8FRcMHwznwhY0MUaoff7QO2LrPcqK6oasyRGZw9dVm6qQQAA="
   },
+  "/images/projects/beer-house/01.jpg": {
+    "width": 2200,
+    "height": 1466,
+    "blurDataURL": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAAAQAgCdASoQAAsAA4BaJZQC7AD2LDc2DNUAAP70XXc90JFGgMeiX69mk47+TS/djJyHaN/Qdd3dsT11jVHY8sxn4ttW+YY2jMHFGzY5jK6vdHQA"
+  },
+  "/images/projects/beer-house/02.jpg": {
+    "width": 2200,
+    "height": 1466,
+    "blurDataURL": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAACwAQCdASoQAAsAA4BaJZQCsAEUlqEAAP712yzrs1IWwoFE3kYT1YWjVHpZgvtBqkW+oEAjIw/v5jtjwj5nA21G2Q475XfCSbL7utBMvWJGffBCsMPE1ydsAAA="
+  },
+  "/images/projects/beer-house/03.jpg": {
+    "width": 2200,
+    "height": 1466,
+    "blurDataURL": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAAAQAgCdASoQAAsAA4BaJYwCdAEO5KqL+vHgAP7pUVJkZasMS+i/zGjFzySWplzlhOZJUJDNB7V9IAIs6a+ZeGPyXFwoAAAA"
+  },
+  "/images/projects/beer-house/04.jpg": {
+    "width": 2200,
+    "height": 1466,
+    "blurDataURL": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAACwAQCdASoQAAsAA4BaJZwAAuXPM6dgAP70WOdLO0dj9JKRVkUkn4b7f2AZLsjS5SZq09iE7tYd/JzsdFG0sVmYWX9WmAsTSpA5If9oVoAcAA=="
+  },
+  "/images/projects/beer-house/05.jpg": {
+    "width": 1505,
+    "height": 1750,
+    "blurDataURL": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAADwAQCdASoOABAAA4BaJQBWABumX8wgngAA/ua+E38KzmxqJM/Bqo/3HnBG6iw7Hz8WDe9ApqKbp84czwgsYOK2gyXoYpkRC6oy/Xp1p/3B6QKHNAnSGGO92p6K17IiF3lB6wQk1PCAAA=="
+  },
+  "/images/projects/beer-house/06.jpg": {
+    "width": 1505,
+    "height": 1750,
+    "blurDataURL": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADQAQCdASoOABAAA4BaJZQC7AEPfjEMIAD+9DDLTmcgMLberPuyn2lBTG0IMiq9H3Qaf90F+pVjjC/VI+aePoYV4Bkgmq2NT+HORKaXw4IAAA=="
+  },
+  "/images/projects/beer-house/07.jpg": {
+    "width": 1505,
+    "height": 1750,
+    "blurDataURL": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAABQAgCdASoOABAAA4BaJZQC7AEVwplxNiRTXEAA/vGUy3tgbJi3jn2xUEnX+DEkwlIUwwRaOoc6YNtJZ4Rct+yjKL97ZhsePDORK06Iw84vyj4gAAA="
+  },
+  "/images/projects/beer-house/08.jpg": {
+    "width": 1505,
+    "height": 1750,
+    "blurDataURL": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAADQAQCdASoOABAAA4BaJZQCdAEG0QocAAD+8xJKsfJwWzwbvqE6T6R0NBh8/oEhS3js867i34W/ybOXrfZW27NyDs7Ecmiso2hdTjP7ItWYy0IAAAA="
+  },
+  "/images/projects/beer-house/09.jpg": {
+    "width": 2200,
+    "height": 1466,
+    "blurDataURL": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAAAQAgCdASoQAAsAA4BaJZwC7AEO5hN7s5E0AP71v5XlBDwKA6IZygqGFdxMb04EZOUXYS6dyNjlpFbZf7CPcIeYDXRUESwQAAA="
+  },
+  "/images/projects/beer-house/10.jpg": {
+    "width": 1505,
+    "height": 1750,
+    "blurDataURL": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAAAQAgCdASoOABAAA4BaJZQAAxecGHBAcD8AAP72sgCQCc9tO963FJcvhfo/XMLKenglY2LNeIttCXOGhyB1R6sAkzboK2RMbNt5RCIX2lhwAA=="
+  },
+  "/images/projects/beer-house/11.jpg": {
+    "width": 1505,
+    "height": 1750,
+    "blurDataURL": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAAAwAgCdASoOABAAA4BaJZQCdAEf+kJlLAd1AAD+9XwROW8+KHdmUQ/veZFONTRTKP0+qbYmahkwstP8CVVDybtl4J62KGU3K5gWlr4aL3wq6glE1U9chBp99o4HssE4UAA="
+  },
+  "/images/projects/beer-house/12.jpg": {
+    "width": 1505,
+    "height": 1750,
+    "blurDataURL": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAADwAQCdASoOABAAA4BaJZgC7AED/vW+nFAA/vRfeF4G7wC2880/atOYqpeRWkKJ51RvaJbcpx2FPzZzGAoAAA=="
+  },
+  "/images/projects/beer-house/13.jpg": {
+    "width": 1505,
+    "height": 1750,
+    "blurDataURL": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAADQAQCdASoOABAAA4BaJagAAudGagfbAAD+939LHqeoEHkA7reXJAidcSGTmiJcYjIGW2oy6jKP8HfEBEYrlIrU4AA="
+  },
+  "/images/projects/beer-house/14.jpg": {
+    "width": 1505,
+    "height": 1750,
+    "blurDataURL": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAAAQAgCdASoOABAAA4BaJbACdAEPAlYF6ja4AP74aZaJngWdXRU4bUHOdQavXGDxwQ+tBQClMqxEXtta7uylag0ACkl7UGoMIY8qI14AAAA="
+  },
+  "/images/projects/beer-house/15.jpg": {
+    "width": 1505,
+    "height": 1750,
+    "blurDataURL": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAACwAQCdASoOABAAA4BaJbACdB2gAeY4AP7sWnx/JpksyoZJ75KS5y1jWxIc7HYpCgjS2btfUKtPFWuYK74+R8a6CEhq6/PEGpNigMAA"
+  },
+  "/images/projects/beer-house/16.jpg": {
+    "width": 1446,
+    "height": 1750,
+    "blurDataURL": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAAAQAgCdASoNABAAA4BaJbACdBagDN4CfYIIAP72rUt6/i+qMXbWH2McMkSenkGPos0r357/OmMZuzqWfIe3Wv+tLfEAqO+Ba4KWCEdk83N4eAAA"
+  },
+  "/images/projects/beer-house/17.jpg": {
+    "width": 1505,
+    "height": 1750,
+    "blurDataURL": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAACQAQCdASoOABAAA4BaJbACdADpfwAA/vR9XWdEkzrZid8CfmNSIGBgHk91hp1kpZ+j9wzn59iWh2s4aOh5ux/pHXG7Lsi3pe9VDl7ozUAAAA=="
+  },
   "/images/projects/capital-44/01.jpg": {
     "width": 1500,
     "height": 1750,
@@ -972,6 +1057,101 @@ export const imageData: Record<string, ImageData> = {
     "height": 1750,
     "blurDataURL": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAADQAQCdASoNABAAA4BaJQBWABnX1PMZAADMga88rwVN5ZwM3ivP1qIPjNebaTckkkUvxBdz230SJEkBL1CotzXhwaOgAA=="
   },
+  "/images/projects/kaddeh/01.jpg": {
+    "width": 2200,
+    "height": 1373,
+    "blurDataURL": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAADQAQCdASoQAAoAA4BaJQBOgB2/UceKgADMjO5T/TFRFG/9uMX4Auu9fPNv3nXIH0+tKNE3OjshMP8cFV0ncbQ7xmHtsSQogYLrsDfQUZ/4hd1q0cfxohIAAAA="
+  },
+  "/images/projects/kaddeh/02.jpg": {
+    "width": 2200,
+    "height": 1373,
+    "blurDataURL": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAAAQAgCdASoQAAoAA4BaJQBOj+ACu8lVLL1wAP6+aK+A1LL6yI0gE8RSZCVHno9+Nxtw4EDV5AWCErit+2ka/pPleBhdxlIhIAA="
+  },
+  "/images/projects/kaddeh/03.jpg": {
+    "width": 2200,
+    "height": 1373,
+    "blurDataURL": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAAAQAgCdASoQAAoAA4BaJQBOgCIGETq1s3wAAPyP0AyQHBJg6rgF8RbM8xsBo1/QrdLfKBz5Quear/MAjjW3nZJ9IXTCP4t9sQgWzrNY0u64AA=="
+  },
+  "/images/projects/kaddeh/04.jpg": {
+    "width": 2200,
+    "height": 1373,
+    "blurDataURL": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAAAwAgCdASoQAAoAA4BaJYwCdAD6m8+Kzm3GAADc7Dndb0JfuAvPORIU/D3a7qCTs//xrdQQWXg2aY8LFpDUzteIycWJs+QAAAA="
+  },
+  "/images/projects/kaddeh/05.jpg": {
+    "width": 2200,
+    "height": 1373,
+    "blurDataURL": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAAAQAgCdASoQAAoAA4BaJZQCdAD0Z/51lgV4AP7zi2Tf43MQqmntzXePOrtqjhrtUlZ2rxPRKDfkh+EwzNR+l8u0pj20tbOm9vFjv6n086xMYAAA"
+  },
+  "/images/projects/kaddeh/06.jpg": {
+    "width": 2200,
+    "height": 1373,
+    "blurDataURL": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADQAQCdASoQAAoAA4BaJYwCdADcVb02AAD0AjDXqJL6dthJmB+Jpy4F5qfISuHAACTriYG0vMRUm8dxrf1Azk6Rd+ftAdtQfn/ZU+xCAiocAAAA"
+  },
+  "/images/projects/kaddeh/07.jpg": {
+    "width": 2200,
+    "height": 1373,
+    "blurDataURL": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAACwAQCdASoQAAoAA4BaJYwAAtV8eQ5kAMn5mi1Z6SK8r5K2matQK6R5sAFyc7RIk2srpb8TyxkChTm38JfTgVyAwC9ROB/jBUAAAA=="
+  },
+  "/images/projects/kaddeh/08.jpg": {
+    "width": 2200,
+    "height": 1373,
+    "blurDataURL": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAAAQAgCdASoQAAoAA4BaJYwCdAEWPOe1skSAAPPN5vwIel+nJ/E0E+mG/SUCl9b4nkW3zSNHjhFgYieTYA4uBaFUwZA2NW2KzagxzN3zj4AAAA=="
+  },
+  "/images/projects/kaddeh/09.jpg": {
+    "width": 2200,
+    "height": 1373,
+    "blurDataURL": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAABQAgCdASoQAAoAA4BaJZQAD4/RefZn2KWm9OgA/I/QZec7ReLmgjS0TKG8N8jAkSWxnoe1TeHMQLzVWijDm/BzptmdEfr4u+STLvFgC7DoB9SzcCbhk6OzhgAAAA=="
+  },
+  "/images/projects/kaddeh/10.jpg": {
+    "width": 2200,
+    "height": 1373,
+    "blurDataURL": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAAAQAgCdASoQAAoAA4BaJYwCdADxAJbnwAugAP7CAwjT/T2ob4zFV+4mgjWgwEMkzRYi4eKJLeghL4Qh6G4Q4r50j7OaFAMq0FHf8ihBjIM9DwAA"
+  },
+  "/images/projects/kaddeh/11.jpg": {
+    "width": 2200,
+    "height": 1373,
+    "blurDataURL": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAADQAQCdASoQAAoAA4BaJYwCdACv8V+d0AD+8uUAAJqj75VHPYVmEhD/yBfGVabd0cX595Dk5LbkTwL7fw/jkP+uw6Z+dwOKsmZ9INpAjdb4NStU/AdvX4+Nf4pufoGGAAA="
+  },
+  "/images/projects/kaddeh/12.jpg": {
+    "width": 2200,
+    "height": 1373,
+    "blurDataURL": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAADQAQCdASoQAAoAA4BaJZgCdACyj3X32AD+3P3nYX6FrnPf3BSRlko7JX8J3yntzy0kkz/7tk9I+y5h4kWlwzzdVzYtpPQEIe4jvPjvfgSvtaVNo0FEvcvPPmD0AA=="
+  },
+  "/images/projects/kaddeh/13.jpg": {
+    "width": 2200,
+    "height": 1373,
+    "blurDataURL": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAAAQAgCdASoQAAoAA4BaJQBOgMXD39740F8cAP7mZb4Ee/Eic7/HwSQth2KbwdMKSuhHAzTxnC2S0uNfc3ZbypOuTZdY0VBX7cyw+t6Wz/aADswCUuOiSn6i+dGX6MT49gAAAA=="
+  },
+  "/images/projects/kaddeh/14.jpg": {
+    "width": 2200,
+    "height": 1373,
+    "blurDataURL": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAADQAQCdASoQAAoAA4BaJQBOgBn3964pgAD+7NG1uaFUhBVNXz9v2U6xtp8Ls25DBdKXijvCcNp9qbJfdcfKLSpLq3Xre56ZbBDm0eGrXKGUEkOajJeODa0C8LRLIxi/KkQAAA=="
+  },
+  "/images/projects/kaddeh/before-1.jpg": {
+    "width": 1200,
+    "height": 900,
+    "blurDataURL": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAAAQAgCdASoQAAwAA4BaJYwCdAD0Sa+x2C8AAP7UN6kDIyYeyy+2miBu5w7AtBXt+HyVFoE71T4/OpuuN2jJpaKmLIIAAA=="
+  },
+  "/images/projects/kaddeh/before-2.jpg": {
+    "width": 1200,
+    "height": 900,
+    "blurDataURL": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAAAQAgCdASoQAAwAA4BaJZwAAsY89VRb1vQAAPzZXwvL3SHXOBDrcP4ziVliBTVF0IeE9vbQBdIfnIDH2r6WeCEbPAA="
+  },
+  "/images/projects/kaddeh/before-3.jpg": {
+    "width": 1200,
+    "height": 900,
+    "blurDataURL": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAADwAQCdASoQAAwAA4BaJZwAAp2XtLmdgMAA/rP7HhEuRjaEiuP9y1m5X4K4tqGZHQ7vVFC8Nxl9ITrmLkSbZJ5UPWOhvgN7ShAAAA=="
+  },
+  "/images/projects/kaddeh/before-4.jpg": {
+    "width": 1200,
+    "height": 900,
+    "blurDataURL": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAAAQAgCdASoQAAwAA4BaJZQC7AYuHnAMYlSgAP7J7nyajJtCnvV78N10syh5q/Ca9hekPuUtuJmulpnI0CDIAAh3DS3OWazJaxyxY8k+MAA="
+  },
+  "/images/projects/kaddeh/plan.webp": {
+    "width": 2530,
+    "height": 1260,
+    "blurDataURL": "data:image/webp;base64,UklGRtQAAABXRUJQVlA4WAoAAAAQAAAADwAABwAAQUxQSGAAAAABcFpr29O8gGUAXO8oJA7PEBw8A+CZAF3TZO+RGaLXBeLiek9miIgJwHe/5hD4zXr54fFYhwwA2Sv2j5+XlkvZvfvj7wlg1W9/BCoAGLXrtyON71J6+kjIHwAbTZfj2ARWUDggTgAAAPABAJ0BKhAACAADgFollAAPhyywvQx1AAD+mMTbPUb9vbsUoz8Zw1hdgZo5s1sJC94d7a9s7mTtXGf8bGOCHOmwe0pMlfF626SelAOAAA=="
+  },
   "/images/projects/mirvari-151/01.jpg": {
     "width": 1546,
     "height": 2576,
@@ -1281,6 +1461,71 @@ export const imageData: Record<string, ImageData> = {
     "width": 1400,
     "height": 1750,
     "blurDataURL": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAADwAQCdASoNABAAA4BaJZQCdAEQCbnDNRAA/oP/Ju54ISKiqmeCdZnJAaCWQjZlGpF1yb368p4KbIPQFdq58wQ7wRsKd0X//o4AAA=="
+  },
+  "/images/projects/pivnaya-apteka/01.jpg": {
+    "width": 2200,
+    "height": 1369,
+    "blurDataURL": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAADQAQCdASoQAAoAA4BaJYwCdBagBCTtAAD1ZSp3bqWnKV1flA/wnuQCqa+vDqW+D1OIbRtNTz5IEzoSd2pvhXun63lq0GMoHfxxBWra3gZpHuLwIIznR/LN5jcW1bQA"
+  },
+  "/images/projects/pivnaya-apteka/02.jpg": {
+    "width": 2200,
+    "height": 1369,
+    "blurDataURL": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAADQAQCdASoQAAoAA4BaJQBOgB03D5mugAD9nKH2fCd/k1Xrq1pcmFauaS0cZ1CfQlKCr0W3r8a6AY7ch2Xtr0C1SYb7MFF38RUxYlsccm3rMCBlUUpUbYAA"
+  },
+  "/images/projects/pivnaya-apteka/03.jpg": {
+    "width": 2200,
+    "height": 1369,
+    "blurDataURL": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAAAQAgCdASoQAAoAA4BaJYwCdAEPhgiU8uSQAP4mgt1j5tvPKquSSHZpxQO6KeWJZ4GLRyLctcnha175umN6Bf3KF6V3l86pzxhvi99igEaRSvKd230AAA=="
+  },
+  "/images/projects/pivnaya-apteka/04.jpg": {
+    "width": 2200,
+    "height": 1369,
+    "blurDataURL": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAADwAQCdASoQAAoAA4BaJQBOgBh4FeQRiAAA/r6L4x2wC6D3DErIk1xLdbG5T4A855KUydYmuhDZWUvbPsgcA5e0X7k3EMrB3buP6mwGpTHS6zSJeYcCh9xjOa6oAA=="
+  },
+  "/images/projects/pivnaya-apteka/05.jpg": {
+    "width": 2200,
+    "height": 1369,
+    "blurDataURL": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAAAQAgCdASoQAAoAA4BaJQBOgBefWlH9acwAAP5yvGT+yetUjc7p58RrvsUXDJHKFFl1Z05lTgKA5GQ94SQgf+Uph3yJoar/fjNNTxigGPRiWNj64BQWXwAA"
+  },
+  "/images/projects/pivnaya-apteka/06.jpg": {
+    "width": 2200,
+    "height": 1369,
+    "blurDataURL": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAAAQAgCdASoQAAoAA4BaJZQCsAD0j0BT95ugAPzute+e3CYHaBzs/gJuGV0H/lgrJrkBzUl6OIVZC2sAC7EzjHiZqcRJl9oQ1og88i64uy7u2fyPsi3OEAyEDvS5NdS7aAA="
+  },
+  "/images/projects/pivnaya-apteka/07.jpg": {
+    "width": 2200,
+    "height": 1369,
+    "blurDataURL": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADQAQCdASoQAAoAA4BaJZwAAuY5H0MisAD+4NpTkw62RA0PaulWDwzM2rbwl5MDyM+L0NFSX+vUKkcBji+6QeMs+fgnsokkdh/rdCgA"
+  },
+  "/images/projects/pivnaya-apteka/08.jpg": {
+    "width": 1345,
+    "height": 1750,
+    "blurDataURL": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAABQAgCdASoMABAAA4BaJZQC/OYv1uEkgOF50AAA/psegY24K6aI7IaaiWcdclErdOABh9jXd5XjJNnG5ZTR7/60jCWvPV472+Slv05LLVXKx9SdXRGvpbk/d6n91k2WCAA="
+  },
+  "/images/projects/pivnaya-apteka/09.jpg": {
+    "width": 1345,
+    "height": 1750,
+    "blurDataURL": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAAAQAgCdASoMABAAA4BaJZQCdAEOIDmF6c4gAP7HgFcpa7UjOhXaoQJx2mT9jmPQM3pA7rgdkzv4tPXeFrmR/KXl7WY6zrgLxYU3hJCoTrSrc18iaemU5DIFpBFBXd6AAAA="
+  },
+  "/images/projects/pivnaya-apteka/before-1.jpg": {
+    "width": 1200,
+    "height": 900,
+    "blurDataURL": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADwAQCdASoQAAwAA4BaJZgCdAEPDA2HFEAA/pG3Kd5HAFk6HyHuNgz+aNSjKNbaFH5gSxjbvhrJS3wCjkfWUnPAjNzRfLMEl9wojpDJwm7PnAAA"
+  },
+  "/images/projects/pivnaya-apteka/before-2.jpg": {
+    "width": 1200,
+    "height": 900,
+    "blurDataURL": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAAAQAgCdASoQAAwAA4BaJQBOgBttTNA1UjgAAP5g43Ue0CTRe6gxlMChtp9J8KMaCqLK1Wj3s2wqQTW8H3TTZoiUKi3+FTqoxtSwxjcb6GxMaSLINlAAAA=="
+  },
+  "/images/projects/pivnaya-apteka/before-3.jpg": {
+    "width": 1200,
+    "height": 900,
+    "blurDataURL": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAAAQAgCdASoQAAwAA4BaJQBOgCPOqjJ/7ewAAP7AXv8JGqjhSju5pNxwbGQyCuxro5KFF07fKFWBQPqV24dVCGi6g0RIBG0Rwnychx+AAAA="
+  },
+  "/images/projects/pivnaya-apteka/before-4.jpg": {
+    "width": 1200,
+    "height": 900,
+    "blurDataURL": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAADwAQCdASoQAAwAA4BaJQBOgCEjhy9SrgAA/qvlE68fYVb5NeavSLkEDtnqm3Ev79V8Wk9PbYNRPHWE0abwvUQ7V35FZ9vDULHpaAyxGRCv9lz1gAA="
   },
   "/images/projects/qraf-116/01.jpg": {
     "width": 2000,
@@ -1736,6 +1981,236 @@ export const imageData: Record<string, ImageData> = {
     "width": 1200,
     "height": 900,
     "blurDataURL": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAACQAQCdASoQAAwAA4BaJYgCdABWGZgA+9GTepkrUcTNJpQ6LfSEW3gzZgyG/CiWAt2fZG3ahQDp73MrcVynHeWmaGTir6mopK2CvsAA"
+  },
+  "/images/projects/veten/01.jpg": {
+    "width": 2200,
+    "height": 1369,
+    "blurDataURL": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAAAQAgCdASoQAAoAA4BaJYwCdAERAePzToIAAP724WQPb5F9RPLyV+4XSw4MC6pI8drfmDla03hH4p4m3arAnjasB8y7XDdJc23/AxuVI7VHnXV03/QAvmisAAA="
+  },
+  "/images/projects/veten/02.jpg": {
+    "width": 2200,
+    "height": 1369,
+    "blurDataURL": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAAAwAgCdASoQAAoAA4BaJZQCdAYvrVPcfxrZAAD9xtGCU2YcBUv0jOsFrsNRTem7g2NVyO6UoUk/kM2CaI9dYwd/WXhuKJ6B+wGfhTZdn2XBJoYiDHdtQGq1Wk+rtRJAAAA="
+  },
+  "/images/projects/veten/03.jpg": {
+    "width": 2200,
+    "height": 1369,
+    "blurDataURL": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAADwAQCdASoQAAoAA4BaJZQAAxSyh1BfNAAA/vM1yQyyRnytbIfIk/3/2EsANIM7bFHHg+grV7YS+ceAGAVIyiSXV/tTU/GI0DIh8eNEEtsUPpZkNA67IAAA"
+  },
+  "/images/projects/veten/04.jpg": {
+    "width": 2200,
+    "height": 1371,
+    "blurDataURL": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAAAwAgCdASoQAAoAA4BaJZwC7AEU1Zz12Fp2AAD+9uCbmLVLIMcQawVs/RODm26QnaVLoBdtEfinepYU6tzVN98LopHQPuBUpJ3f28W7TvJ4krWJywkcVWAA"
+  },
+  "/images/projects/veten/05.jpg": {
+    "width": 2200,
+    "height": 1369,
+    "blurDataURL": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAAAwAgCdASoQAAoAA4BaJQBOgMX1yaE/e7f3qAD+QHTCW7JpnpAykZ79PXDV6lQRbO07XtUTV8PYvfQKfmeYRPQUZKPDORbiQSqqIrtdzd6cYAmN6fxmdfNy5P53nFvKNmDdmFCKwAA="
+  },
+  "/images/projects/veten/06.jpg": {
+    "width": 2200,
+    "height": 1369,
+    "blurDataURL": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAADwAQCdASoQAAoAA4BaJZQC7AD1pYQVCgAA/sKtJz1YD2NP2vNw+13bE7izh7NllYfNul5qGly0IddNeQ24MWu/8y7UCKrY9jzkitUB0Nc75iAbDM3UupmbAAA="
+  },
+  "/images/projects/veten/07.jpg": {
+    "width": 2200,
+    "height": 1369,
+    "blurDataURL": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAAAwAgCdASoQAAoAA4BaJYwC7AD2P1HVg0jIAAD+6izfRuUsz8EtNi8Y+y8K0pupCkEB/Hy3wP6xiBEH+liNmK7jqM2fMc5BSJV/JqMjXs9WWVGOrgFvTz9NGUntXqAA"
+  },
+  "/images/projects/veten/08.jpg": {
+    "width": 2200,
+    "height": 1369,
+    "blurDataURL": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAADwAQCdASoQAAoAA4BaJYwCdAELzETD7+AA/tKY1bGCmViqo0obd+Lsk8OeO0YF7T1DgoCqkMzgfovsKA1Re4drXSm6d4+OGVHSEEAMPXAkOVEWg7t9KAAA"
+  },
+  "/images/projects/veten/09.jpg": {
+    "width": 2200,
+    "height": 1369,
+    "blurDataURL": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAABQAgCdASoQAAoAA4BaJYwC7AYtpvMbv9sy3gAA/u7zdSr7ZnIWkMPJDWIehHOM0T4MLq85xjUom5gMSge5lufwm6mNZyXtQdm7d6oOIt7Ss80dZ9tv3+AkyQBO3EAA"
+  },
+  "/images/projects/veten/10.jpg": {
+    "width": 2200,
+    "height": 1369,
+    "blurDataURL": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAABQAgCdASoQAAoAA4BaJYwC7AYuH2VzvXlndwAA/u6ycH79VxnB9M52lLfCHoYkeaf3Xy9+1XGoDKBZu5nuDcgV7i77Gk6LrPZobjmD1763CYodT6kQtf4mGAFm+y4WOuq/iAAA"
+  },
+  "/images/projects/veten/11.jpg": {
+    "width": 2200,
+    "height": 1369,
+    "blurDataURL": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAACwAQCdASoQAAoAA4BaJQBOgCC8u00AAP72lTt4uHlPj7piaJoXT9O+z4spn0y6smAHXZmvsgrczI1fNTOXXtssXzaamrXeznxsZs+J6H8YOrStSrRn/FfZNvXxNUAA"
+  },
+  "/images/projects/veten/12.jpg": {
+    "width": 2200,
+    "height": 1369,
+    "blurDataURL": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAADQAQCdASoQAAoAA4BaJZQAAsSIqyZooAD+wp7Kz7fLgWYZOomRXoolwrrr7iGGxz+ijeZ/ItCG1bqSfLGMi7t3XNNChWMbrFIVXAFsflO7LE/QBDNPrsgA"
+  },
+  "/images/projects/veten/13.jpg": {
+    "width": 2200,
+    "height": 1369,
+    "blurDataURL": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAADQAQCdASoQAAoAA4BaJZQAAesofOgQwAD++RhyI1Nnx6QtYa42P85VQapYVD4EeedWhb3fNksT0adz232w8Y8GOPwV/UlypDxg2RxcgUecht7rHBUxaAAA"
+  },
+  "/images/projects/veten/before-1.jpg": {
+    "width": 1200,
+    "height": 900,
+    "blurDataURL": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAABQAgCdASoQAAwAA4BaJQBdgMWq1RDPtZu/QXgA/kkPLFRu43ySZWaTQwpYNbJ7NqPlXdzDLuLIptNU7dookEn8dFd8j+u2Hkn16veb+8yIz3LkkO7ks8jzYAAAAA=="
+  },
+  "/images/projects/veten/before-2.jpg": {
+    "width": 1200,
+    "height": 900,
+    "blurDataURL": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAAAQAgCdASoQAAwAA4BaJZQAD5SrLKV63KwAAP7AWT5KpTAwYzGYVHtq+V0xkfiIdB4POU8CCAkQG1KY90NjpceFjy6kQI1/dP8r2vbfM6f12lET+ndQAAAA"
+  },
+  "/images/projects/veten/before-3.jpg": {
+    "width": 1200,
+    "height": 900,
+    "blurDataURL": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAADQAQCdASoQAAwAA4BaJYwC7AC5Pajr0AD+3HY+UCF+nfMGaH1/zVxUu4K/0ZSEufVSJ335GkZqfQbkhWc3zSypMqKUyA1FjHiIqUEHjcq10Gnz8WyFB7KUAAA="
+  },
+  "/images/projects/veten/before-4.jpg": {
+    "width": 1200,
+    "height": 900,
+    "blurDataURL": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAAAQAgCdASoQAAwAA4BaJZQAD5COI1efYBwAAP2ojSuUdnIR5kVBrXVWM6RG/9MKo6HkxX5LnRSh4gHDX1Nt3hnOExUhOkpnIgJyNH2SnfMkG0kFimvzsIqH3AV7mQAA"
+  },
+  "/images/projects/veten/plan.webp": {
+    "width": 2486,
+    "height": 1455,
+    "blurDataURL": "data:image/webp;base64,UklGRr4AAABXRUJQVlA4WAoAAAAQAAAADwAACAAAQUxQSFEAAAAFcFvbthI9nNTdoWsqoAZiUmJ36MDHfVqIiAmI5iDt6AW+2z7ATsZJi4/hHQAwB75vTY4kqPXD+4jpfwyo+kePSX90qPBHMzEoiqAoisHprQMAVlA4IEYAAACwAQCdASoQAAkAA4BaJQBdgBZbEv4AAPZEGcSlPHQqCqlc6muvciXHiH1ccG+IDiT26DN14eMiynhvmYMTMqVA4cxngAAA"
+  },
+  "/images/projects/villa/01.jpg": {
+    "width": 2200,
+    "height": 1238,
+    "blurDataURL": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAACwAQCdASoQAAkAA4BaJYwAApt5JbQAAPv9VqmDVmhTWQTWLH5qKBcZNq2RH7l7wbfiT9V1g3DfcjeeAu6SLgsBNgJYClq0/g20m94r7MroAAAA"
+  },
+  "/images/projects/villa/02.jpg": {
+    "width": 1500,
+    "height": 1167,
+    "blurDataURL": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAAAQAgCdASoQAAwAA4BaJZQCdAEN0zwctqgAAPu0MNwHSw+/yu2oszhzzOr5ERi3uHkSXM02f3HpOOi7mNoDhidgG8MwtspMCPkbX/wWV6tRpZulUAA="
+  },
+  "/images/projects/villa/03.jpg": {
+    "width": 1500,
+    "height": 1750,
+    "blurDataURL": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAAAwAgCdASoOABAAA4BaJZQC7AEOyqUFpbuOAADiXL+2Re7UskaMJugvioOd9n69E9V3bn8EulaeefIE2wUa5oyLIf3j1qCS1ELudgdjgA6j8wczP4TARvL3qkQAAA=="
+  },
+  "/images/projects/villa/04.jpg": {
+    "width": 1500,
+    "height": 1750,
+    "blurDataURL": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADwAQCdASoOABAAA4BaJZQC7ADcpya354gA/ltjxbPIfLvRyZdOE7ObASise4UrLY5exqltynwfopYd5jWOUOroxcXabJRCa34/hUUAAAA="
+  },
+  "/images/projects/villa/05.jpg": {
+    "width": 1500,
+    "height": 1167,
+    "blurDataURL": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAAAwAgCdASoQAAwAA4BaJZQCdAD1ctX3qqyhoADw9jZGuwHhJWZt5kKZi6LrSZ/EotbuGiXTf0shUbbW5W2vpR0ZphO1yZy1AAA="
+  },
+  "/images/projects/villa/06.jpg": {
+    "width": 1500,
+    "height": 1167,
+    "blurDataURL": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAAAQAgCdASoQAAwAA4BaJZwC7ADp5idBPBcYAM37St8RQ3R2ZqhH5+tO3OP7RvV5tU3gMB0C5mTBwG2mjh4eedyVeVYAAA=="
+  },
+  "/images/projects/villa/07.jpg": {
+    "width": 1250,
+    "height": 1750,
+    "blurDataURL": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAADQAQCdASoLABAAA4BaJZwAAuck0F63YAD+SPiOAaDZodS3QhNdFJZSaxf8Rg7V+se4Ai7RtjWJA3W8XAA="
+  },
+  "/images/projects/villa/08.jpg": {
+    "width": 1250,
+    "height": 1750,
+    "blurDataURL": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAAAwAgCdASoLABAAA4BaJZQCdAEXxg85+uiLwAD5Z3iSc7DokDKdeZCbtw2maeS+d/OXRXXH51P//RwA"
+  },
+  "/images/projects/villa/09.jpg": {
+    "width": 1500,
+    "height": 1750,
+    "blurDataURL": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAAAQAgCdASoOABAAA4BaJZwAAqH4Cyo7wrAAAP7yu3X6vaW8uwbqwwEBoKOdDUamAZZ86QjSZIzC5g7oQoxbgECk1iW210swrqbPLcypfMTfqjOAFWorCPZk4j8UAA=="
+  },
+  "/images/projects/villa/10.jpg": {
+    "width": 1500,
+    "height": 1750,
+    "blurDataURL": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAADwAQCdASoOABAAA4BaJZQAAupumeL7SAAA/vakbICvhnYRvjOwQ8fU4Z96pAVGrThy0D3z/OJWzm81OuwRmsIOL7ZRwzpSILMi/hssRUaOANezJg2dCHh/L+3+22ORnFq+ZboAAAA="
+  },
+  "/images/projects/villa/11.jpg": {
+    "width": 1500,
+    "height": 1750,
+    "blurDataURL": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAADwAQCdASoOABAAA4BaJZQCdAEM2VYzzAAA4hVor1qtMd+Ub9VdlBt0Hnwz6JMhZcQpzQApEzxsLpIb1gwkG2KJ2+MaASzb+rOQLqI9apQselg29XPxsO4bo7rh6QAA"
+  },
+  "/images/projects/villa/12.jpg": {
+    "width": 1500,
+    "height": 1750,
+    "blurDataURL": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADwAQCdASoOABAAA4BaJZQCdADpMvbj4wgA/dul3Mbcng5n2vnsCCr2FUxXL5/nVNX6kDKEkXdKFq9YiWg+MRwk0GI2HKm6xk3WvLAA"
+  },
+  "/images/projects/villa/13.jpg": {
+    "width": 1239,
+    "height": 1750,
+    "blurDataURL": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAAAwAgCdASoLABAAA4BaJYwCdAEDfaCD9TfgAAD49D9shJkATE8ofQK9gYh3m/USMiKvlsiKumRVb2VjvSRFo6oIzzeT9LrseXQAAA=="
+  },
+  "/images/projects/villa/14.jpg": {
+    "width": 1083,
+    "height": 1750,
+    "blurDataURL": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAADwAQCdASoKABAAA4BaJYwCdADdYrGwlwAA/P5Cpxb4WJUM8t3FU3+5iC9LT6YNZ0n7qODJI8YOLstH6QfJXniXMfQEXhmyHsAAAA=="
+  },
+  "/images/projects/villa/15.jpg": {
+    "width": 1458,
+    "height": 1750,
+    "blurDataURL": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADwAQCdASoNABAAA4BaJZQCdAEUxf8hyAAA3QBL4VOq3KiuTYzstx8eKr5R8O66TabUdCeBPfTJ/sXbiypuhEZtNMKkY89vtEksi1SrAAA="
+  },
+  "/images/projects/villa/16.jpg": {
+    "width": 1458,
+    "height": 1750,
+    "blurDataURL": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAAAQAgCdASoNABAAA4BaJZQCdADcIZ0FPBQAAP6x/Ybm5LHb/VDEqlWcr9KZ8nH/PIYqH9jiJicLkfqaAemSo77Rhq236axOgGGim1yAAAA="
+  },
+  "/images/projects/villa/17.jpg": {
+    "width": 1458,
+    "height": 1750,
+    "blurDataURL": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAAAQAgCdASoNABAAA4BaJQBOgMX6mYbEn+mAAPewUTnPjI7eonLALugP0PGft2b8J3rhimRXMlYfgIXq1pu7dqFyxeruPJQQ0VImLxxR1V6nkt35sOTqoAAA"
+  },
+  "/images/projects/villa/18.jpg": {
+    "width": 1458,
+    "height": 1750,
+    "blurDataURL": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADwAQCdASoNABAAA4BaJZQCdAEJPriquwAA/MtNquDjUiNMO8kER8Qu2eChVHGx2hvQpSLdqHzh3WP94dQpcDpLiViisbie1xG9TlvWsAA="
+  },
+  "/images/projects/villa/19.jpg": {
+    "width": 1500,
+    "height": 1750,
+    "blurDataURL": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAAAQAgCdASoOABAAA4BaJZQC7AENk2F+N12AAPzXC6YGp1M1pgxA3tTgXRsz6LAFaOLH2aDBWxcDA+YLAqLoFADsaU6vRk7Sb4kIfDDSAJaogIi+sxf90AAA"
+  },
+  "/images/projects/villa/20.jpg": {
+    "width": 1500,
+    "height": 1750,
+    "blurDataURL": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAAAwAgCdASoOABAAA4BaJZwCsAEQItDS63+RAAD2bjJaiaPXDr5FaMj71Y76zMQbxKw5rqGlxwkHFotyxMEsCmR+KpEpBh7LUp8wTOz7RTStmyiXdawAAA=="
+  },
+  "/images/projects/villa/21.jpg": {
+    "width": 932,
+    "height": 1750,
+    "blurDataURL": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAADQAQCdASoJABAAA4BaJYwAAp2pc4P9gAD9qKvsjw023B9vdmIf2b/w5Agsldrbrw6eoUUDhDLXGT2v2duIfoO24AA="
+  },
+  "/images/projects/villa/22.jpg": {
+    "width": 1250,
+    "height": 1750,
+    "blurDataURL": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAAAQAgCdASoLABAAA4BaJZQC7AD7FjTQBU8gAP4vq5dgTwcsfFcES8CyqBn5HkSHu7E6/52lLadXBLMDI37JDLkXwAA="
+  },
+  "/images/projects/villa/23.jpg": {
+    "width": 1250,
+    "height": 1750,
+    "blurDataURL": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAAAQAgCdASoLABAAA4BaJZQCdAD1fIZaIhYAAPzRJDUtvRIBBptkn9AH3Nns3n89HrC77pbJ8Lp7lbnNeMBP6g8DY8ok2wVk1o38WeyCt1zlqAAA"
+  },
+  "/images/projects/villa/24.jpg": {
+    "width": 1415,
+    "height": 1750,
+    "blurDataURL": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAAAwAgCdASoNABAAA4BaJZQCdAEXtMmmVa5zcAD+5vSSFM392k6qTfWZ2im8LWvdfWevVHzcBqUxvmUkHDBPtzzbUKbzt5YcGq5fCANzcj5+FtzHOlYAYAAA"
+  },
+  "/images/projects/villa/25.jpg": {
+    "width": 1700,
+    "height": 1360,
+    "blurDataURL": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAABQAgCdASoQAA0AA4BaJZQCdAYuR2XrKJLwdAAA/kSirceQslo3o9ikoBwCNCaVAXOufBBNP0EjrXiwiHoqji9suT8RaqWNpy9lmE/PcRl51itwPfUdx942KLbQXVb22p0aAAAA"
+  },
+  "/images/projects/villa/26.jpg": {
+    "width": 1050,
+    "height": 1400,
+    "blurDataURL": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADQAQCdASoMABAAA4BaJZQCdAEQxWc1VADLQ2UA+WJ9ifqa9Yi4Dt+FKAdMeS+tTINkyozYClNomb9mu2EfFQSrhRFK6GKOF2fVlRcj15gSwAAA"
+  },
+  "/images/projects/villa/27.jpg": {
+    "width": 1050,
+    "height": 1400,
+    "blurDataURL": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAAAwAgCdASoMABAAA4BaJZQCdAELKL1ZRD3VAADiXVPYV3Fg0UCKUlP/KouXVhf1epXvHbyyWUvSJPnl6t1ACJ/81GV7wIkE9TRv2CuNWMGxzcIAAAA="
+  },
+  "/images/projects/villa/28.jpg": {
+    "width": 2200,
+    "height": 1238,
+    "blurDataURL": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADQAQCdASoQAAkAA4BaJZwAAsQ7NbfkAADgMgzcobuA+U+d85eROl6cIZBYyiEDoyxSpA91FU0Rw0/JgfBjRN68HrBcFF+c74xcXJTJIWtpQgAA"
   },
   "/images/projects/yasam-242/r01.jpg": {
     "width": 1992,
